@@ -4,7 +4,7 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 19:55:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:24:28 +0000</lastBuildDate>
     <item>
       <title>Transcranial Alternating Current Stimulation for Promoting Recovery of Consciousness in Patients With Early Disorders of Consciousness: A Randomized Controlled Trial</title>
       <link>https://doi.org/10.1002/brb3.71970</link>
@@ -32,13 +32,6 @@
       <guid>f0d49cb6be418511</guid>
       <description>We present QNN-3L, a quantum neural network architecture based on three-level systems (qutrits) with longitudinal Ising-type couplings on a one-dimensional lattice. Starting from an explicit phenomenological multilevel Hamiltonian that includes local anharmonicity, diagonal couplings and resonant control pulses, we derive native selective rotations on computational subspaces and a nearest-neighbour controlled-\((Z)\) primitive.</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Certification of quantum correlations at arbitrary distances through routed Bell tests</title>
-      <link>https://doi.org/10.22331/q-2026-11-27-2288</link>
-      <guid>c1096abcfc400a63</guid>
-      <description>Transmission loss represents a major obstacle to the device-independent certification of quantum correlations over long distances, limiting applications such as device-independent quantum key distribution (DIQKD). In this work, we investigate the recently proposed concept of routed Bell experiments, in which a particle sent to one side can be measured either near or far from the source.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Longitudinal cognitive and functional outcomes after hemorrhagic stroke in patients with preserved consciousness: a prospective observational study</title>
@@ -76,13 +69,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The singular duality model: paradox, consciousness, and the foundations of psychological integration</title>
-      <link>https://europepmc.org/article/PMC/PMC13812345</link>
-      <guid>106dec2d7dde879f</guid>
-      <description>New work indexed under “The singular duality model: paradox, consciousness, and the foundations of psychological integration.” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Tunable spectral correlations of highly multimode visible light via broadband quantum frequency conversion</title>
       <link>https://doi.org/10.1126/sciadv.aeh8616</link>
       <guid>e6070fa6357a013d</guid>
@@ -107,7 +93,7 @@
       <title>Decoding sequence auditory expectations for clinical diagnostic and prognostic assessment of prolonged disorders of consciousness</title>
       <link>https://doi.org/10.1088/1741-2552/aebdcf</link>
       <guid>7dc4e2c37ba437e8</guid>
-      <description>Objective.Electroencephalogram (EEG) features are important objective markers for diagnostic and prognostic evaluation of prolonged disorders of consciousness (DOC). However, task-based EEG paradigms are limited by mismatches between task demands and patients' residual awareness, as well as the limited individual assessment capacity of machine-learning-based detection frameworks.Approach.In this study, we proposed a low-demand DOC detection strategy by decoding expectations of global regularities in sequence…</description>
+      <description>Objective. Electroencephalogram (EEG) features are important objective markers for diagnostic and prognostic evaluation of prolonged disorders of consciousness (DOC). However, task-based EEG paradigms are limited by mismatches between task demands and patients' residual awareness, as well as the limited individual assessment capacity of machine-learning-based detection frameworks.Approach.In this study, we proposed a low-demand DOC detection strategy by decoding expectations of global regularities in sequence…</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -144,6 +130,20 @@
       <guid>61f016186ac3061d</guid>
       <description>New work indexed under “A dynamic nomogram for predicting early post-stroke disorder of consciousness among stroke patients: model development and temporal validation.” The source did not provide an abstract; read the original before evaluating its claims.</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Logical entangling by qubit permutations in hypergraph products</title>
+      <link>https://doi.org/10.1103/3f43-3lb3</link>
+      <guid>23b3dce9860815d5</guid>
+      <description>Logical entangling gates are a major source of physical spacetime overhead in fault-tolerant quantum computation. Phantom codes reduce this cost by implementing every ordered in-block logical CNOT through physical qubit permutations and Pauli-frame updates.</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Ground of Being: The Axioms, the Incommensuration Theorem, and the Modalities</title>
+      <link>https://doi.org/10.67291/owak8715</link>
+      <guid>8ea884409303e018</guid>
+      <description>SHA-256 of the PDF of this edition: 06e1b19858696984c29d1b0afeccbfe71cf1e360a85732e56de453ac5bd30ef7</description>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T19:55:20.710516+00:00",
+  "updated_at": "2026-11-29T20:24:28.005332+00:00",
   "lookback_days": 35,
   "sources": [
     "OpenAlex",
@@ -34,9 +34,18 @@
         "neuroscience",
         "cross-domain"
       ],
-      "keywords": [],
+      "keywords": [
+        "transcranial alternating current stimulation",
+        "disorders of consciousness",
+        "consciousness recovery",
+        "dorsolateral prefrontal cortex",
+        "mismatch negativity",
+        "Coma Recovery Scale-Revised",
+        "Glasgow Coma Scale",
+        "EEG"
+      ],
       "has_abstract": true,
-      "signal_score": 70
+      "signal_score": 69
     },
     {
       "id": "c3517f343b48a650",
@@ -76,7 +85,7 @@
         "communication overhead"
       ],
       "has_abstract": true,
-      "signal_score": 66
+      "signal_score": 65
     },
     {
       "id": "46d96b25886fb065",
@@ -95,7 +104,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43103302",
       "doi": "10.1016/j.concog.2026.104162",
-      "work_type": "im; review; journal article",
+      "work_type": "review; journal article",
       "evidence_label": "Review",
       "open_access": false,
       "cited_by_count": 0,
@@ -106,7 +115,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 65
+      "signal_score": 64
     },
     {
       "id": "f0d49cb6be418511",
@@ -131,50 +140,16 @@
       ],
       "keywords": [
         "three-level system",
-        "anharmonicity",
-        "controlled-Z gate",
         "quantum kernels",
+        "controlled-Z gate",
+        "anharmonicity",
         "hybrid quantum-classical architectures",
         "entangling power",
         "supervised learning",
         "nonlinear classification"
       ],
       "has_abstract": true,
-      "signal_score": 64
-    },
-    {
-      "id": "c1096abcfc400a63",
-      "title": "Certification of quantum correlations at arbitrary distances through routed Bell tests",
-      "authors": [
-        "Pavel Sekatski",
-        "Jef Pauwels",
-        "Edwin Peter Lobo",
-        "Stefano Pironio",
-        "Nicolas Brunner"
-      ],
-      "summary": "Transmission loss represents a major obstacle to the device-independent certification of quantum correlations over long distances, limiting applications such as device-independent quantum key distribution (DIQKD). In this work, we investigate the recently proposed concept of routed Bell experiments, in which a particle sent to one side can be measured either near or far from the source.",
-      "publication_date": "2026-11-27",
-      "source": "Quantum",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.22331/q-2026-11-27-2288",
-      "doi": "10.22331/q-2026-11-27-2288",
-      "work_type": "article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 10,
-      "domains": [
-        "quantum"
-      ],
-      "keywords": [
-        "device-independent quantum key distribution",
-        "transmission loss",
-        "entangled qubits",
-        "self-testing",
-        "quantum steering",
-        "long-distance quantum communication"
-      ],
-      "has_abstract": true,
-      "signal_score": 62
+      "signal_score": 63
     },
     {
       "id": "eff80542a9b733bd",
@@ -201,7 +176,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 62
+      "signal_score": 61
     },
     {
       "id": "6d2ab4db9cc8f119",
@@ -241,7 +216,7 @@
         "jet tagging"
       ],
       "has_abstract": true,
-      "signal_score": 60
+      "signal_score": 59
     },
     {
       "id": "54d6508a28ee1aa5",
@@ -275,7 +250,7 @@
         "supervenience"
       ],
       "has_abstract": true,
-      "signal_score": 58
+      "signal_score": 57
     },
     {
       "id": "23fb0d4393ccec7e",
@@ -328,7 +303,7 @@
         "sleep"
       ],
       "has_abstract": true,
-      "signal_score": 58
+      "signal_score": 57
     },
     {
       "id": "2b42963648d8f382",
@@ -366,31 +341,6 @@
         "iterative refinement"
       ],
       "has_abstract": true,
-      "signal_score": 58
-    },
-    {
-      "id": "106dec2d7dde879f",
-      "title": "The singular duality model: paradox, consciousness, and the foundations of psychological integration",
-      "authors": [
-        "Porter D."
-      ],
-      "summary": "New work indexed under “The singular duality model: paradox, consciousness, and the foundations of psychological integration.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-28",
-      "source": "Front Psychol",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PMC/PMC13812345",
-      "doi": "",
-      "work_type": "research-article; journal article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "consciousness",
-        "neuroscience",
-        "cross-domain"
-      ],
-      "keywords": [],
-      "has_abstract": false,
       "signal_score": 57
     },
     {
@@ -427,7 +377,7 @@
         "photon statistics"
       ],
       "has_abstract": true,
-      "signal_score": 57
+      "signal_score": 56
     },
     {
       "id": "17f45fa7baa17492",
@@ -456,7 +406,7 @@
         "physics.comp-ph"
       ],
       "has_abstract": true,
-      "signal_score": 56
+      "signal_score": 55
     },
     {
       "id": "1d83b3c4c89dc2e3",
@@ -488,7 +438,7 @@
         "decoherence"
       ],
       "has_abstract": true,
-      "signal_score": 56
+      "signal_score": 55
     },
     {
       "id": "7dc4e2c37ba437e8",
@@ -505,7 +455,7 @@
         "Haibo Di",
         "Jianjun Meng"
       ],
-      "summary": "Objective.Electroencephalogram (EEG) features are important objective markers for diagnostic and prognostic evaluation of prolonged disorders of consciousness (DOC). However, task-based EEG paradigms are limited by mismatches between task demands and patients' residual awareness, as well as the limited individual assessment capacity of machine-learning-based detection frameworks.Approach.In this study, we proposed a low-demand DOC detection strategy by decoding expectations of global regularities in sequence…",
+      "summary": "Objective. Electroencephalogram (EEG) features are important objective markers for diagnostic and prognostic evaluation of prolonged disorders of consciousness (DOC). However, task-based EEG paradigms are limited by mismatches between task demands and patients' residual awareness, as well as the limited individual assessment capacity of machine-learning-based detection frameworks.Approach.In this study, we proposed a low-demand DOC detection strategy by decoding expectations of global regularities in sequence…",
       "publication_date": "2026-11-23",
       "source": "Journal of Neural Engineering",
       "source_provider": "OpenAlex",
@@ -529,7 +479,7 @@
         "principal component analysis"
       ],
       "has_abstract": true,
-      "signal_score": 56
+      "signal_score": 55
     },
     {
       "id": "70610c6991b00589",
@@ -564,7 +514,7 @@
         "IBM quantum processors"
       ],
       "has_abstract": true,
-      "signal_score": 56
+      "signal_score": 55
     },
     {
       "id": "fcfc6123094cb382",
@@ -589,7 +539,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43103663",
       "doi": "10.1016/j.bjane.2026.844865",
-      "work_type": "im; review; journal article",
+      "work_type": "review; journal article",
       "evidence_label": "Review",
       "open_access": false,
       "cited_by_count": 0,
@@ -598,7 +548,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 55
+      "signal_score": 54
     },
     {
       "id": "0cb2a4f3a10c1375",
@@ -617,7 +567,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43103490",
       "doi": "10.1016/j.clnesp.2026.105263",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -626,7 +576,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 55
+      "signal_score": 54
     },
     {
       "id": "1c7ba399e3f417eb",
@@ -655,7 +605,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 55
+      "signal_score": 54
     },
     {
       "id": "61f016186ac3061d",
@@ -685,7 +635,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 55
+      "signal_score": 54
     },
     {
       "id": "23b3dce9860815d5",
@@ -711,16 +661,15 @@
         "quantum"
       ],
       "keywords": [
+        "qubit permutation",
         "hypergraph product codes",
         "CSS codes",
         "qLDPC codes",
-        "qubit permutation",
-        "fault-tolerant quantum computing",
-        "surface code",
-        "stabilizer codes"
+        "neutral atom quantum computing",
+        "fault-tolerant quantum computing"
       ],
       "has_abstract": true,
-      "signal_score": 55
+      "signal_score": 54
     },
     {
       "id": "8ea884409303e018",
@@ -749,7 +698,7 @@
         "metaphysics"
       ],
       "has_abstract": true,
-      "signal_score": 55
+      "signal_score": 54
     },
     {
       "id": "a61b1f3497e1bebf",
@@ -783,7 +732,41 @@
         "spacetime dimensionality"
       ],
       "has_abstract": true,
-      "signal_score": 54
+      "signal_score": 53
+    },
+    {
+      "id": "dfb49eb0fbf012fa",
+      "title": "The Single Shape of Reality: Deriving the Map of Physical Law from One Comparison Structure",
+      "authors": [
+        "Jonathan Washburn"
+      ],
+      "summary": "Physical science is customarily taught as an archipelago of separate theories—quantum mechanics, general relativity, gauge theory, thermodynamics, chemistry, condensed matter, and cosmology—joined by empirical constants. Here we exhibit the live Recognition Physics map (recognitionphysics.org/map/)—4,258 physical statements across fifteen domains—as one rigid mathematical shape.",
+      "publication_date": "2026-11-27",
+      "source": "OpenAlex-indexed source",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.67347/pith.preprint.2026.000101",
+      "doi": "10.67347/pith.preprint.2026.000101",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "consciousness",
+        "quantum",
+        "cross-domain"
+      ],
+      "keywords": [
+        "Recognition Physics",
+        "D4 root system",
+        "rigidity theorems",
+        "Lean 4 formal verification",
+        "Maxwell stress tensor",
+        "Born rule",
+        "Gray code",
+        "dimensional analysis"
+      ],
+      "has_abstract": true,
+      "signal_score": 53
     },
     {
       "id": "054e76fe3717424a",
@@ -817,7 +800,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43104671",
       "doi": "10.1177/15209156261510574",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -826,7 +809,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 54
+      "signal_score": 53
     },
     {
       "id": "5d4ad89dcb86b531",
@@ -858,7 +841,7 @@
         "dividends"
       ],
       "has_abstract": true,
-      "signal_score": 53
+      "signal_score": 52
     },
     {
       "id": "a6d4263af9404560",
@@ -899,7 +882,7 @@
         "encephalopathy"
       ],
       "has_abstract": true,
-      "signal_score": 53
+      "signal_score": 52
     },
     {
       "id": "b7312cd0fbcc04b0",
@@ -943,7 +926,7 @@
         "functional connectivity"
       ],
       "has_abstract": false,
-      "signal_score": 53
+      "signal_score": 52
     },
     {
       "id": "e4956dbfc4b9ccb1",
@@ -966,7 +949,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 52
+      "signal_score": 51
     },
     {
       "id": "1f577f16a8bf568a",
@@ -996,7 +979,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 52
+      "signal_score": 51
     },
     {
       "id": "7c23fdbd03208e6c",
@@ -1028,7 +1011,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 52
+      "signal_score": 51
     },
     {
       "id": "1ad9a13327726897",
@@ -1060,7 +1043,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 52
+      "signal_score": 51
     },
     {
       "id": "e240844a504566c8",
@@ -1091,7 +1074,7 @@
         "cs.LG"
       ],
       "has_abstract": true,
-      "signal_score": 52
+      "signal_score": 51
     },
     {
       "id": "7a2a4c98c01ad272",
@@ -1122,7 +1105,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 52
+      "signal_score": 51
     },
     {
       "id": "6bf8c04e641ab7ee",
@@ -1152,7 +1135,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 52
+      "signal_score": 51
     },
     {
       "id": "2ee8777ad044607c",
@@ -1181,7 +1164,7 @@
         "math.CO"
       ],
       "has_abstract": true,
-      "signal_score": 52
+      "signal_score": 51
     },
     {
       "id": "ec748c67ac9dcd0a",
@@ -1207,7 +1190,87 @@
         "natural philosophy"
       ],
       "has_abstract": true,
-      "signal_score": 52
+      "signal_score": 51
+    },
+    {
+      "id": "bf6317e99c6d6381",
+      "title": "Progress in the Development of Quantum Algorithms and Software",
+      "authors": [
+        "Anastasiia S. Nikolaeva",
+        "Daria O. Konina",
+        "A. V. Antipov",
+        "Maxim A. Gavreev",
+        "Konstantin M. Makushin",
+        "B. I. Bantysh",
+        "Andrey Yu. Chernyavskiy",
+        "Grigory V. Astretsov",
+        "E. A. Polyakov",
+        "Aidar I. Saifoulline",
+        "Evgeniy O. Kiktenko",
+        "Alexey N. Rubtsov",
+        "Aleksey K. Fedorov"
+      ],
+      "summary": "A quantum processor, like any computing device, requires both hardware development and the creation of a suite of software solutions, ranging from quantum algorithms to tools for accessing quantum devices. Between 2020 and 2024, a suite of software solutions for quantum computing devices was developed in Russia under the government program (roadmap) for the development of the high-tech field of “Quantum Computing.” This software suite includes quantum algorithms for solving prototype versions of practical…",
+      "publication_date": "2026-11-28",
+      "source": "Bulletin of the Lebedev Physics Institute",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.3103/s1068335626601925",
+      "doi": "10.3103/s1068335626601925",
+      "work_type": "article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "quantum"
+      ],
+      "keywords": [
+        "quantum algorithms",
+        "quantum computing software",
+        "quantum processors",
+        "quantum benchmarking",
+        "quantum circuit compilation",
+        "quantum circuit optimization"
+      ],
+      "has_abstract": true,
+      "signal_score": 50
+    },
+    {
+      "id": "6e3df45791fe4149",
+      "title": "Resource-Efficient Quantum Classifier for Facial Identification",
+      "authors": [
+        "Roshan Babu Bandlapalli",
+        "Srinivas V Katakam",
+        "Jitendra Chougala",
+        "Ravi Kumar Kappagantu",
+        "Jayasri Dontabhaktuni"
+      ],
+      "summary": "Hybrid quantum frameworks are typically associated with higher-dimensional and complex problems. Their applicability to resource-constrained biometric systems remain insufficiently explored.",
+      "publication_date": "2026-11-24",
+      "source": "Research Square",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.21203/rs.3.rs-10549498/v1",
+      "doi": "10.21203/rs.3.rs-10549498/v1",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "quantum",
+        "neuroscience",
+        "cross-domain"
+      ],
+      "keywords": [
+        "hybrid quantum-classical machine learning",
+        "variational quantum classifier",
+        "face recognition",
+        "face identification",
+        "real-time attendance monitoring",
+        "dimensionality reduction",
+        "principal component analysis",
+        "image preprocessing"
+      ],
+      "has_abstract": true,
+      "signal_score": 50
     },
     {
       "id": "a84ddc09e82509b0",
@@ -1237,68 +1300,6 @@
         "q-bio.NC"
       ],
       "has_abstract": true,
-      "signal_score": 52
-    },
-    {
-      "id": "6e3df45791fe4149",
-      "title": "Resource-Efficient Quantum Classifier for Facial Identification",
-      "authors": [
-        "Roshan Babu Bandlapalli",
-        "Srinivas V Katakam",
-        "Jitendra Chougala",
-        "Ravi Kumar Kappagantu",
-        "Jayasri Dontabhaktuni"
-      ],
-      "summary": "Hybrid quantum frameworks are typically associated with higher-dimensional and complex problems. Their applicability to resource-constrained biometric systems remain insufficiently explored.",
-      "publication_date": "2026-11-24",
-      "source": "Research Square",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.21203/rs.3.rs-10549498/v1",
-      "doi": "10.21203/rs.3.rs-10549498/v1",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "quantum",
-        "neuroscience",
-        "cross-domain"
-      ],
-      "keywords": [
-        "face recognition",
-        "hybrid quantum-classical machine learning",
-        "variational quantum classifier",
-        "face biometrics",
-        "resource-constrained devices",
-        "CPU-only inference",
-        "attendance tracking",
-        "CelebA"
-      ],
-      "has_abstract": true,
-      "signal_score": 51
-    },
-    {
-      "id": "0e55e98ed77d28ee",
-      "title": "Advances in the application of opioid-free anesthesia and multimodal analgesia in perioperative pain management: a narrative review",
-      "authors": [
-        "Gao Z",
-        "Li X."
-      ],
-      "summary": "New work indexed under “Advances in the application of opioid-free anesthesia and multimodal analgesia in perioperative pain management: a narrative review.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-28",
-      "source": "Front Pediatr",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PMC/PMC13812785",
-      "doi": "",
-      "work_type": "review-article; review; journal article",
-      "evidence_label": "Review",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
       "signal_score": 50
     },
     {
@@ -1331,7 +1332,37 @@
         "decoherence"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
+    },
+    {
+      "id": "445a079d5dc8decc",
+      "title": "The Uncertain Celerity",
+      "authors": [
+        "Maksim Trifonov"
+      ],
+      "summary": "My primary work about Unconditional Accelerationism, ontology, phenomenology, epistemology, mereology and partially literature.",
+      "publication_date": "2026-11-23",
+      "source": "PhilPapers (PhilPapers Foundation)",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.5281/zenodo.24450516",
+      "doi": "10.5281/zenodo.24450516",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "consciousness",
+        "quantum",
+        "cross-domain"
+      ],
+      "keywords": [
+        "ontology",
+        "phenomenology",
+        "epistemology",
+        "mereology"
+      ],
+      "has_abstract": true,
+      "signal_score": 49
     },
     {
       "id": "043fb387e1c60215",
@@ -1362,7 +1393,7 @@
         "pre-registered experiment"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
     },
     {
       "id": "a14fb854073518b9",
@@ -1394,7 +1425,7 @@
         "measurement statistics"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
     },
     {
       "id": "7828bf1f43efda74",
@@ -1423,7 +1454,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
     },
     {
       "id": "0de13eb87e1a7c74",
@@ -1458,7 +1489,7 @@
         "time-dependent Hamiltonian"
       ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
     },
     {
       "id": "fdcd5eb615eea5b3",
@@ -1493,7 +1524,7 @@
         "modular software architecture"
       ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
     },
     {
       "id": "3d5b68a7953a5362",
@@ -1524,7 +1555,7 @@
         "dark energy"
       ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
     },
     {
       "id": "df4a477d55ab2d77",
@@ -1561,7 +1592,73 @@
         "intensive care unit patients"
       ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
+    },
+    {
+      "id": "6ac379ec41dd06b8",
+      "title": "Informed Consent for Breath-Induced Altered States of Consciousness: A Community Case Study on the Participatory Development of a Breathwork Safety Disclaimer",
+      "authors": [
+        "Jörke J",
+        "Rapp MA",
+        "Havenith MN",
+        "Nemri A",
+        "Hartter N",
+        "Erdmann L",
+        "Colasanti A",
+        "Fincham GW",
+        "Dziobek I."
+      ],
+      "summary": "New work indexed under “Informed Consent for Breath-Induced Altered States of Consciousness: A Community Case Study on the Participatory Development of a Breathwork Safety Disclaimer.” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "Europe PMC-indexed source",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/PPR/PPR1380467",
+      "doi": "10.31234/osf.io/9q65n_v1",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "consciousness",
+        "neuroscience",
+        "cross-domain"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 47
+    },
+    {
+      "id": "1774934683c90ba9",
+      "title": "Informed Consent for Breath-Induced Altered States of Consciousness: A Community Case Study on the Participatory Development of a Breathwork Safety Disclaimer",
+      "authors": [
+        "Jörke J",
+        "Rapp MA",
+        "Havenith MN",
+        "Nemri A",
+        "Hartter N",
+        "Erdmann L",
+        "Colasanti A",
+        "Fincham GW",
+        "Dziobek I."
+      ],
+      "summary": "New work indexed under “Informed Consent for Breath-Induced Altered States of Consciousness: A Community Case Study on the Participatory Development of a Breathwork Safety Disclaimer.” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "Europe PMC-indexed source",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/PPR/PPR1380466",
+      "doi": "10.31234/osf.io/9q65n",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "consciousness",
+        "neuroscience",
+        "cross-domain"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 47
     },
     {
       "id": "5e09f9c69d589590",
@@ -1593,7 +1690,7 @@
         "Kathmandu Metropolitan City"
       ],
       "has_abstract": true,
-      "signal_score": 48
+      "signal_score": 47
     },
     {
       "id": "414fd353abe6c1ee",
@@ -1620,7 +1717,7 @@
         "cond-mat.stat-mech"
       ],
       "has_abstract": true,
-      "signal_score": 48
+      "signal_score": 47
     },
     {
       "id": "36b08b2775919240",
@@ -1654,7 +1751,7 @@
         "confounding"
       ],
       "has_abstract": true,
-      "signal_score": 48
+      "signal_score": 47
     },
     {
       "id": "223182aed305973c",
@@ -1689,7 +1786,7 @@
         "quantum foundations"
       ],
       "has_abstract": true,
-      "signal_score": 48
+      "signal_score": 47
     },
     {
       "id": "e9f181a986d4cc44",
@@ -1723,145 +1820,6 @@
         "emotions and morality"
       ],
       "has_abstract": true,
-      "signal_score": 48
-    },
-    {
-      "id": "6f441ecb90c803ac",
-      "title": "Awareness and Knowledge of Gastrointestinal Diseases and Their Prevention Among Adults in Abia State, Nigeria: A Cross-Sectional Study",
-      "authors": [
-        "Ben J",
-        "Ufot I",
-        "Ogbonna C",
-        "Enyinnaya J",
-        "Nnorom P",
-        "Amakor V",
-        "Umeham E",
-        "Ijioma C."
-      ],
-      "summary": "New work indexed under “Awareness and Knowledge of Gastrointestinal Diseases and Their Prevention Among Adults in Abia State, Nigeria: A Cross-Sectional Study.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-28",
-      "source": "Cureus",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PMC/PMC13812844",
-      "doi": "",
-      "work_type": "research-article; journal article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 47
-    },
-    {
-      "id": "3448444fafdf150a",
-      "title": "The lateral (modified paramedian) approach versus the conventional paramedian approach for spinal anesthesia in patients aged ≥80 years undergoing hip surgery: a retrospective cohort study",
-      "authors": [
-        "Zhou J",
-        "Cui L",
-        "Zhang Z",
-        "Lin Z."
-      ],
-      "summary": "New work indexed under “The lateral (modified paramedian) approach versus the conventional paramedian approach for spinal anesthesia in patients aged ≥80 years undergoing hip surgery: a retrospective cohort study.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-28",
-      "source": "Front Surg",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PMC/PMC13813807",
-      "doi": "",
-      "work_type": "research-article; journal article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 47
-    },
-    {
-      "id": "7808c9798044970b",
-      "title": "Understanding Roles: How Working in Community-Based Interprofessional Teams Integrating Care for Older Adults Impacts Professional Role Awareness, Clarity, and Evolution",
-      "authors": [
-        "Hammoud S",
-        "De Brún A",
-        "Davies C",
-        "Green C",
-        "O’Shea M",
-        "Whitty H",
-        "Hughes G",
-        "O’Donnell D."
-      ],
-      "summary": "New work indexed under “Understanding Roles: How Working in Community-Based Interprofessional Teams Integrating Care for Older Adults Impacts Professional Role Awareness, Clarity, and Evolution.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-28",
-      "source": "Int J Integr Care",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PMC/PMC13813167",
-      "doi": "",
-      "work_type": "research-article; journal article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 47
-    },
-    {
-      "id": "e1e545eec9b2a317",
-      "title": "Planetary health integration into the medical curriculum: a pilot evaluation of pretest–posttest changes in awareness and attitudes among preclinical students",
-      "authors": [
-        "Yağcı H."
-      ],
-      "summary": "New work indexed under “Planetary health integration into the medical curriculum: a pilot evaluation of pretest–posttest changes in awareness and attitudes among preclinical students.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-28",
-      "source": "Front Public Health",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PMC/PMC13812330",
-      "doi": "",
-      "work_type": "research-article; journal article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 47
-    },
-    {
-      "id": "1b2ed4a60bd6992e",
-      "title": "A Randomized Controlled Trial Exploring Remimazolam Besylate–Based Anesthesia in Enhanced Recovery After Liver Transplantation",
-      "authors": [
-        "Ge X",
-        "Wang Y",
-        "Kong B",
-        "Dong H",
-        "Liu A",
-        "Hao X",
-        "Wang F",
-        "Lyu L."
-      ],
-      "summary": "New work indexed under “A Randomized Controlled Trial Exploring Remimazolam Besylate–Based Anesthesia in Enhanced Recovery After Liver Transplantation.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-26",
-      "source": "Europe PMC-indexed source",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PPR/PPR1378768",
-      "doi": "10.21203/rs.3.rs-11441376/v1",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
       "signal_score": 47
     },
     {
@@ -1894,7 +1852,122 @@
         "MNIST"
       ],
       "has_abstract": true,
-      "signal_score": 47
+      "signal_score": 46
+    },
+    {
+      "id": "86c93359f81b9d0d",
+      "title": "Fluctuation spectra and response function of coupled atomic and molecular BECs",
+      "authors": [
+        "A. S. Mukherjee",
+        "Raka Dasgupta"
+      ],
+      "summary": "New work indexed under “Fluctuation spectra and response function of coupled atomic and molecular BECs.” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-27",
+      "source": "Physica A Statistical Mechanics and its Applications",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.1016/j.physa.2026.132298",
+      "doi": "10.1016/j.physa.2026.132298",
+      "work_type": "article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "quantum"
+      ],
+      "keywords": [
+        "Bose-Einstein condensate",
+        "Feshbach resonance",
+        "fluctuation spectrum",
+        "response functions",
+        "noise-induced dynamics",
+        "bosonic Josephson junction",
+        "Bloch sphere",
+        "coherence"
+      ],
+      "has_abstract": false,
+      "signal_score": 45
+    },
+    {
+      "id": "30a0fcf9971e66d2",
+      "title": "CASPR2 Antibody-Associated Neurological Disorders: Clinical Spectrum and Outcomes From a Pooled Analysis.",
+      "authors": [
+        "Du K",
+        "Wang H",
+        "Shi D."
+      ],
+      "summary": "New work indexed under “CASPR2 Antibody-Associated Neurological Disorders: Clinical Spectrum and Outcomes From a Pooled Analysis..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-27",
+      "source": "Ann Clin Transl Neurol",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43104241",
+      "doi": "10.1002/acn3.70590",
+      "work_type": "research-article; journal article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 45
+    },
+    {
+      "id": "4b4eddd910c9e86b",
+      "title": "Recent therapeutic strategies for HPV-Associated head and neck cancers.",
+      "authors": [
+        "Skinderowicz K",
+        "Łuniewska W",
+        "Kuźnicki J",
+        "Makieła M",
+        "Ordon K",
+        "Niezgódka P",
+        "Choromańska A."
+      ],
+      "summary": "New work indexed under “Recent therapeutic strategies for HPV-Associated head and neck cancers..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-27",
+      "source": "Med Oncol",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43102683",
+      "doi": "10.1007/s12032-026-03526-w",
+      "work_type": "review-article; review; journal article",
+      "evidence_label": "Review",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 45
+    },
+    {
+      "id": "ea11defef7f2edbb",
+      "title": "'It's like a game of snakes and ladders… with too many snakes and not enough ladders.' Exploring the impact of haematopoietic stem cell transplantation on patients' socioeconomic wellbeing: a qualitative study.",
+      "authors": [
+        "Young L",
+        "Yiallouridou C",
+        "Dean K",
+        "Hart D",
+        "Danby R",
+        "Pugh G."
+      ],
+      "summary": "New work indexed under “'It's like a game of snakes and ladders… with too many snakes and not enough ladders.' Exploring the impact of haematopoietic stem cell transplantation on patients' socioeconomic wellbeing: a qualitative study..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-27",
+      "source": "Support Care Cancer",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43102529",
+      "doi": "10.1007/s00520-026-11465-5",
+      "work_type": "research-article; journal article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 45
     },
     {
       "id": "2985192db1cce121",
@@ -1921,7 +1994,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
       "id": "22e15252b3d05d4b",
@@ -1944,7 +2017,32 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 46
+      "signal_score": 45
+    },
+    {
+      "id": "cd282e136b4e8410",
+      "title": "Bone tumours with wash-out on dynamic contrast-enhanced MRI: beyond giant cell tumour of bone.",
+      "authors": [
+        "Abelkis E",
+        "Navas Cañete A",
+        "van Langevelde K."
+      ],
+      "summary": "New work indexed under “Bone tumours with wash-out on dynamic contrast-enhanced MRI: beyond giant cell tumour of bone..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-27",
+      "source": "Insights Imaging",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43099215",
+      "doi": "10.1186/s13244-026-02461-8",
+      "work_type": "review-article; review; journal article",
+      "evidence_label": "Review",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 45
     },
     {
       "id": "3624eec47a4dd557",
@@ -1972,7 +2070,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
       "id": "d39a3817f98bd050",
@@ -1999,7 +2097,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
       "id": "a2fc6ebc8b145d09",
@@ -2029,39 +2127,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 46
-    },
-    {
-      "id": "e12b1589ab3ab8b2",
-      "title": "From AGI to AI Welfare: Computational Functionalism and Its Consequences",
-      "authors": [
-        "Marianna Bergamaschi Ganapini"
-      ],
-      "summary": "Claims that artificial intelligence has reached or is approaching artificial general intelligence (AGI) are increasingly widespread in both industry and academia. These claims typically rest on either behavioral benchmark tests or mechanistic interpretability findings.",
-      "publication_date": "2026-11-19",
-      "source": "AI Magazine",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.1002/aaai.70115",
-      "doi": "10.1002/aaai.70115",
-      "work_type": "article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "consciousness"
-      ],
-      "keywords": [
-        "artificial general intelligence",
-        "functionalism",
-        "AI welfare",
-        "AI rights",
-        "artificial consciousness",
-        "epistemic justification",
-        "mechanistic interpretability",
-        "philosophy of mind"
-      ],
-      "has_abstract": true,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
       "id": "d91518bf99aa2ee0",
@@ -2097,7 +2163,7 @@
         "prefrontal cortex"
       ],
       "has_abstract": true,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
       "id": "976906dd54226e6c",
@@ -2124,7 +2190,37 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 45
+      "signal_score": 44
+    },
+    {
+      "id": "9587733d5878e70e",
+      "title": "Ginkgo leaf sign: a classical but underreported sign of subcutaneous emphysema in chest trauma.",
+      "authors": [
+        "Nagasubramanyam V",
+        "Pandey A",
+        "Yadav AK",
+        "Singh S",
+        "Mall SK",
+        "Meena A",
+        "Rajath B",
+        "Konda S."
+      ],
+      "summary": "New work indexed under “Ginkgo leaf sign: a classical but underreported sign of subcutaneous emphysema in chest trauma..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-26",
+      "source": "Int J Emerg Med",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43104315",
+      "doi": "10.1186/s12245-026-01440-6",
+      "work_type": "journal article; case-report",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 44
     },
     {
       "id": "25daea60c7966e62",
@@ -2149,7 +2245,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 45
+      "signal_score": 44
     },
     {
       "id": "ea8d4164f8c1a9e4",
@@ -2173,7 +2269,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 45
+      "signal_score": 44
     },
     {
       "id": "2b1854cc2544760b",
@@ -2202,7 +2298,71 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 45
+      "signal_score": 44
+    },
+    {
+      "id": "e4ae9c67af89e2d1",
+      "title": "Spatial Epidemiology of Breast Cancer Screening Uptake in India: Patterns, Clusters, Determinants and Decomposition.",
+      "authors": [
+        "Garg P",
+        "Halder P",
+        "Verma M",
+        "Krishnamoorthy Y",
+        "Gloria A",
+        "Rajaa S",
+        "Kumar S",
+        "Kaur N",
+        "Rohilla M",
+        "Goel A."
+      ],
+      "summary": "New work indexed under “Spatial Epidemiology of Breast Cancer Screening Uptake in India: Patterns, Clusters, Determinants and Decomposition..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-26",
+      "source": "J Epidemiol Glob Health",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43097085",
+      "doi": "10.1007/s44197-026-00672-2",
+      "work_type": "research-article; journal article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 44
+    },
+    {
+      "id": "e12b1589ab3ab8b2",
+      "title": "From AGI to AI Welfare: Computational Functionalism and Its Consequences",
+      "authors": [
+        "Marianna Bergamaschi Ganapini"
+      ],
+      "summary": "Claims that artificial intelligence has reached or is approaching artificial general intelligence (AGI) are increasingly widespread in both industry and academia. These claims typically rest on either behavioral benchmark tests or mechanistic interpretability findings.",
+      "publication_date": "2026-11-19",
+      "source": "AI Magazine",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.1002/aaai.70115",
+      "doi": "10.1002/aaai.70115",
+      "work_type": "article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "consciousness"
+      ],
+      "keywords": [
+        "artificial general intelligence",
+        "functionalism",
+        "AI welfare",
+        "AI rights",
+        "artificial consciousness",
+        "epistemic justification",
+        "mechanistic interpretability",
+        "philosophy of mind"
+      ],
+      "has_abstract": true,
+      "signal_score": 44
     },
     {
       "id": "57b9991af5446624",
@@ -2236,7 +2396,7 @@
         "depolarizing noise"
       ],
       "has_abstract": true,
-      "signal_score": 45
+      "signal_score": 44
     },
     {
       "id": "a286c5d13198f222",
@@ -2266,7 +2426,154 @@
         "quantum entanglement"
       ],
       "has_abstract": true,
-      "signal_score": 45
+      "signal_score": 44
+    },
+    {
+      "id": "41e25d0284192888",
+      "title": "Decreased nucleus basalis cholinergic arousal in focal limbic seizures: Inhibitory pathways from the lateral septum.",
+      "authors": [
+        "Liu J",
+        "Sieu LA",
+        "Shi I",
+        "Doan V",
+        "Liu S",
+        "Sun C",
+        "Brodovskaya A",
+        "Kapur J",
+        "Cardin JA",
+        "Blumenfeld H."
+      ],
+      "summary": "New work indexed under “Decreased nucleus basalis cholinergic arousal in focal limbic seizures: Inhibitory pathways from the lateral septum..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "Epilepsia",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43106154",
+      "doi": "10.1002/epi.70609",
+      "work_type": "journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
+    },
+    {
+      "id": "b1d38e22295cf735",
+      "title": "Retrospective Comparison of Computed Tomographic and Surgical Findings in Cats With Pyothorax: 37 Cases (2010-2021).",
+      "authors": [
+        "Allen-Deal AG",
+        "Lodzinska J",
+        "Walesby OX",
+        "Pratschke KMA",
+        "Starybrat D."
+      ],
+      "summary": "New work indexed under “Retrospective Comparison of Computed Tomographic and Surgical Findings in Cats With Pyothorax: 37 Cases (2010-2021)..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "J Vet Emerg Crit Care (San Antonio)",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43106145",
+      "doi": "10.1111/vec.70180",
+      "work_type": "journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
+    },
+    {
+      "id": "f4fe222a0ab32297",
+      "title": "Building Student Artistry While Advancing Health: Insights From a Qualitative Evaluation of an Arts-Integrated Anti-Vaping Project in Atlanta, Georgia.",
+      "authors": [
+        "Mallory VC",
+        "Gupta A",
+        "Adeniji FP",
+        "Wang Y",
+        "Douglas B",
+        "Spears CA",
+        "Hargrove-Golden VJ",
+        "Feld AL",
+        "Davis LM",
+        "Popova L."
+      ],
+      "summary": "New work indexed under “Building Student Artistry While Advancing Health: Insights From a Qualitative Evaluation of an Arts-Integrated Anti-Vaping Project in Atlanta, Georgia..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "Health Promot Pract",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43106140",
+      "doi": "10.1177/15248399261505016",
+      "work_type": "journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
+    },
+    {
+      "id": "227b7d90e4ffc5fb",
+      "title": "Exploring dietary knowledge and food choices in Chinese collegiate athletes: a cross-sectional study.",
+      "authors": [
+        "Wang F",
+        "Xiong D",
+        "Yang W",
+        "Barka N."
+      ],
+      "summary": "New work indexed under “Exploring dietary knowledge and food choices in Chinese collegiate athletes: a cross-sectional study..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "J Int Soc Sports Nutr",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43106139",
+      "doi": "10.1080/15502783.2026.2770278",
+      "work_type": "journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
+    },
+    {
+      "id": "cb93b96ae58ec4a3",
+      "title": "Music exposure for lowering distress-related anxiety during arteriovenous fistula creation (MELODY).",
+      "authors": [
+        "Balachandran Nair M",
+        "Gan CC",
+        "Naidu T",
+        "Lee L",
+        "Idris MS",
+        "Ahmad Bahuri NF",
+        "Thambinayagam HC",
+        "Ramli ARH."
+      ],
+      "summary": "New work indexed under “Music exposure for lowering distress-related anxiety during arteriovenous fistula creation (MELODY)..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "J Vasc Access",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43106072",
+      "doi": "10.1177/11297298261505926",
+      "work_type": "journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
     },
     {
       "id": "d8a43c37c4f39a30",
@@ -2284,7 +2591,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43104817",
       "doi": "10.1080/17474124.2026.2772583",
-      "work_type": "im; editorial",
+      "work_type": "editorial",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2293,7 +2600,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 44
+      "signal_score": 43
     },
     {
       "id": "22ae2078bbe5b4d3",
@@ -2328,45 +2635,7 @@
         "optimization problems"
       ],
       "has_abstract": true,
-      "signal_score": 44
-    },
-    {
-      "id": "73d1287b3e6b8140",
-      "title": "Canine cognitive dysfunction: an updated review of mechanisms, biomarkers, and clinical management",
-      "authors": [
-        "Yuxiang Yang",
-        "Shibing Zhou",
-        "Li Suxiong",
-        "Pengpeng Wang",
-        "Fuxiao Xiu",
-        "Yang Min",
-        "Chengwu Liu"
-      ],
-      "summary": "Canine cognitive dysfunction (CCD) is a common age-associated neurodegenerative disorder characterized by progressive changes in memory, learning, spatial orientation, social interaction, and awareness, with adverse consequences for canine welfare and caregiver quality of life. In addition to its clinical importance in veterinary medicine, CCD shares several behavioral and neuropathological features with Alzheimer’s disease (AD), making affected dogs a valuable comparative model of human brain aging.",
-      "publication_date": "2026-11-18",
-      "source": "Frontiers in Veterinary Science",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.3389/fvets.2026.1948204",
-      "doi": "10.3389/fvets.2026.1948204",
-      "work_type": "article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [
-        "canine cognitive dysfunction",
-        "age-related neurodegeneration",
-        "dogs",
-        "Alzheimer's disease",
-        "biomarkers",
-        "pathogenesis",
-        "clinical management",
-        "dog welfare"
-      ],
-      "has_abstract": true,
-      "signal_score": 44
+      "signal_score": 43
     },
     {
       "id": "7bd4246b02f74dd8",
@@ -2396,7 +2665,7 @@
         "qualia"
       ],
       "has_abstract": true,
-      "signal_score": 44
+      "signal_score": 43
     },
     {
       "id": "f8496c700cf1b3a6",
@@ -2435,7 +2704,65 @@
         "history of quantum mechanics"
       ],
       "has_abstract": true,
-      "signal_score": 44
+      "signal_score": 43
+    },
+    {
+      "id": "16b0f94c93d9dbe1",
+      "title": "Emergency Department Staff Perspectives on Deaf Culture and Communication Following Deaf-led Deaf Awareness Training: A Qualitative Content Analysis.",
+      "authors": [
+        "Hazelwood S",
+        "Dermer J",
+        "Wood N",
+        "Jordan F",
+        "Neville S."
+      ],
+      "summary": "New work indexed under “Emergency Department Staff Perspectives on Deaf Culture and Communication Following Deaf-led Deaf Awareness Training: A Qualitative Content Analysis..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-27",
+      "source": "J Emerg Nurs",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43106224",
+      "doi": "10.1016/j.jen.2026.10.017",
+      "work_type": "journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 42
+    },
+    {
+      "id": "3e35c927ad3d7a96",
+      "title": "Beyond Universal Coverage: How Help-Seeking Willingness and Perceived Effectiveness Moderate Mental Health Outcomes in Chinese School-Based Services.",
+      "authors": [
+        "Chen Q",
+        "Li P",
+        "Xin G",
+        "Xu J",
+        "Li N",
+        "Luo P",
+        "Gao J",
+        "Wang X",
+        "Wang Y."
+      ],
+      "summary": "New work indexed under “Beyond Universal Coverage: How Help-Seeking Willingness and Perceived Effectiveness Moderate Mental Health Outcomes in Chinese School-Based Services..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-27",
+      "source": "J Adolesc Health",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43106218",
+      "doi": "10.1016/j.jadohealth.2026.10.009",
+      "work_type": "journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 42
     },
     {
       "id": "a89e11a86f0d5522",
@@ -2458,7 +2785,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43104772",
       "doi": "10.1111/jocn.70678",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2467,7 +2794,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "ad7a9c6df7602ebe",
@@ -2484,7 +2811,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43104709",
       "doi": "10.1080/08039488.2026.2768795",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2493,7 +2820,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "71131a774d7a2ffe",
@@ -2513,7 +2840,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43104626",
       "doi": "10.1002/adma.75854",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2522,32 +2849,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
-    },
-    {
-      "id": "30a0fcf9971e66d2",
-      "title": "CASPR2 Antibody-Associated Neurological Disorders: Clinical Spectrum and Outcomes From a Pooled Analysis.",
-      "authors": [
-        "Du K",
-        "Wang H",
-        "Shi D."
-      ],
-      "summary": "New work indexed under “CASPR2 Antibody-Associated Neurological Disorders: Clinical Spectrum and Outcomes From a Pooled Analysis..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-27",
-      "source": "Ann Clin Transl Neurol",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43104241",
-      "doi": "10.1002/acn3.70590",
-      "work_type": "im; journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "e18bfe57c2e74033",
@@ -2566,7 +2868,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43104129",
       "doi": "10.1007/s00381-026-07536-x",
-      "work_type": "im; journal article; case reports",
+      "work_type": "journal article; case reports",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2575,7 +2877,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "fd9073398923ddd0",
@@ -2592,7 +2894,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43104043",
       "doi": "10.1038/s41415-026-0175-9",
-      "work_type": "im; review; journal article",
+      "work_type": "review; journal article",
       "evidence_label": "Review",
       "open_access": false,
       "cited_by_count": 0,
@@ -2601,7 +2903,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "a263e02ed8aecf7d",
@@ -2622,7 +2924,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43104000",
       "doi": "10.1177/03000605261511059",
-      "work_type": "im; journal article; observational study",
+      "work_type": "journal article; observational study",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2631,7 +2933,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "824810c90f5ebdb9",
@@ -2649,7 +2951,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43103997",
       "doi": "10.1177/10398562261508709",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2658,7 +2960,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "30e4deb7637096a2",
@@ -2682,7 +2984,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43103699",
       "doi": "10.1016/j.neuropsychologia.2026.109627",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2691,7 +2993,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "8ee18acfd825b057",
@@ -2719,7 +3021,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43103670",
       "doi": "10.1016/j.radonc.2026.111880",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2728,7 +3030,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "f58443bd20e6e22a",
@@ -2753,7 +3055,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43103452",
       "doi": "10.1055/a-3013-1276",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2762,7 +3064,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "dfe6e93bcd21d5f3",
@@ -2782,7 +3084,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43103273",
       "doi": "10.1016/j.aap.2026.108901",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2791,7 +3093,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "bf60a04e84787da8",
@@ -2812,7 +3114,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43103218",
       "doi": "10.1016/j.jclinane.2026.112374",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2821,7 +3123,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "44abd1c8ead7866f",
@@ -2840,7 +3142,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43102982",
       "doi": "10.1177/00031348261513880",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2849,7 +3151,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "734e8dfe09210873",
@@ -2867,7 +3169,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43102975",
       "doi": "10.1177/0265539x261512034",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2876,7 +3178,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "c251c62726f2aecc",
@@ -2892,7 +3194,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43102969",
       "doi": "10.1080/07448481.2026.2762995",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2901,7 +3203,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "fd4972cb603e28fd",
@@ -2923,7 +3225,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43102834",
       "doi": "10.5603/gpl.113095",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2932,36 +3234,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
-    },
-    {
-      "id": "4b4eddd910c9e86b",
-      "title": "Recent therapeutic strategies for HPV-Associated head and neck cancers.",
-      "authors": [
-        "Skinderowicz K",
-        "Łuniewska W",
-        "Kuźnicki J",
-        "Makieła M",
-        "Ordon K",
-        "Niezgódka P",
-        "Choromańska A."
-      ],
-      "summary": "New work indexed under “Recent therapeutic strategies for HPV-Associated head and neck cancers..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-27",
-      "source": "Med Oncol",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43102683",
-      "doi": "10.1007/s12032-026-03526-w",
-      "work_type": "im; review; journal article",
-      "evidence_label": "Review",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "95dde774579e7662",
@@ -3012,7 +3285,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43102651",
       "doi": "10.1007/s10072-026-09556-6",
-      "work_type": "comparative study; im; journal article",
+      "work_type": "comparative study; journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3021,7 +3294,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "cc4907e4c0ce3573",
@@ -3037,7 +3310,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43102578",
       "doi": "10.1007/s00246-026-04583-8",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3046,7 +3319,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "1eff521b46701c33",
@@ -3072,7 +3345,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43102539",
       "doi": "10.1007/s40264-026-01756-5",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3081,35 +3354,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
-    },
-    {
-      "id": "ea11defef7f2edbb",
-      "title": "'It's like a game of snakes and ladders… with too many snakes and not enough ladders.' Exploring the impact of haematopoietic stem cell transplantation on patients' socioeconomic wellbeing: a qualitative study.",
-      "authors": [
-        "Young L",
-        "Yiallouridou C",
-        "Dean K",
-        "Hart D",
-        "Danby R",
-        "Pugh G."
-      ],
-      "summary": "New work indexed under “'It's like a game of snakes and ladders… with too many snakes and not enough ladders.' Exploring the impact of haematopoietic stem cell transplantation on patients' socioeconomic wellbeing: a qualitative study..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-27",
-      "source": "Support Care Cancer",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43102529",
-      "doi": "10.1007/s00520-026-11465-5",
-      "work_type": "im; journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "47a4ae393f83f6a6",
@@ -3131,7 +3376,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43102506",
       "doi": "10.1007/s00520-026-11528-7",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3140,7 +3385,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "f88511a5f62eb533",
@@ -3171,7 +3416,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "33b4d05cf6d7f1db",
@@ -3201,7 +3446,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "a466230779f52d98",
@@ -3230,7 +3475,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "d70c5be22444a830",
@@ -3258,7 +3503,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "5cabce3e97d57a3b",
@@ -3283,7 +3528,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "4583cf345150d1f9",
@@ -3309,32 +3554,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
-    },
-    {
-      "id": "cd282e136b4e8410",
-      "title": "Bone tumours with wash-out on dynamic contrast-enhanced MRI: beyond giant cell tumour of bone.",
-      "authors": [
-        "Abelkis E",
-        "Navas Cañete A",
-        "van Langevelde K."
-      ],
-      "summary": "New work indexed under “Bone tumours with wash-out on dynamic contrast-enhanced MRI: beyond giant cell tumour of bone..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-27",
-      "source": "Insights Imaging",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43099215",
-      "doi": "10.1186/s13244-026-02461-8",
-      "work_type": "review; journal article",
-      "evidence_label": "Review",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "c24d3eb4fc5fab19",
@@ -3375,7 +3595,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "bc57ae7770f45cd9",
@@ -3412,7 +3632,7 @@
         "measurement design"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "97ea6d35cfced588",
@@ -3441,7 +3661,7 @@
         "rigidity theorems"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "0a1f87a1f8982a9b",
@@ -3476,7 +3696,7 @@
         "photoexcitation"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "5b0ec247be9951dc",
@@ -3502,16 +3722,54 @@
       ],
       "keywords": [
         "TREK-1",
-        "potassium channels",
-        "anesthetic mechanisms",
+        "general anesthesia mechanism",
         "membrane lipids",
         "channel gating",
-        "phosphatidylinositol 4,5-bisphosphate",
         "cholesterol",
-        "lysophospholipids"
+        "phosphatidylinositol 4,5-bisphosphate",
+        "lysophospholipids",
+        "membrane tension"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
+    },
+    {
+      "id": "73d1287b3e6b8140",
+      "title": "Canine cognitive dysfunction: an updated review of mechanisms, biomarkers, and clinical management",
+      "authors": [
+        "Yuxiang Yang",
+        "Shibing Zhou",
+        "Li Suxiong",
+        "Pengpeng Wang",
+        "Fuxiao Xiu",
+        "Yang Min",
+        "Chengwu Liu"
+      ],
+      "summary": "Canine cognitive dysfunction (CCD) is a common age-associated neurodegenerative disorder characterized by progressive changes in memory, learning, spatial orientation, social interaction, and awareness, with adverse consequences for canine welfare and caregiver quality of life. In addition to its clinical importance in veterinary medicine, CCD shares several behavioral and neuropathological features with Alzheimer’s disease (AD), making affected dogs a valuable comparative model of human brain aging.",
+      "publication_date": "2026-11-18",
+      "source": "Frontiers in Veterinary Science",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.3389/fvets.2026.1948204",
+      "doi": "10.3389/fvets.2026.1948204",
+      "work_type": "article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [
+        "canine cognitive dysfunction",
+        "age-related neurodegeneration",
+        "dogs",
+        "Alzheimer's disease",
+        "biomarkers",
+        "pathogenesis",
+        "clinical management",
+        "dog welfare"
+      ],
+      "has_abstract": true,
+      "signal_score": 42
     },
     {
       "id": "ce16a3c40cb3e221",
@@ -3545,7 +3803,7 @@
         "perception"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "2febd7cbfb0a1b16",
@@ -3581,7 +3839,7 @@
         "unconscious perception"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "86f8fcdf13374cc1",
@@ -3612,37 +3870,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "9587733d5878e70e",
-      "title": "Ginkgo leaf sign: a classical but underreported sign of subcutaneous emphysema in chest trauma.",
-      "authors": [
-        "Nagasubramanyam V",
-        "Pandey A",
-        "Yadav AK",
-        "Singh S",
-        "Mall SK",
-        "Meena A",
-        "Rajath B",
-        "Konda S."
-      ],
-      "summary": "New work indexed under “Ginkgo leaf sign: a classical but underreported sign of subcutaneous emphysema in chest trauma..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-26",
-      "source": "Int J Emerg Med",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43104315",
-      "doi": "10.1186/s12245-026-01440-6",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "f3d9f4d736bc4370",
@@ -3668,7 +3896,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "9cf0aa60bedce288",
@@ -3695,7 +3923,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "a4c50d644d841f36",
@@ -3723,7 +3951,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "17af9df0e42f90c6",
@@ -3748,7 +3976,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "6a0ea66aa298bed1",
@@ -3801,7 +4029,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "8f18d3384d95ad37",
@@ -3826,7 +4054,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "bc2271bb469666d5",
@@ -3853,7 +4081,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "b4072aa6196e17ec",
@@ -3879,7 +4107,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "cf6db6ef06629dfe",
@@ -3911,39 +4139,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "e4ae9c67af89e2d1",
-      "title": "Spatial Epidemiology of Breast Cancer Screening Uptake in India: Patterns, Clusters, Determinants and Decomposition.",
-      "authors": [
-        "Garg P",
-        "Halder P",
-        "Verma M",
-        "Krishnamoorthy Y",
-        "Gloria A",
-        "Rajaa S",
-        "Kumar S",
-        "Kaur N",
-        "Rohilla M",
-        "Goel A."
-      ],
-      "summary": "New work indexed under “Spatial Epidemiology of Breast Cancer Screening Uptake in India: Patterns, Clusters, Determinants and Decomposition..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-26",
-      "source": "J Epidemiol Glob Health",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43097085",
-      "doi": "10.1007/s44197-026-00672-2",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "3d5adae4bedc1f46",
@@ -3967,45 +4163,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "813fb86214e4b425",
-      "title": "Expert Consensus on Pediatric and Primary Care Practitioner Management of Atopic Dermatitis in Children.",
-      "authors": [
-        "Burshtein J",
-        "Rosenberg A",
-        "Baselga E",
-        "Bienstock J",
-        "Croce EA",
-        "Hebert AA",
-        "Irvine AD",
-        "Lio P",
-        "Spergel J",
-        "Yu J",
-        "Shah M",
-        "Bartley B",
-        "DeBusk L",
-        "Zakria D",
-        "Swanson E",
-        "Eichenfield L."
-      ],
-      "summary": "New work indexed under “Expert Consensus on Pediatric and Primary Care Practitioner Management of Atopic Dermatitis in Children..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-26",
-      "source": "Pediatr Dermatol",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43096771",
-      "doi": "10.1111/pde.70378",
-      "work_type": "review; journal article",
-      "evidence_label": "Review",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "7ac453abf1019833",
@@ -4037,7 +4195,7 @@
         "molecular structure"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "4583386c709ba082",
@@ -4065,7 +4223,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "20ceed61dc1c5941",
@@ -4093,7 +4251,7 @@
         "cs.IT"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "b1d8a32030d7a2fa",
@@ -4120,7 +4278,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "d6f0e68d58e358ce",
@@ -4147,7 +4305,7 @@
         "physics.ins-det"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "8c3b34b38dafc325",
@@ -4174,7 +4332,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "882aa81f12ec9e71",
@@ -4205,7 +4363,7 @@
         "physics.optics"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "0696151ee65eca5d",
@@ -4230,7 +4388,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "93a526c12423c53e",
@@ -4257,7 +4415,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "f0811e5c2278a021",
@@ -4285,7 +4443,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "5a46985ed264e8c2",
@@ -4310,7 +4468,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "5b554c1780ca3f4c",
@@ -4338,7 +4496,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "7a48595a399761b6",
@@ -4365,7 +4523,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "ad0a3dcec5167099",
@@ -4397,7 +4555,7 @@
         "cs.DS"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "5a324fc8a05f0a75",
@@ -4423,7 +4581,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "c0b65bef0f7d31ea",
@@ -4454,7 +4612,7 @@
         "math.DS"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "e60a5a7dd9741a15",
@@ -4480,7 +4638,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "18c87f845ba4b50b",
@@ -4506,7 +4664,7 @@
         "cs.CC"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "727107f907886340",
@@ -4534,7 +4692,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "767b6f2d2cb8c0a3",
@@ -4561,7 +4719,7 @@
         "cond-mat.str-el"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "a9ef2e16df32728a",
@@ -4590,7 +4748,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "120587a7973b1e19",
@@ -4618,7 +4776,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "f4edc0a762849803",
@@ -4644,7 +4802,7 @@
         "physics.optics"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "6c5244ca82a5f744",
@@ -4671,7 +4829,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "f845fe19d539e32b",
@@ -4700,7 +4858,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "e30f98fe9f48b15a",
@@ -4727,7 +4885,7 @@
         "cs.AR"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "5148f52d4d479545",
@@ -4762,7 +4920,7 @@
         "cs.AI"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "e977aa532435b0c2",
@@ -4791,7 +4949,7 @@
         "cs.IT"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "badcec0200f2acd7",
@@ -4818,7 +4976,7 @@
         "cond-mat.mes-hall"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "a964dc2808f29d58",
@@ -4846,7 +5004,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "0b6393d31f9d8c16",
@@ -4873,7 +5031,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "6ac020401d1cc86c",
@@ -4904,7 +5062,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "8e46feaef97542b8",
@@ -4932,7 +5090,7 @@
         "physics.atom-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "402caade100fbf1d",
@@ -4959,7 +5117,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "eea6498a724ac634",
@@ -4988,7 +5146,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "27cf446cb344307e",
@@ -5017,7 +5175,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "68f1080078596d9d",
@@ -5047,7 +5205,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "b76e530b15948b19",
@@ -5074,7 +5232,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "e4123ec1d4a1ef77",
@@ -5101,7 +5259,7 @@
         "cs.NE"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "4c58979947ff9417",
@@ -5127,7 +5285,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "5ec072d17c4bf36a",
@@ -5155,7 +5313,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "a977caaab27465bf",
@@ -5187,7 +5345,7 @@
         "cs.ET"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "497c3329e122750f",
@@ -5216,7 +5374,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "606e97552a78cf1e",
@@ -5241,7 +5399,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "b4879ceab0fde15b",
@@ -5266,7 +5424,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "3c1499bd86cf18ed",
@@ -5294,7 +5452,7 @@
         "cs.IT"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "1eecbeeaa11156f2",
@@ -5324,7 +5482,7 @@
         "cond-mat.str-el"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "2b34f2ea4a4405a8",
@@ -5352,7 +5510,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "20804a21d7c9a242",
@@ -5378,7 +5536,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "34c20430b731c233",
@@ -5403,7 +5561,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "29fc5e4b5b595f3e",
@@ -5428,7 +5586,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "38884191e0b96635",
@@ -5453,7 +5611,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "212314fb1ad4157e",
@@ -5483,7 +5641,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "a6ea32e77cfb443f",
@@ -5509,7 +5667,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "79a65f54d8741a82",
@@ -5543,7 +5701,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "3442e3f7cde6c4e1",
@@ -5569,7 +5727,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "c5cc7cce04f78023",
@@ -5600,7 +5758,7 @@
         "physics.optics"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "916807fb64325c53",
@@ -5627,7 +5785,7 @@
         "cs.LG"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "4d46cabb7efeaf07",
@@ -5653,7 +5811,7 @@
         "math-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "30a397c9e5a63251",
@@ -5680,7 +5838,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "db9deece95ec49bb",
@@ -5706,7 +5864,7 @@
         "cs.DS"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "fdecd62c092b4d54",
@@ -5732,7 +5890,7 @@
         "physics.optics"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "80c773dea7efc85f",
@@ -5758,7 +5916,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "d3f8870d717aa1ed",
@@ -5793,7 +5951,7 @@
         "physics.optics"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "e590863923c2ae1a",
@@ -5818,7 +5976,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "a4b6a29a018d6561",
@@ -5847,7 +6005,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "0eb4c28a7ca1b1fa",
@@ -5880,7 +6038,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "1c848e5cb636c5e8",
@@ -5908,7 +6066,7 @@
         "physics.app-ph"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "d5e64b4c1b424142",
@@ -5942,7 +6100,7 @@
         "somatosensory perception"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "d80b6542941c3ec8",
@@ -5969,7 +6127,7 @@
         "cs.AI"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "48f4850985d9f0f2",
@@ -6006,7 +6164,7 @@
         "autonomic measures"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "068e68b2e72b024d",
@@ -6040,7 +6198,7 @@
         "holographic dual"
       ],
       "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     },
     {
       "id": "0f3b0d6533182527",
@@ -6065,13 +6223,15 @@
       "keywords": [
         "consciousness",
         "boundary concept",
-        "reductive materialism",
-        "philosophy of mind",
-        "mind-body problem",
-        "phenomenal consciousness"
+        "hard problem of consciousness",
+        "first-person experience",
+        "phenomenal consciousness",
+        "explanatory pluralism",
+        "global workspace theory",
+        "integrated information theory"
       ],
       "has_abstract": true,
-      "signal_score": 41
+      "signal_score": 40
     },
     {
       "id": "bbcd86d7617a75b4",
@@ -6103,7 +6263,7 @@
         "innermost stable circular orbit"
       ],
       "has_abstract": true,
-      "signal_score": 41
+      "signal_score": 40
     },
     {
       "id": "7357deceaf0cfd09",
@@ -6134,7 +6294,7 @@
         "continuous spectrum"
       ],
       "has_abstract": true,
-      "signal_score": 41
+      "signal_score": 40
     },
     {
       "id": "9a2f174cbceed3f0",
@@ -6171,7 +6331,7 @@
         "decoherence"
       ],
       "has_abstract": true,
-      "signal_score": 41
+      "signal_score": 40
     },
     {
       "id": "b9ae3288c4921475",
@@ -6206,7 +6366,7 @@
         "quantum channel capacity"
       ],
       "has_abstract": true,
-      "signal_score": 41
+      "signal_score": 40
     },
     {
       "id": "2cf075203c4291cc",
@@ -6238,7 +6398,7 @@
         "responsible behavior"
       ],
       "has_abstract": true,
-      "signal_score": 41
+      "signal_score": 40
     },
     {
       "id": "141c5545b7d338c3",
@@ -6271,7 +6431,7 @@
         "quantum foundations"
       ],
       "has_abstract": true,
-      "signal_score": 41
+      "signal_score": 40
     },
     {
       "id": "b8bb3d3ace3b52e8",
@@ -6305,7 +6465,7 @@
         "emotional experience"
       ],
       "has_abstract": true,
-      "signal_score": 41
+      "signal_score": 40
     },
     {
       "id": "fc0b00ac7d8168aa",
@@ -6340,7 +6500,7 @@
         "trapped ions"
       ],
       "has_abstract": true,
-      "signal_score": 41
+      "signal_score": 40
     },
     {
       "id": "284626bd06a7f72b",
@@ -6377,7 +6537,7 @@
         "sample entropy"
       ],
       "has_abstract": true,
-      "signal_score": 41
+      "signal_score": 40
     },
     {
       "id": "00f8c6e5dcfdcdef",
@@ -6409,7 +6569,7 @@
         "relational realism"
       ],
       "has_abstract": true,
-      "signal_score": 40
+      "signal_score": 39
     },
     {
       "id": "d1b156b77410dafa",
@@ -6443,7 +6603,7 @@
         "bio-inspired optimization"
       ],
       "has_abstract": true,
-      "signal_score": 40
+      "signal_score": 39
     },
     {
       "id": "37391fba9b7094e8",
@@ -6477,7 +6637,7 @@
         "quantum memory"
       ],
       "has_abstract": true,
-      "signal_score": 40
+      "signal_score": 39
     },
     {
       "id": "41122a252f9c442a",
@@ -6509,7 +6669,7 @@
         "continuous quantum measurement"
       ],
       "has_abstract": true,
-      "signal_score": 40
+      "signal_score": 39
     },
     {
       "id": "6870f72e606896df",
@@ -6541,7 +6701,7 @@
         "charge readout"
       ],
       "has_abstract": true,
-      "signal_score": 40
+      "signal_score": 39
     },
     {
       "id": "41db7f9bf6516b4f",
@@ -6574,7 +6734,7 @@
         "working memory"
       ],
       "has_abstract": true,
-      "signal_score": 40
+      "signal_score": 39
     },
     {
       "id": "92aaa2e997f75c62",
@@ -6609,7 +6769,7 @@
         "measurement problem"
       ],
       "has_abstract": true,
-      "signal_score": 40
+      "signal_score": 39
     },
     {
       "id": "919eb9f0d3414a04",
@@ -6644,7 +6804,7 @@
         "coarse-graining"
       ],
       "has_abstract": true,
-      "signal_score": 40
+      "signal_score": 39
     },
     {
       "id": "46ded6892d282a36",
@@ -6680,7 +6840,7 @@
         "turbo codes"
       ],
       "has_abstract": true,
-      "signal_score": 40
+      "signal_score": 39
     },
     {
       "id": "217ad3e36857d5dc",
@@ -6714,7 +6874,7 @@
         "cognitive linguistics"
       ],
       "has_abstract": true,
-      "signal_score": 40
+      "signal_score": 39
     },
     {
       "id": "47222f2d66b422c1",
@@ -6754,7 +6914,7 @@
         "body temperature"
       ],
       "has_abstract": true,
-      "signal_score": 40
+      "signal_score": 39
     },
     {
       "id": "84a94c3cdb979af8",
@@ -6784,41 +6944,7 @@
         "quantum computing"
       ],
       "has_abstract": false,
-      "signal_score": 39
-    },
-    {
-      "id": "82348e0889ff178a",
-      "title": "Walking Alongside Indigenous Communities and Organizations to Enhance Health Programs: A Global Scoping Review Protocol on Indigenous-Led and Partnered Implementation Science",
-      "authors": [
-        "Dunn K",
-        "Crump L",
-        "Weight C",
-        "Lockwood E",
-        "Masching R",
-        "Scott N",
-        "Simpson C",
-        "Froelich-Chow A",
-        "Martin C",
-        "Lavallée J",
-        "Laritz R",
-        "Fontaine G."
-      ],
-      "summary": "New work indexed under “Walking Alongside Indigenous Communities and Organizations to Enhance Health Programs: A Global Scoping Review Protocol on Indigenous-Led and Partnered Implementation Science.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-26",
-      "source": "Europe PMC-indexed source",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PPR/PPR1378295",
-      "doi": "10.12688/f1000research.179526.2",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 39
+      "signal_score": 38
     },
     {
       "id": "f1a38cfc0b4e6719",
@@ -6840,17 +6966,17 @@
         "quantum"
       ],
       "keywords": [
-        "relational interpretation of quantum mechanics",
+        "relational quantum mechanics",
         "indeterminacy",
-        "double-slit interference",
+        "Wigner function",
+        "double-slit experiment",
+        "slit width",
+        "wave function collapse",
         "Schrödinger's cat",
-        "delayed-choice experiment",
-        "general intelligence",
-        "entanglement",
-        "coherent superposition"
+        "delayed-choice experiment"
       ],
       "has_abstract": true,
-      "signal_score": 39
+      "signal_score": 38
     },
     {
       "id": "3b6a81f61a09c02e",
@@ -6880,7 +7006,7 @@
         "spectral entanglement"
       ],
       "has_abstract": true,
-      "signal_score": 39
+      "signal_score": 38
     },
     {
       "id": "3beb52051bcf88b8",
@@ -6945,7 +7071,7 @@
         "outcome measurement"
       ],
       "has_abstract": true,
-      "signal_score": 39
+      "signal_score": 38
     },
     {
       "id": "23a3ffb7bdc78962",
@@ -6974,7 +7100,7 @@
         "multipartite correlations"
       ],
       "has_abstract": true,
-      "signal_score": 39
+      "signal_score": 38
     },
     {
       "id": "e72abb76b7f3187f",
@@ -7007,7 +7133,7 @@
         "Einstein-Bohr debate"
       ],
       "has_abstract": true,
-      "signal_score": 39
+      "signal_score": 38
     },
     {
       "id": "99d6124410793d78",
@@ -7040,7 +7166,7 @@
         "finite differences"
       ],
       "has_abstract": true,
-      "signal_score": 39
+      "signal_score": 38
     },
     {
       "id": "660447349eab46b4",
@@ -7075,36 +7201,7 @@
         "symmetry"
       ],
       "has_abstract": true,
-      "signal_score": 39
-    },
-    {
-      "id": "df035014109856b7",
-      "title": "Almost-quantum correlations violate information causality",
-      "authors": [
-        "Anandamay Das Bhowmik",
-        "Manik Banik"
-      ],
-      "summary": "Information causality (IC), a generalization of the no-signalling principle, states that communicating m classical bits cannot give the receiver access to more than m bits of information about the sender's independent data. Although IC holds in quantum theory and excludes a broad class of supra-quantum correlations, its validity for the almost-quantum set has remained open.",
-      "publication_date": "2026-11-11",
-      "source": "Research Square",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.21203/rs.3.rs-11606954/v1",
-      "doi": "10.21203/rs.3.rs-11606954/v1",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 2,
-      "domains": [
-        "quantum"
-      ],
-      "keywords": [
-        "information causality",
-        "no-signaling",
-        "communication complexity",
-        "data processing inequality"
-      ],
-      "has_abstract": true,
-      "signal_score": 39
+      "signal_score": 38
     },
     {
       "id": "bc94c7612edf1b84",
@@ -7135,39 +7232,172 @@
         "oddball paradigm"
       ],
       "has_abstract": true,
-      "signal_score": 39
+      "signal_score": 38
     },
     {
-      "id": "db8af961f22cb907",
-      "title": "Quantum reservoir networks based on decoherence-free subspaces",
+      "id": "08b4bba168ec7b35",
+      "title": "Isoflurane Anesthesia under Hyperoxic Conditions Shapes Cortical Hemodynamics and Photothrombotic Injury Severity in Mice: A Wide-Field Optical Imaging Study",
       "authors": [
-        "V. V. Akshay",
-        "M. V. Altaĭsky",
-        "N. E. Kaputkina"
+        "Lizunova NV",
+        "Kislukhina EN",
+        "Dubas VI",
+        "Alekseev VI",
+        "Surin AM",
+        "Bakaeva ZV."
       ],
-      "summary": "New work indexed under “Quantum reservoir networks based on decoherence-free subspaces.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-19",
-      "source": "Physics Letters A",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.1016/j.physleta.2026.132385",
-      "doi": "10.1016/j.physleta.2026.132385",
-      "work_type": "article",
-      "evidence_label": "Journal article",
-      "open_access": true,
+      "summary": "New work indexed under “Isoflurane Anesthesia under Hyperoxic Conditions Shapes Cortical Hemodynamics and Photothrombotic Injury Severity in Mice: A Wide-Field Optical Imaging Study.” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "Europe PMC-indexed source",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/PPR/PPR1380547",
+      "doi": "10.64898/2026.11.27.769604",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": false,
       "cited_by_count": 0,
       "domains": [
-        "quantum"
+        "neuroscience"
       ],
-      "keywords": [
-        "decoherence-free subspace",
-        "entanglement classification",
-        "product states",
-        "dynamical decoupling",
-        "quantum error correction",
-        "quantum machine learning"
-      ],
+      "keywords": [],
       "has_abstract": false,
-      "signal_score": 38
+      "signal_score": 37
+    },
+    {
+      "id": "13efed8c3ade492a",
+      "title": "Meditation as training: a 21-day digital loving-kindness curriculum for independent practice, developed for psychedelic preparation",
+      "authors": [
+        "McAlpine R",
+        "Major A",
+        "Kraft D",
+        "Litchy A",
+        "Seresin R",
+        "Razzaque F",
+        "Sparby T",
+        "Toomey B",
+        "Sacchet M."
+      ],
+      "summary": "New work indexed under “Meditation as training: a 21-day digital loving-kindness curriculum for independent practice, developed for psychedelic preparation.” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "Europe PMC-indexed source",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/PPR/PPR1380477",
+      "doi": "10.31234/osf.io/52yqd_v1",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 37
+    },
+    {
+      "id": "fb51aa477eeecbc3",
+      "title": "Meditation as training: a 21-day digital loving-kindness curriculum for independent practice, developed for psychedelic preparation",
+      "authors": [
+        "McAlpine R",
+        "Major A",
+        "Kraft D",
+        "Litchy A",
+        "Seresin R",
+        "Razzaque F",
+        "Sparby T",
+        "Toomey B",
+        "Sacchet M."
+      ],
+      "summary": "New work indexed under “Meditation as training: a 21-day digital loving-kindness curriculum for independent practice, developed for psychedelic preparation.” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "Europe PMC-indexed source",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/PPR/PPR1380476",
+      "doi": "10.31234/osf.io/52yqd",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 37
+    },
+    {
+      "id": "c82b44dd4e366580",
+      "title": "Stomach-Brain Coupling, Heartbeat-Evoked Potentials, and Interoceptive Appraisal for Body Dissatisfaction: An OPM-MEG Study",
+      "authors": [
+        "Stafford L",
+        "Aveyard R",
+        "Pike AC",
+        "Preston C."
+      ],
+      "summary": "New work indexed under “Stomach-Brain Coupling, Heartbeat-Evoked Potentials, and Interoceptive Appraisal for Body Dissatisfaction: An OPM-MEG Study.” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "Europe PMC-indexed source",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/PPR/PPR1380465",
+      "doi": "10.31234/osf.io/kg29b_v1",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 37
+    },
+    {
+      "id": "186199cc8af9a127",
+      "title": "Stomach-Brain Coupling, Heartbeat-Evoked Potentials, and Interoceptive Appraisal for Body Dissatisfaction: An OPM-MEG Study",
+      "authors": [
+        "Stafford L",
+        "Aveyard R",
+        "Pike AC",
+        "Preston C."
+      ],
+      "summary": "New work indexed under “Stomach-Brain Coupling, Heartbeat-Evoked Potentials, and Interoceptive Appraisal for Body Dissatisfaction: An OPM-MEG Study.” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "Europe PMC-indexed source",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/PPR/PPR1380464",
+      "doi": "10.31234/osf.io/kg29b",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 37
+    },
+    {
+      "id": "c08819b818efc7ae",
+      "title": "Prevalence of Asymptomatic Bacteriuria Among People Living in Imo State, Nigeria",
+      "authors": [
+        "E.§Emeka I."
+      ],
+      "summary": "New work indexed under “Prevalence of Asymptomatic Bacteriuria Among People Living in Imo State, Nigeria.” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-11-28",
+      "source": "Europe PMC-indexed source",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/PPR/PPR1380425",
+      "doi": "10.12688/f1000research.168822.2",
+      "work_type": "article",
+      "evidence_label": "Preprint",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 37
     },
     {
       "id": "aa1908f98e577476",
@@ -7199,186 +7429,6 @@
         "stochastic programming"
       ],
       "has_abstract": true,
-      "signal_score": 38
-    },
-    {
-      "id": "7479cfbc520fd466",
-      "title": "Non-Ordinary Visual Spaces, Self-Motion and Sense of Agency in Near-Death Experiences",
-      "authors": [
-        "Lerner F",
-        "Rocha dos Santos PC",
-        "Tahar G."
-      ],
-      "summary": "New work indexed under “Non-Ordinary Visual Spaces, Self-Motion and Sense of Agency in Near-Death Experiences.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-27",
-      "source": "Europe PMC-indexed source",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PPR/PPR1380197",
-      "doi": "10.64898/2026.11.26.769601",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 37
-    },
-    {
-      "id": "1e624e117813b29f",
-      "title": "Continuous Tracking of Subjective Visibility",
-      "authors": [
-        "López-Machuca M",
-        "Sanabria D",
-        "Garre-Frutos F."
-      ],
-      "summary": "New work indexed under “Continuous Tracking of Subjective Visibility.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-27",
-      "source": "Europe PMC-indexed source",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PPR/PPR1380090",
-      "doi": "10.31234/osf.io/8br3y_v1",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 37
-    },
-    {
-      "id": "e9d981ef555b4be3",
-      "title": "Continuous Tracking of Subjective Visibility",
-      "authors": [
-        "López-Machuca M",
-        "Sanabria D",
-        "Garre-Frutos F."
-      ],
-      "summary": "New work indexed under “Continuous Tracking of Subjective Visibility.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-27",
-      "source": "Europe PMC-indexed source",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PPR/PPR1380089",
-      "doi": "10.31234/osf.io/8br3y",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 37
-    },
-    {
-      "id": "7492ef101f3cef6e",
-      "title": "Worlding the Self: The Ecological Constitution of the Pattern Theory of Selflessness",
-      "authors": [
-        "Rajan SV."
-      ],
-      "summary": "New work indexed under “Worlding the Self: The Ecological Constitution of the Pattern Theory of Selflessness.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-27",
-      "source": "Europe PMC-indexed source",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PPR/PPR1380017",
-      "doi": "10.31234/osf.io/k4eja_v1",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 37
-    },
-    {
-      "id": "f199cdae5384c60f",
-      "title": "Worlding the Self: The Ecological Constitution of the Pattern Theory of Selflessness",
-      "authors": [
-        "Rajan SV."
-      ],
-      "summary": "New work indexed under “Worlding the Self: The Ecological Constitution of the Pattern Theory of Selflessness.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-27",
-      "source": "Europe PMC-indexed source",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PPR/PPR1380016",
-      "doi": "10.31234/osf.io/k4eja",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 37
-    },
-    {
-      "id": "d8a1809eab7ab3cc",
-      "title": "Heterogeneity in literacy profiles among adolescents and young adults: a multidimensional person-centered perspective to dyslexia",
-      "authors": [
-        "Lefèvre E",
-        "Duncan LG",
-        "Estelle A",
-        "AHMADI AE",
-        "Colé P",
-        "Cavalli E."
-      ],
-      "summary": "New work indexed under “Heterogeneity in literacy profiles among adolescents and young adults: a multidimensional person-centered perspective to dyslexia.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-27",
-      "source": "Europe PMC-indexed source",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PPR/PPR1380007",
-      "doi": "10.31234/osf.io/mfa49_v2",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 37
-    },
-    {
-      "id": "70ccffc31f2c0932",
-      "title": "The Feeling of Leaving the Body: A Phenomenological Study of Out-of-Body Experiences in Numadelic VR Near-Death Simulations",
-      "authors": [
-        "Andreu C",
-        "Troncoso A",
-        "Vidal J",
-        "Lecuona O",
-        "Bonnelle V",
-        "Hardy J",
-        "Montemayor J",
-        "Wall J",
-        "Glowacki D."
-      ],
-      "summary": "New work indexed under “The Feeling of Leaving the Body: A Phenomenological Study of Out-of-Body Experiences in Numadelic VR Near-Death Simulations.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-11-27",
-      "source": "Europe PMC-indexed source",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PPR/PPR1380000",
-      "doi": "10.31234/osf.io/kz9ru_v1",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
       "signal_score": 37
     }
   ]
