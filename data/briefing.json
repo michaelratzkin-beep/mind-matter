@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "title": "The latest signal",
-  "overview": "Today’s index contains 240 recent records. The strongest signals span Quantum physics, Consciousness / philosophy, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
+  "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Quantum physics, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
+    {
+      "domain": "consciousness",
+      "domain_label": "Consciousness / philosophy",
+      "title": "A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.",
+      "why_it_matters": "This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology, a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium, minimal to no awareness, experiential detachment, enhanced physicality, altered identity, imaginary/fantasy/visionary, and unity/mystical.",
+      "url": "https://doi.org/10.1037/cns0000431",
+      "signal_score": 77,
+      "evidence_label": "Journal article"
+    },
     {
       "domain": "quantum",
       "domain_label": "Quantum physics",
       "title": "Quantum Computing‐Based Artificial Intelligence for Robotics: A Systematic Review of Theoretical Foundations, Practical Applications, and Future Trends",
       "why_it_matters": "Introduction This systematic review explores the intersection of quantum computing and artificial intelligence (AI) in robotics, evaluating their theoretical underpinnings, practical applications, limitations, and emerging trends. Methods Peer‐reviewed studies published from 2008 to 2025 were systematically identified across major scientific databases.",
       "url": "https://doi.org/10.1002/spe.70127",
-      "signal_score": 68,
-      "evidence_label": "Review"
-    },
-    {
-      "domain": "consciousness",
-      "domain_label": "Consciousness / philosophy",
-      "title": "Transcranial Alternating Current Stimulation for Promoting Recovery of Consciousness in Patients With Early Disorders of Consciousness: A Randomized Controlled Trial",
-      "why_it_matters": "OBJECTIVE: This study aimed to evaluate the potential short-term therapeutic effect of transcranial alternating current stimulation (tACS) on the recovery of consciousness in patients with early disorders of consciousness (DOC). METHODS: A total of 60 patients with early DOC were randomly assigned, and 57 completed the primary outcome assessment and were included in the modified intention-to-treat analysis.",
-      "url": "https://doi.org/10.1002/brb3.71970",
       "signal_score": 67,
-      "evidence_label": "Journal article"
+      "evidence_label": "Review"
     },
     {
       "domain": "neuroscience",
       "domain_label": "Neuroscience",
-      "title": "Intravenous lidocaine reduces the propofol EC50 for loss of consciousness and intraoperative anesthetic consumption in gynecological laparoscopy: A randomized controlled trial.",
-      "why_it_matters": "New work indexed under “Intravenous lidocaine reduces the propofol EC50 for loss of consciousness and intraoperative anesthetic consumption in gynecological laparoscopy: A randomized controlled trial..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "url": "https://europepmc.org/article/MED/42708800",
-      "signal_score": 65,
+      "title": "Transcranial Alternating Current Stimulation for Promoting Recovery of Consciousness in Patients With Early Disorders of Consciousness: A Randomized Controlled Trial",
+      "why_it_matters": "OBJECTIVE: This study aimed to evaluate the potential short-term therapeutic effect of transcranial alternating current stimulation (tACS) on the recovery of consciousness in patients with early disorders of consciousness (DOC). METHODS: A total of 60 patients with early DOC were randomly assigned, and 57 completed the primary outcome assessment and were included in the modified intention-to-treat analysis.",
+      "url": "https://doi.org/10.1002/brb3.71970",
+      "signal_score": 66,
       "evidence_label": "Journal article"
     }
   ]

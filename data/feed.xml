@@ -4,7 +4,14 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 01:48:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:43:30 +0000</lastBuildDate>
+    <item>
+      <title>A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.</title>
+      <link>https://doi.org/10.1037/cns0000431</link>
+      <guid>fc89d76a55d3c3f5</guid>
+      <description>This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology, a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium, minimal to no awareness, experiential detachment, enhanced physicality, altered identity, imaginary/fantasy/visionary, and unity/mystical.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Quantum Computing‐Based Artificial Intelligence for Robotics: A Systematic Review of Theoretical Foundations, Practical Applications, and Future Trends</title>
       <link>https://doi.org/10.1002/spe.70127</link>
@@ -13,18 +20,18 @@
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Elusive phase transition in the replica limit of monitored systems</title>
+      <link>https://doi.org/10.1103/grg5-29g1</link>
+      <guid>48c3f85f79b2d591</guid>
+      <description>We study an exactly solvable model of monitored dynamics in a system of $N$ spin-$1/2$ particles with pairwise all-to-all noisy interactions, where each spin is continuously weakly measured along a random direction. Using the replica trick to incorporate the Born-rule weighting of measurement outcomes, we obtain an exact large-$N$ description of purification and of the statistics of local observables.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Transcranial Alternating Current Stimulation for Promoting Recovery of Consciousness in Patients With Early Disorders of Consciousness: A Randomized Controlled Trial</title>
       <link>https://doi.org/10.1002/brb3.71970</link>
       <guid>149bcd02779a2b2c</guid>
       <description>OBJECTIVE: This study aimed to evaluate the potential short-term therapeutic effect of transcranial alternating current stimulation (tACS) on the recovery of consciousness in patients with early disorders of consciousness (DOC). METHODS: A total of 60 patients with early DOC were randomly assigned, and 57 completed the primary outcome assessment and were included in the modified intention-to-treat analysis.</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Intravenous lidocaine reduces the propofol EC50 for loss of consciousness and intraoperative anesthetic consumption in gynecological laparoscopy: A randomized controlled trial.</title>
-      <link>https://europepmc.org/article/MED/42708800</link>
-      <guid>1a6a92b42e4b395e</guid>
-      <description>New work indexed under “Intravenous lidocaine reduces the propofol EC50 for loss of consciousness and intraoperative anesthetic consumption in gynecological laparoscopy: A randomized controlled trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Designing fault-tolerant blind quantum computation</title>
@@ -69,18 +76,18 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The many faces of contrast-associated encephalopathy: a systematic review.</title>
-      <link>https://europepmc.org/article/MED/42776609</link>
-      <guid>736b2c76f2e9e7f7</guid>
-      <description>New work indexed under “The many faces of contrast-associated encephalopathy: a systematic review..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Artificial Intelligence in Physics Research: Foundations, Applications and Challenges for Autonomous Scientific Discovery</title>
       <link>https://doi.org/10.62292/njp.v35(s).2026.781</link>
       <guid>6d2ab4db9cc8f119</guid>
       <description>Artificial intelligence (AI) is increasingly used across physics research, but claims that it now produces autonomous scientific discovery require careful scrutiny. This narrative review aims to synthesize evidence published between January 2014 and August 2026, together with earlier foundational works, on how AI is used in physics and to evaluate the extent to which its contributions amount to validated discovery rather than prediction.</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Effect of Regional Anesthetic Techniques on Postoperative Analgesic Efficacy in Pediatric Patients undergoing Circumcision: A Systematic Review and Network Meta-analysis.</title>
+      <link>https://europepmc.org/article/MED/43116383</link>
+      <guid>9543ad4345d6ca41</guid>
+      <description>New work indexed under “The Effect of Regional Anesthetic Techniques on Postoperative Analgesic Efficacy in Pediatric Patients undergoing Circumcision: A Systematic Review and Network Meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Heterogeneity in Depression and Suicidality Risk Among Vitiligo Patients: A Meta-Analysis of Adolescent Complexity and Subgroup Stratification.</title>
@@ -90,10 +97,17 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>&lt;b&gt;Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis&lt;/b&gt;.</title>
-      <link>https://europepmc.org/article/MED/42708792</link>
-      <guid>b361a4c79784895b</guid>
-      <description>New work indexed under “&lt;b&gt;Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis&lt;/b&gt;..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>The Impact of Aprotinin and Tranexamic Acid on ROTEM Analyses in Cardiac Surgery: a prospective, randomized, parallel-group trial.</title>
+      <link>https://europepmc.org/article/MED/43116382</link>
+      <guid>c9641854fa5cf960</guid>
+      <description>New work indexed under “The Impact of Aprotinin and Tranexamic Acid on ROTEM Analyses in Cardiac Surgery: a prospective, randomized, parallel-group trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Continuous epidural analgesia versus continuous lumbar erector spinae plane block for postoperative analgesia after hip replacement surgery: A randomized controlled trial.</title>
+      <link>https://europepmc.org/article/MED/43114825</link>
+      <guid>460cfa8ae50b42bc</guid>
+      <description>New work indexed under “Continuous epidural analgesia versus continuous lumbar erector spinae plane block for postoperative analgesia after hip replacement surgery: A randomized controlled trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -118,32 +132,18 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Classifying Altered States of Consciousness: [Comment on "Bringing Order to Disarray: A Consensus Taxonomy of Non-Ordinary (Altered) States of Consciousness" by E. Cardeña et al.].</title>
+      <link>https://europepmc.org/article/MED/43116156</link>
+      <guid>75399a72c4759f12</guid>
+      <description>New work indexed under “Classifying Altered States of Consciousness: [Comment on "Bringing Order to Disarray: A Consensus Taxonomy of Non-Ordinary (Altered) States of Consciousness" by E. Cardeña et al.]..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Associations of critical consciousness and positive youth development among Taiwanese indigenous early adolescents.</title>
       <link>https://europepmc.org/article/MED/42920357</link>
       <guid>65c89c095170efe7</guid>
       <description>New work indexed under “Associations of critical consciousness and positive youth development among Taiwanese indigenous early adolescents..” The source did not provide an abstract; read the original before evaluating its claims.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quantitative Measures Used to Evaluate Nutrition Incentive Programs in the United States: A Scoping Review.</title>
-      <link>https://europepmc.org/article/MED/41865275</link>
-      <guid>e1ea3dcf0b9e738a</guid>
-      <description>New work indexed under “Quantitative Measures Used to Evaluate Nutrition Incentive Programs in the United States: A Scoping Review..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>DoC-Informer: Automated Discrimination of Disorders of Consciousness Under Adaptive EEG Settings.</title>
-      <link>https://europepmc.org/article/MED/41758838</link>
-      <guid>4e6099dd12ab366e</guid>
-      <description>New work indexed under “DoC-Informer: Automated Discrimination of Disorders of Consciousness Under Adaptive EEG Settings..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Virtual reality for perioperative anxiety during regional anesthesia: a meta-analysis of randomized trials.</title>
-      <link>https://europepmc.org/article/MED/43110039</link>
-      <guid>e047d82f50f43538</guid>
-      <description>New work indexed under “Virtual reality for perioperative anxiety during regional anesthesia: a meta-analysis of randomized trials..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
