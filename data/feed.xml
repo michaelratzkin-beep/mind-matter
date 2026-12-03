@@ -4,12 +4,19 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 10:43:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:58:46 +0000</lastBuildDate>
     <item>
       <title>A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.</title>
       <link>https://doi.org/10.1037/cns0000431</link>
       <guid>fc89d76a55d3c3f5</guid>
       <description>This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology, a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium, minimal to no awareness, experiential detachment, enhanced physicality, altered identity, imaginary/fantasy/visionary, and unity/mystical.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quantum tomography of fermion pairs in e + e − collisions: Longitudinal beam polarization effects</title>
+      <link>https://doi.org/10.1103/l5x9-z6zh</link>
+      <guid>15e55ab61d326824</guid>
+      <description>We present a quantum tomography study of fermion pair production at future e + e − colliders, emphasizing how longitudinal beam polarization controls the two-qubit spin density matrix. We study the processes e + e − → t t ¯, e + e − → μ + μ − and Bhabha scattering e + e − → e + e −, representing the mass threshold behavior, the Z pole resonance, and the s / t -channel interplay.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -23,7 +30,7 @@
       <title>Elusive phase transition in the replica limit of monitored systems</title>
       <link>https://doi.org/10.1103/grg5-29g1</link>
       <guid>48c3f85f79b2d591</guid>
-      <description>We study an exactly solvable model of monitored dynamics in a system of $N$ spin-$1/2$ particles with pairwise all-to-all noisy interactions, where each spin is continuously weakly measured along a random direction. Using the replica trick to incorporate the Born-rule weighting of measurement outcomes, we obtain an exact large-$N$ description of purification and of the statistics of local observables.</description>
+      <description>We study an exactly solvable model of monitored dynamics in a system of N spin- 1 / 2 particles with pairwise all-to-all noisy interactions, where each spin is continuously weakly measured along a random direction. Using the replica trick to incorporate the Born-rule weighting of measurement outcomes, we obtain an exact large- N description of purification and of the statistics of local observables.</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -34,116 +41,109 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Designing fault-tolerant blind quantum computation</title>
-      <link>https://doi.org/10.1103/d396-73sy</link>
-      <guid>c3517f343b48a650</guid>
-      <description>Blind quantum computing (BQC) allows a client with limited quantum capabilities to delegate quantum computations to a more powerful server while hiding the computation. Existing protocols face significant challenges when scaling to large-scale fault-tolerant computations due to large communication overhead, photon losses, and low efficiencies.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Longitudinal associations between appearance-related social media consciousness and sleep in U.S. middle schoolers.</title>
-      <link>https://europepmc.org/article/MED/42928618</link>
-      <guid>b603241c0e96abb7</guid>
-      <description>New work indexed under “Longitudinal associations between appearance-related social media consciousness and sleep in U.S. middle schoolers..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>Network disruption in disorders of consciousness: a systematic review and coordinate-based meta-analysis.</title>
+      <link>https://europepmc.org/article/MED/43120117</link>
+      <guid>4273e4b43bb9e351</guid>
+      <description>New work indexed under “Network disruption in disorders of consciousness: a systematic review and coordinate-based meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Qutrit quantum neural network with non-commutative multi-subspace feature map</title>
-      <link>https://doi.org/10.1007/s42484-026-00473-7</link>
-      <guid>f0d49cb6be418511</guid>
-      <description>We present QNN-3L, a quantum neural network architecture based on three-level systems (qutrits) with longitudinal Ising-type couplings on a one-dimensional lattice. Starting from an explicit phenomenological multilevel Hamiltonian that includes local anharmonicity, diagonal couplings and resonant control pulses, we derive native selective rotations on computational subspaces and a nearest-neighbour controlled-\((Z)\) primitive.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Complexity of Defining Estimands in Cohort Stepped Wedge Cluster Randomized Trials With Endogenous Covariates: A Call for Awareness.</title>
-      <link>https://europepmc.org/article/MED/43102162</link>
-      <guid>64bc0429cf627cfc</guid>
-      <description>New work indexed under “The Complexity of Defining Estimands in Cohort Stepped Wedge Cluster Randomized Trials With Endogenous Covariates: A Call for Awareness..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>The One Who Looks: Consciousness, Care, and the Evolution of Culture</title>
+      <link>https://doi.org/10.67291/lruk1216</link>
+      <guid>159f8f58b24eb389</guid>
+      <description>SHA-256 of the PDF of this edition: 890aa6c5d3de52ba58f0f04d2435a8c046145c48c62cd8324f3775121df4b8cc</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Attitudes and Beliefs of Physiotherapists Towards Low Back Pain: A Systematic Review.</title>
-      <link>https://europepmc.org/article/MED/43104694</link>
-      <guid>af569d79fb879729</guid>
-      <description>New work indexed under “Attitudes and Beliefs of Physiotherapists Towards Low Back Pain: A Systematic Review..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>Exponential Advantage from One More Replica in Estimating Nonlinear Properties of Quantum States</title>
+      <link>https://doi.org/10.1103/tvd4-nx8f</link>
+      <guid>59561bc8321ea814</guid>
+      <description>Inferring nonlinear features of quantum states is fundamentally important across quantum information science, but remains challenging due to the intrinsic linearity of quantum mechanics. It is widely recognized that quantum memory and coherent operations help avoid exponential sample complexity, by mapping nonlinear properties onto linear observables over multiple copies of the target state.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Culture Shock and Adaptation Among Internationally Educated Nurses in the United Kingdom: A Systematic Review.</title>
-      <link>https://europepmc.org/article/MED/43104639</link>
-      <guid>32f491b525a1c5f7</guid>
-      <description>New work indexed under “Culture Shock and Adaptation Among Internationally Educated Nurses in the United Kingdom: A Systematic Review..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>Quantum ideas within the social and behavioral sciences: lessons from quantum physics and Q methodology</title>
+      <link>https://doi.org/10.1007/s11135-026-03106-0</link>
+      <guid>d5b6aa86db988792</guid>
+      <description>Questions pertaining to a quantum approach to social and behavioral science research have been ongoing for the last decade or more, with one side promoting this idea and the other rejecting it based upon the mind–body problem, consciousness, and humans existing on a macro-scale. Certainly, quantum physics was not universally accepted during its infancy.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Artificial Intelligence in Physics Research: Foundations, Applications and Challenges for Autonomous Scientific Discovery</title>
-      <link>https://doi.org/10.62292/njp.v35(s).2026.781</link>
-      <guid>6d2ab4db9cc8f119</guid>
-      <description>Artificial intelligence (AI) is increasingly used across physics research, but claims that it now produces autonomous scientific discovery require careful scrutiny. This narrative review aims to synthesize evidence published between January 2014 and August 2026, together with earlier foundational works, on how AI is used in physics and to evaluate the extent to which its contributions amount to validated discovery rather than prediction.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Effect of Regional Anesthetic Techniques on Postoperative Analgesic Efficacy in Pediatric Patients undergoing Circumcision: A Systematic Review and Network Meta-analysis.</title>
-      <link>https://europepmc.org/article/MED/43116383</link>
-      <guid>9543ad4345d6ca41</guid>
-      <description>New work indexed under “The Effect of Regional Anesthetic Techniques on Postoperative Analgesic Efficacy in Pediatric Patients undergoing Circumcision: A Systematic Review and Network Meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>Quantum Non-Separability and Mystical Union: Ontological Relationality, Mereological Holism, and the Limits of Theological Analogy</title>
+      <link>https://doi.org/10.5281/zenodo.24707625</link>
+      <guid>1ee42583ffd2bc0c</guid>
+      <description>This study investigates the philosophical and theological relationship between quantum non-separability and mystical union, proposing a disciplined analogical framework grounded in mereological holism and relational ontology. Historically, engagement between quantum mechanics and religion has oscillated between naive "quantum mysticism", which conflates mathematical formalism with human consciousness or telepathic unity and classical substance metaphysics, which treat individuals as self-sufficient atoms prior to…</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Heterogeneity in Depression and Suicidality Risk Among Vitiligo Patients: A Meta-Analysis of Adolescent Complexity and Subgroup Stratification.</title>
-      <link>https://europepmc.org/article/MED/42952473</link>
-      <guid>ea1c43816236beda</guid>
-      <description>New work indexed under “Heterogeneity in Depression and Suicidality Risk Among Vitiligo Patients: A Meta-Analysis of Adolescent Complexity and Subgroup Stratification..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Physics and Free Will: Causal Closure, Decoherence, and the Case for Human Choice as a Physical Process</title>
+      <link>https://doi.org/10.5281/zenodo.24706067</link>
+      <guid>390fb95c8e4d506f</guid>
+      <description>Whether human beings genuinely choose, or whether their actions are entirely the outcome of physical processes, is a central question at the intersection of physics, neuroscience and philosophy. Brian Greene’s argument that every particle in the human body obeys physical law challenges the idea of a will that acts independently of physical dynamics.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Impact of Aprotinin and Tranexamic Acid on ROTEM Analyses in Cardiac Surgery: a prospective, randomized, parallel-group trial.</title>
-      <link>https://europepmc.org/article/MED/43116382</link>
-      <guid>c9641854fa5cf960</guid>
-      <description>New work indexed under “The Impact of Aprotinin and Tranexamic Acid on ROTEM Analyses in Cardiac Surgery: a prospective, randomized, parallel-group trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <title>TMS ‐ EEG Characteristics of Residual Cortical Function in DOC Patients With Different Long‐Term Outcomes After Single‐Dose Zolpidem Administration</title>
+      <link>https://doi.org/10.1002/cns.71275</link>
+      <guid>a6a1f23c4b988be2</guid>
+      <description>OBJECTIVE: Zolpidem has been shown to enhance consciousness level in some patients with disorders of consciousness (DOC), but the neural mechanisms by which zolpidem improves outcomes in DOC patients remain unclear. METHODS: We recruited 30 DOC patients and conducted a placebo-controlled experiment.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Continuous epidural analgesia versus continuous lumbar erector spinae plane block for postoperative analgesia after hip replacement surgery: A randomized controlled trial.</title>
-      <link>https://europepmc.org/article/MED/43114825</link>
-      <guid>460cfa8ae50b42bc</guid>
-      <description>New work indexed under “Continuous epidural analgesia versus continuous lumbar erector spinae plane block for postoperative analgesia after hip replacement surgery: A randomized controlled trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Identifying the diagnostic and prognostic biomarkers of the disorders of consciousness: a scoping review.</title>
+      <link>https://europepmc.org/article/MED/43117720</link>
+      <guid>68b5845a374c3440</guid>
+      <description>New work indexed under “Identifying the diagnostic and prognostic biomarkers of the disorders of consciousness: a scoping review..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The functional fallacy: a diagnostic framework for functional claims in the psychology of consciousness</title>
-      <link>https://doi.org/10.3389/fpsyg.2026.1976104</link>
-      <guid>54d6508a28ee1aa5</guid>
-      <description>Scientific theories of consciousness (STOCs) routinely claim, in one form or another, that consciousness does something: that it confers a function and a behavioral or adaptive advantage. This paper asks what that claim can coherently amount to.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Hierarchical Equations of Motion for Single-Qubit Fixed and Randomized Superconducting Circuits under Composite $1/f$ and Random Telegraph Noise</title>
+      <link>http://arxiv.org/abs/2612.03743v1</link>
+      <guid>e3daba068c98f0c9</guid>
+      <description>Low-frequency longitudinal fluctuations in superconducting qubits often combine a broadband Gaussian 1/f background with strongly coupled discrete two-level fluctuators generating non-Gaussian random telegraph noise (RTN). We develop a deterministic, non-perturbative matrix product state framework coupling hierarchical equations of motion (HEOM) for the 1/f background to a configuration-resolved stochastic Liouville equation (SLE) for RTN (HEOM-SLE), and extend it to a deterministic randomized benchmarking…</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Consciousness, complexity, and clinical implications</title>
-      <link>https://doi.org/10.1007/s00429-026-03236-z</link>
-      <guid>23fb0d4393ccec7e</guid>
-      <description>Consciousness remains one of science's most challenging problems because it cannot be exhaustively characterized as a single function, computation, or behavior; it also refers to the presence and organization of subjective experience. This position paper integrates clinical neurology, neurophysiology, psychiatry, psychoanalysis, embodied cognition, moral neuroscience, theoretical physics, philosophy of mind, and neurotechnology.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Anatomical Variations of the Pes Anserinus and Implications for Graft Harvesting: A Systematic Review and Meta-Analysis.</title>
+      <link>https://europepmc.org/article/MED/43126312</link>
+      <guid>96b61cabb42de3b2</guid>
+      <description>New work indexed under “Anatomical Variations of the Pes Anserinus and Implications for Graft Harvesting: A Systematic Review and Meta-Analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Benchmarking and resource analysis for augmented-Lagrangian quantum Hamiltonian descent</title>
-      <link>https://doi.org/10.1103/pyzl-sllm</link>
-      <guid>2b42963648d8f382</guid>
-      <description>Quantum Hamiltonian Descent (QHD) is a continuous optimization algorithm based on simulating a time-dependent quantum Hamiltonian whose potential energy encodes the objective function and whose kinetic energy promotes exploration through quantum interference and tunneling. While QHD is formulated for unconstrained optimization, many real-world optimization problems are constrained and highly nonconvex.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Exposing Open-Boundary Spectra and Complex Momenta from Bulk Measurements</title>
+      <link>http://arxiv.org/abs/2612.04099v1</link>
+      <guid>3425c8587d1bdd5a</guid>
+      <description>In non-Hermitian systems, opening a boundary can reshape the bulk spectrum and introduce complex momenta, yet leaves deep-bulk dynamics unchanged. Here we show that probing a periodic bulk with a weak static potential exposes both the open-boundary spectrum and complex momenta in the first-order variation of the retarded Green's function.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Classifying Altered States of Consciousness: [Comment on "Bringing Order to Disarray: A Consensus Taxonomy of Non-Ordinary (Altered) States of Consciousness" by E. Cardeña et al.].</title>
-      <link>https://europepmc.org/article/MED/43116156</link>
-      <guid>75399a72c4759f12</guid>
-      <description>New work indexed under “Classifying Altered States of Consciousness: [Comment on "Bringing Order to Disarray: A Consensus Taxonomy of Non-Ordinary (Altered) States of Consciousness" by E. Cardeña et al.]..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Destruction of Anderson localization by Kerr nonlinearity in non-Hermitian disordered lattices</title>
+      <link>http://arxiv.org/abs/2612.03755v1</link>
+      <guid>2cf293705e1bf100</guid>
+      <description>Weak Kerr-type nonlinearity is known to destroy Anderson localization in Hermitian disordered lattices, leading to the spreading of initially localized wave packets. However, the interplay of disorder, nonlinearity, and asymmetric transport in non-Hermitian systems remains largely unexplored.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Associations of critical consciousness and positive youth development among Taiwanese indigenous early adolescents.</title>
-      <link>https://europepmc.org/article/MED/42920357</link>
-      <guid>65c89c095170efe7</guid>
-      <description>New work indexed under “Associations of critical consciousness and positive youth development among Taiwanese indigenous early adolescents..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Physics-informed neural-network control of nuclear-isomer population transfer in $^{229}\mathrm{Th}^{3+}$</title>
+      <link>http://arxiv.org/abs/2612.03393v1</link>
+      <guid>469965f659952a6f</guid>
+      <description>In conventional invariant-based shortcuts to adiabaticity, control fields are constructed from coherent dynamics, and the effects of spontaneous emission are evaluated subsequently. For population transfer to the nuclear isomer of $^{229}$Th via the hyperfine electronic bridge in $^{229}\mathrm{Th}^{3+}$, it is particularly important to account for spontaneous emission in the control design, since the spontaneous-emission rate of the intermediate electronic state far exceeds the available laser coupling strengths.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Self-Binding and Chiral Pairing in Microwave-Shielded Fermionic Polar Molecules: Physics-Guided Neural Quantum States</title>
+      <link>http://arxiv.org/abs/2612.03288v1</link>
+      <guid>34cce1d0482d1313</guid>
+      <description>Strong attraction can enhance $p$-wave pairing in microwave-shielded fermionic polar molecules while also favoring self-bound droplets. We develop a neural quantum-state description of this competition in quasi-two-dimensional fermionic molecules at zero temperature.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hybrid Quantum--Classical Proximal Policy Optimization with Variational Quantum Circuits</title>
+      <link>http://arxiv.org/abs/2612.02991v1</link>
+      <guid>2ff01c2f296cba31</guid>
+      <description>Variational quantum algorithms (VQAs) provide a promising route for leveraging noisy intermediate-scale quantum (NISQ) devices and quantum simulators in machine learning. In this work, we propose an end-to-end hybrid quantum--classical reinforcement learning (RL) architecture in which a variational quantum circuit (VQC) replaces the conventional deep neural network feature extractor.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
