@@ -4,7 +4,7 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 14:58:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:42:01 +0000</lastBuildDate>
     <item>
       <title>A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.</title>
       <link>https://doi.org/10.1037/cns0000431</link>
@@ -20,11 +20,25 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Compressibility of randomized quantum measurement records reveals entanglement and criticality</title>
+      <link>http://arxiv.org/abs/2612.06300v1</link>
+      <guid>702a4cbc159425e9</guid>
+      <description>Quantum correlations underlie emergent collective phenomena in many-body systems, including quantum phase transitions. Entanglement measures are powerful tools for characterizing these phenomena, but remain challenging to evaluate in large systems.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Quantum Computing‐Based Artificial Intelligence for Robotics: A Systematic Review of Theoretical Foundations, Practical Applications, and Future Trends</title>
       <link>https://doi.org/10.1002/spe.70127</link>
       <guid>43f61be8b78ad27a</guid>
       <description>Introduction This systematic review explores the intersection of quantum computing and artificial intelligence (AI) in robotics, evaluating their theoretical underpinnings, practical applications, limitations, and emerging trends. Methods Peer‐reviewed studies published from 2008 to 2025 were systematically identified across major scientific databases.</description>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hierarchical group-extended quantum Fourier transform for robust and interpretable quantum feature extraction</title>
+      <link>https://doi.org/10.1007/s11128-026-05389-6</link>
+      <guid>d428b249c2334886</guid>
+      <description>The Quantum Fourier Transform (QFT) is a fundamental technique for image feature extraction in quantum systems. However, its global spectral representation lacks local structural control, limiting its robustness on current noisy intermediate-scale quantum (NISQ) devices.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Elusive phase transition in the replica limit of monitored systems</title>
@@ -41,10 +55,17 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Network disruption in disorders of consciousness: a systematic review and coordinate-based meta-analysis.</title>
-      <link>https://europepmc.org/article/MED/43120117</link>
-      <guid>4273e4b43bb9e351</guid>
-      <description>New work indexed under “Network disruption in disorders of consciousness: a systematic review and coordinate-based meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>Italian validation of the social and family evaluation scale for informal caregivers of patients with disorders of consciousness: a multicenter study.</title>
+      <link>https://europepmc.org/article/MED/43130693</link>
+      <guid>5898bd28504a604f</guid>
+      <description>New work indexed under “Italian validation of the social and family evaluation scale for informal caregivers of patients with disorders of consciousness: a multicenter study..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Exponential Advantage from One More Replica in Estimating Nonlinear Properties of Quantum States</title>
+      <link>https://doi.org/10.1103/tvd4-nx8f</link>
+      <guid>59561bc8321ea814</guid>
+      <description>Inferring nonlinear features of quantum states is fundamentally important across quantum information science, but remains challenging due to the intrinsic linearity of quantum mechanics. It is widely recognized that quantum memory and coherent operations help avoid exponential sample complexity, by mapping nonlinear properties onto linear observables over multiple copies of the target state.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -55,11 +76,18 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Exponential Advantage from One More Replica in Estimating Nonlinear Properties of Quantum States</title>
-      <link>https://doi.org/10.1103/tvd4-nx8f</link>
-      <guid>59561bc8321ea814</guid>
-      <description>Inferring nonlinear features of quantum states is fundamentally important across quantum information science, but remains challenging due to the intrinsic linearity of quantum mechanics. It is widely recognized that quantum memory and coherent operations help avoid exponential sample complexity, by mapping nonlinear properties onto linear observables over multiple copies of the target state.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Toward a composite framework of consciousness: Integrating brain–body interactions, sentience, and neuroimaging in disorders of consciousness</title>
+      <link>https://doi.org/10.1162/imag.a.1477</link>
+      <guid>48f4850985d9f0f2</guid>
+      <description>The accurate assessment of consciousness in non-communicative patients remains a major challenge for neuroscience and clinical care. While behavioral scales such as the Coma Recovery Scale–Revised (CRS-R) provide standardized tools for diagnosis, they are limited by patients’ motor impairments and the absence of subjective report.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Amygdala processing beyond awareness: a review of evidence and integrated network model of emotional consciousness</title>
+      <link>https://europepmc.org/article/PMC/PMC13823481</link>
+      <guid>57921ab60da312a9</guid>
+      <description>New work indexed under “Amygdala processing beyond awareness: a review of evidence and integrated network model of emotional consciousness.” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Quantum ideas within the social and behavioral sciences: lessons from quantum physics and Q methodology</title>
@@ -76,73 +104,45 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Physics and Free Will: Causal Closure, Decoherence, and the Case for Human Choice as a Physical Process</title>
-      <link>https://doi.org/10.5281/zenodo.24706067</link>
-      <guid>390fb95c8e4d506f</guid>
-      <description>Whether human beings genuinely choose, or whether their actions are entirely the outcome of physical processes, is a central question at the intersection of physics, neuroscience and philosophy. Brian Greene’s argument that every particle in the human body obeys physical law challenges the idea of a will that acts independently of physical dynamics.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Benchmarking neural network estimation of entanglement monotones against crosstalk and readout errors</title>
+      <link>https://doi.org/10.1016/j.array.2026.101515</link>
+      <guid>60b3ba8bb1477154</guid>
+      <description>Accurate quantification of quantum entanglement in near-term quantum processors is critically challenged by hardware noise. Building upon established neural-network tomography and state-preparation-and-measurement (SPAM) mitigation paradigms, we benchmark a deep feedforward neural network framework tailored to estimate entanglement monotones—Concurrence for two-qubit systems and Logarithmic Negativity across a fixed 2 | 2 bipartition for four-qubit systems—under simulated coherent Z Z -crosstalk and asymmetric…</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>TMS ‐ EEG Characteristics of Residual Cortical Function in DOC Patients With Different Long‐Term Outcomes After Single‐Dose Zolpidem Administration</title>
-      <link>https://doi.org/10.1002/cns.71275</link>
-      <guid>a6a1f23c4b988be2</guid>
-      <description>OBJECTIVE: Zolpidem has been shown to enhance consciousness level in some patients with disorders of consciousness (DOC), but the neural mechanisms by which zolpidem improves outcomes in DOC patients remain unclear. METHODS: We recruited 30 DOC patients and conducted a placebo-controlled experiment.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Islamic moral consciousness and religious coping under Russian colonial rule: reinterpreting Abai Kunanbayev</title>
+      <link>https://europepmc.org/article/PMC/PMC13830072</link>
+      <guid>9d0737cdabb8197e</guid>
+      <description>New work indexed under “Islamic moral consciousness and religious coping under Russian colonial rule: reinterpreting Abai Kunanbayev.” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Identifying the diagnostic and prognostic biomarkers of the disorders of consciousness: a scoping review.</title>
-      <link>https://europepmc.org/article/MED/43117720</link>
-      <guid>68b5845a374c3440</guid>
-      <description>New work indexed under “Identifying the diagnostic and prognostic biomarkers of the disorders of consciousness: a scoping review..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>How We Missed the Mindloop: Why We Keep Reinventing the Hard Problem</title>
+      <link>https://doi.org/10.5281/zenodo.24686849</link>
+      <guid>01707a6510a038ff</guid>
+      <description>The Hard Problem asks why a physical system has experience. The question looks new. It is not.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Hierarchical Equations of Motion for Single-Qubit Fixed and Randomized Superconducting Circuits under Composite $1/f$ and Random Telegraph Noise</title>
-      <link>http://arxiv.org/abs/2612.03743v1</link>
-      <guid>e3daba068c98f0c9</guid>
-      <description>Low-frequency longitudinal fluctuations in superconducting qubits often combine a broadband Gaussian 1/f background with strongly coupled discrete two-level fluctuators generating non-Gaussian random telegraph noise (RTN). We develop a deterministic, non-perturbative matrix product state framework coupling hierarchical equations of motion (HEOM) for the 1/f background to a configuration-resolved stochastic Liouville equation (SLE) for RTN (HEOM-SLE), and extend it to a deterministic randomized benchmarking…</description>
+      <title>The Lard Problem: Why the Hard Problem Has Not Earned Its Split</title>
+      <link>https://doi.org/10.5281/zenodo.24686801</link>
+      <guid>5803e0f5e0d0ab71</guid>
+      <description>The Hard Problem asks why physical processing is accompanied by experience. Who established their separation? Chalmers’s zombie is your exact physical duplicate, stipulated to lack experiencing.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Anatomical Variations of the Pes Anserinus and Implications for Graft Harvesting: A Systematic Review and Meta-Analysis.</title>
-      <link>https://europepmc.org/article/MED/43126312</link>
-      <guid>96b61cabb42de3b2</guid>
-      <description>New work indexed under “Anatomical Variations of the Pes Anserinus and Implications for Graft Harvesting: A Systematic Review and Meta-Analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>Mechanism of What? From Neural Correlates to Experiencing Itself</title>
+      <link>https://doi.org/10.5281/zenodo.24686758</link>
+      <guid>2464809459cc504c</guid>
+      <description>Neuroscience approaches consciousness from the outside in. It records neural activity, reports, and behavior, then looks for experience among the measurements. But no measurement, on its own, can say what it is a measurement of.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Exposing Open-Boundary Spectra and Complex Momenta from Bulk Measurements</title>
-      <link>http://arxiv.org/abs/2612.04099v1</link>
-      <guid>3425c8587d1bdd5a</guid>
-      <description>In non-Hermitian systems, opening a boundary can reshape the bulk spectrum and introduce complex momenta, yet leaves deep-bulk dynamics unchanged. Here we show that probing a periodic bulk with a weak static potential exposes both the open-boundary spectrum and complex momenta in the first-order variation of the retarded Green's function.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Destruction of Anderson localization by Kerr nonlinearity in non-Hermitian disordered lattices</title>
-      <link>http://arxiv.org/abs/2612.03755v1</link>
-      <guid>2cf293705e1bf100</guid>
-      <description>Weak Kerr-type nonlinearity is known to destroy Anderson localization in Hermitian disordered lattices, leading to the spreading of initially localized wave packets. However, the interplay of disorder, nonlinearity, and asymmetric transport in non-Hermitian systems remains largely unexplored.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Physics-informed neural-network control of nuclear-isomer population transfer in $^{229}\mathrm{Th}^{3+}$</title>
-      <link>http://arxiv.org/abs/2612.03393v1</link>
-      <guid>469965f659952a6f</guid>
-      <description>In conventional invariant-based shortcuts to adiabaticity, control fields are constructed from coherent dynamics, and the effects of spontaneous emission are evaluated subsequently. For population transfer to the nuclear isomer of $^{229}$Th via the hyperfine electronic bridge in $^{229}\mathrm{Th}^{3+}$, it is particularly important to account for spontaneous emission in the control design, since the spontaneous-emission rate of the intermediate electronic state far exceeds the available laser coupling strengths.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Self-Binding and Chiral Pairing in Microwave-Shielded Fermionic Polar Molecules: Physics-Guided Neural Quantum States</title>
-      <link>http://arxiv.org/abs/2612.03288v1</link>
-      <guid>34cce1d0482d1313</guid>
-      <description>Strong attraction can enhance $p$-wave pairing in microwave-shielded fermionic polar molecules while also favoring self-bound droplets. We develop a neural quantum-state description of this competition in quasi-two-dimensional fermionic molecules at zero temperature.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hybrid Quantum--Classical Proximal Policy Optimization with Variational Quantum Circuits</title>
-      <link>http://arxiv.org/abs/2612.02991v1</link>
-      <guid>2ff01c2f296cba31</guid>
-      <description>Variational quantum algorithms (VQAs) provide a promising route for leveraging noisy intermediate-scale quantum (NISQ) devices and quantum simulators in machine learning. In this work, we propose an end-to-end hybrid quantum--classical reinforcement learning (RL) architecture in which a variational quantum circuit (VQC) replaces the conventional deep neural network feature extractor.</description>
+      <title>The Mindloop: Experience Is Occurring, Therefore I Am</title>
+      <link>https://doi.org/10.5281/zenodo.24686368</link>
+      <guid>5a07941af603d5ed</guid>
+      <description>These words are appearing now. Who reads them? Consciousness inquiry often begins with an organism, brain, soul, or functional system and asks how it has or produces experience, leading to the familiar Hard Problem.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
