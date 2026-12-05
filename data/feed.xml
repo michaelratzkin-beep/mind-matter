@@ -4,7 +4,7 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 20:42:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:20:22 +0000</lastBuildDate>
     <item>
       <title>A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.</title>
       <link>https://doi.org/10.1037/cns0000431</link>
@@ -55,10 +55,10 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Italian validation of the social and family evaluation scale for informal caregivers of patients with disorders of consciousness: a multicenter study.</title>
-      <link>https://europepmc.org/article/MED/43130693</link>
-      <guid>5898bd28504a604f</guid>
-      <description>New work indexed under “Italian validation of the social and family evaluation scale for informal caregivers of patients with disorders of consciousness: a multicenter study..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>The Mathematics of Communion: Dynamical Synchronization, Quantum Symmetry, and the Theology of Shared Mind</title>
+      <link>https://doi.org/10.5281/zenodo.24769634</link>
+      <guid>a0eac3286b5543a4</guid>
+      <description>This review evaluates a manuscript proposing a three-tier mathematical framework for shared cognition, integrating nonlinear dynamical systems, quantum-symmetry constraints, and theological concepts of communion. The author(s) argue that telepathy and masterminding are best understood as synchronization phenomena on coupled attractor landscapes, with quantum symmetry providing the formal language for "joint invariants" and theology supplying the normative interpretation of unity-without-fusion.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -90,6 +90,20 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Adaptive sensing beyond nonadaptive information limits: End-to-end codesign of geometry, policy, and inference</title>
+      <link>https://doi.org/10.1103/89c7-61d3</link>
+      <guid>2642f963f56d29b1</guid>
+      <description>Inverse design has transformed vast physical parameter spaces into a substrate for emergent functionality, raising the tantalizing prospect of migrating intelligence from the digital domain into the physical world itself. Sensing is a natural first setting for such a migration program, because the analog-to-digital interface imposes a hard bottleneck: By the data-processing inequality, information not captured by the hardware is irrecoverable by any downstream algorithm.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Structured coherence—a modern perspective on optical coherence as a resource: a tutorial</title>
+      <link>https://doi.org/10.1364/aop.608367</link>
+      <guid>3485dc0fd9feee53</guid>
+      <description>Optical coherence is a well-established branch of physical optics in which the statistical properties of fluctuating optical fields are described in terms of correlation functions over continuous spatial and temporal degrees of freedom (DoFs). Nevertheless, in any practical setting, only discrete DoFs are ever accessible experimentally (e.g., sampling the field with a detector array), and there are many settings in which the DoFs are intrinsically discrete (polarization or spatial modes).</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Quantum ideas within the social and behavioral sciences: lessons from quantum physics and Q methodology</title>
       <link>https://doi.org/10.1007/s11135-026-03106-0</link>
       <guid>d5b6aa86db988792</guid>
@@ -104,46 +118,32 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Benchmarking neural network estimation of entanglement monotones against crosstalk and readout errors</title>
-      <link>https://doi.org/10.1016/j.array.2026.101515</link>
-      <guid>60b3ba8bb1477154</guid>
-      <description>Accurate quantification of quantum entanglement in near-term quantum processors is critically challenged by hardware noise. Building upon established neural-network tomography and state-preparation-and-measurement (SPAM) mitigation paradigms, we benchmark a deep feedforward neural network framework tailored to estimate entanglement monotones—Concurrence for two-qubit systems and Logarithmic Negativity across a fixed 2 | 2 bipartition for four-qubit systems—under simulated coherent Z Z -crosstalk and asymmetric…</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Glaucoma and the risk of incident dementia: a systematic review and meta-analysis.</title>
+      <link>https://europepmc.org/article/MED/43139954</link>
+      <guid>0cde1b4c42a87650</guid>
+      <description>New work indexed under “Glaucoma and the risk of incident dementia: a systematic review and meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Islamic moral consciousness and religious coping under Russian colonial rule: reinterpreting Abai Kunanbayev</title>
-      <link>https://europepmc.org/article/PMC/PMC13830072</link>
-      <guid>9d0737cdabb8197e</guid>
-      <description>New work indexed under “Islamic moral consciousness and religious coping under Russian colonial rule: reinterpreting Abai Kunanbayev.” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Enhancing Regional COPD Care Through Guideline Implementation and Audit of a Postexacerbation Transition Bundle in China's County-Level Hospitals: Protocol for a Multicenter, Prospective, Cluster-Randomized Interventional Study (BRIDGE-COPD).</title>
+      <link>https://europepmc.org/article/MED/43131499</link>
+      <guid>6fedc6fa60c44ff8</guid>
+      <description>New work indexed under “Enhancing Regional COPD Care Through Guideline Implementation and Audit of a Postexacerbation Transition Bundle in China's County-Level Hospitals: Protocol for a Multicenter, Prospective, Cluster-Randomized Interventional Study (BRIDGE-COPD)..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>How We Missed the Mindloop: Why We Keep Reinventing the Hard Problem</title>
-      <link>https://doi.org/10.5281/zenodo.24686849</link>
-      <guid>01707a6510a038ff</guid>
-      <description>The Hard Problem asks why a physical system has experience. The question looks new. It is not.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Physics and Free Will: Causal Closure, Decoherence, and the Case for Human Choice as a Physical Process</title>
+      <link>https://doi.org/10.5281/zenodo.24706067</link>
+      <guid>390fb95c8e4d506f</guid>
+      <description>Whether human beings genuinely choose, or whether their actions are entirely the outcome of physical processes, is a central question at the intersection of physics, neuroscience and philosophy. Brian Greene’s argument that every particle in the human body obeys physical law challenges the idea of a will that acts independently of physical dynamics.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Lard Problem: Why the Hard Problem Has Not Earned Its Split</title>
-      <link>https://doi.org/10.5281/zenodo.24686801</link>
-      <guid>5803e0f5e0d0ab71</guid>
-      <description>The Hard Problem asks why physical processing is accompanied by experience. Who established their separation? Chalmers’s zombie is your exact physical duplicate, stipulated to lack experiencing.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mechanism of What? From Neural Correlates to Experiencing Itself</title>
-      <link>https://doi.org/10.5281/zenodo.24686758</link>
-      <guid>2464809459cc504c</guid>
-      <description>Neuroscience approaches consciousness from the outside in. It records neural activity, reports, and behavior, then looks for experience among the measurements. But no measurement, on its own, can say what it is a measurement of.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Mindloop: Experience Is Occurring, Therefore I Am</title>
-      <link>https://doi.org/10.5281/zenodo.24686368</link>
-      <guid>5a07941af603d5ed</guid>
-      <description>These words are appearing now. Who reads them? Consciousness inquiry often begins with an organism, brain, soul, or functional system and asks how it has or produces experience, leading to the familiar Hard Problem.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>TMS ‐ EEG Characteristics of Residual Cortical Function in DOC Patients With Different Long‐Term Outcomes After Single‐Dose Zolpidem Administration</title>
+      <link>https://doi.org/10.1002/cns.71275</link>
+      <guid>a6a1f23c4b988be2</guid>
+      <description>OBJECTIVE: Zolpidem has been shown to enhance consciousness level in some patients with disorders of consciousness (DOC), but the neural mechanisms by which zolpidem improves outcomes in DOC patients remain unclear. METHODS: We recruited 30 DOC patients and conducted a placebo-controlled experiment.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
