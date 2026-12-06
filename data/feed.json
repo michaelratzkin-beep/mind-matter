@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:20:22.618932+00:00",
+  "updated_at": "2026-12-06T20:21:32.505829+00:00",
   "lookback_days": 35,
   "sources": [
     "OpenAlex",
@@ -54,7 +54,7 @@
         "visionary experience"
       ],
       "has_abstract": true,
-      "signal_score": 74
+      "signal_score": 73
     },
     {
       "id": "15e55ab61d326824",
@@ -89,7 +89,7 @@
         "CHSH inequality"
       ],
       "has_abstract": true,
-      "signal_score": 70
+      "signal_score": 69
     },
     {
       "id": "702a4cbc159425e9",
@@ -120,7 +120,7 @@
         "cond-mat.dis-nn"
       ],
       "has_abstract": true,
-      "signal_score": 64
+      "signal_score": 63
     },
     {
       "id": "43f61be8b78ad27a",
@@ -155,45 +155,6 @@
         "medical robotics"
       ],
       "has_abstract": true,
-      "signal_score": 64
-    },
-    {
-      "id": "d428b249c2334886",
-      "title": "Hierarchical group-extended quantum Fourier transform for robust and interpretable quantum feature extraction",
-      "authors": [
-        "Chenhao Huang",
-        "Zijun Guo",
-        "Hongyang Ma",
-        "Xingkui Fan",
-        "Guoliang Shentu",
-        "Tianhui Qiu"
-      ],
-      "summary": "The Quantum Fourier Transform (QFT) is a fundamental technique for image feature extraction in quantum systems. However, its global spectral representation lacks local structural control, limiting its robustness on current noisy intermediate-scale quantum (NISQ) devices.",
-      "publication_date": "2026-12-03",
-      "source": "Quantum Information Processing",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.1007/s11128-026-05389-6",
-      "doi": "10.1007/s11128-026-05389-6",
-      "work_type": "article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 1,
-      "domains": [
-        "quantum",
-        "neuroscience",
-        "cross-domain"
-      ],
-      "keywords": [
-        "quantum Fourier transform",
-        "twiddle factors",
-        "noise robustness",
-        "NISQ devices",
-        "quantum feature extraction",
-        "quantum convolutional neural networks",
-        "superconducting quantum processors",
-        "image feature extraction"
-      ],
-      "has_abstract": true,
       "signal_score": 63
     },
     {
@@ -224,7 +185,7 @@
         "weak system-bath coupling"
       ],
       "has_abstract": true,
-      "signal_score": 63
+      "signal_score": 62
     },
     {
       "id": "149bcd02779a2b2c",
@@ -263,7 +224,46 @@
         "EEG"
       ],
       "has_abstract": true,
-      "signal_score": 63
+      "signal_score": 62
+    },
+    {
+      "id": "d428b249c2334886",
+      "title": "Hierarchical group-extended quantum Fourier transform for robust and interpretable quantum feature extraction",
+      "authors": [
+        "Chenhao Huang",
+        "Zijun Guo",
+        "Hongyang Ma",
+        "Xingkui Fan",
+        "Guoliang Shentu",
+        "Tianhui Qiu"
+      ],
+      "summary": "The Quantum Fourier Transform (QFT) is a fundamental technique for image feature extraction in quantum systems. However, its global spectral representation lacks local structural control, limiting its robustness on current noisy intermediate-scale quantum (NISQ) devices.",
+      "publication_date": "2026-12-03",
+      "source": "Quantum Information Processing",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.1007/s11128-026-05389-6",
+      "doi": "10.1007/s11128-026-05389-6",
+      "work_type": "article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 1,
+      "domains": [
+        "quantum",
+        "neuroscience",
+        "cross-domain"
+      ],
+      "keywords": [
+        "quantum Fourier transform",
+        "twiddle factors",
+        "noise robustness",
+        "NISQ devices",
+        "quantum feature extraction",
+        "quantum convolutional neural networks",
+        "superconducting quantum processors",
+        "image feature extraction"
+      ],
+      "has_abstract": true,
+      "signal_score": 61
     },
     {
       "id": "a0eac3286b5543a4",
@@ -297,7 +297,7 @@
         "decoherence"
       ],
       "has_abstract": true,
-      "signal_score": 62
+      "signal_score": 61
     },
     {
       "id": "59561bc8321ea814",
@@ -329,7 +329,7 @@
         "quantum advantage"
       ],
       "has_abstract": true,
-      "signal_score": 60
+      "signal_score": 59
     },
     {
       "id": "159f8f58b24eb389",
@@ -359,7 +359,7 @@
         "philosophy of mind"
       ],
       "has_abstract": true,
-      "signal_score": 60
+      "signal_score": 59
     },
     {
       "id": "48f4850985d9f0f2",
@@ -396,7 +396,41 @@
         "autonomic measures"
       ],
       "has_abstract": true,
-      "signal_score": 59
+      "signal_score": 58
+    },
+    {
+      "id": "b0a829446f29782b",
+      "title": "Needs Before Wanting: Homeostatic Regulation as the Ground of Motivation, and a Test for Artificial Systems",
+      "authors": [
+        "Jennifer Swisher"
+      ],
+      "summary": "Motivation is widely treated as a product of cognitive sophistication: make a system capable enough and goals follow. This paper argues the reverse. The capacity for wanting is grounded in need, meaning a regulatory state a system must maintain, can detect departures from and can act to correct.",
+      "publication_date": "2026-12-04",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.5281/zenodo.24814925",
+      "doi": "10.5281/zenodo.24814925",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": true,
+      "cited_by_count": 1,
+      "domains": [
+        "consciousness",
+        "neuroscience",
+        "cross-domain"
+      ],
+      "keywords": [
+        "motivation",
+        "homeostatic regulation",
+        "needs",
+        "wanting",
+        "conatus",
+        "interoception",
+        "artificial agents",
+        "addiction"
+      ],
+      "has_abstract": true,
+      "signal_score": 57
     },
     {
       "id": "57921ab60da312a9",
@@ -422,7 +456,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 58
+      "signal_score": 57
     },
     {
       "id": "2642f963f56d29b1",
@@ -449,11 +483,12 @@
         "adaptive sensing",
         "inverse design",
         "sensor geometry optimization",
+        "partially observable Markov decision processes",
         "data processing inequality",
         "analog-digital interface"
       ],
       "has_abstract": true,
-      "signal_score": 57
+      "signal_score": 56
     },
     {
       "id": "3485dc0fd9feee53",
@@ -477,12 +512,14 @@
       ],
       "keywords": [
         "partial coherence",
-        "integrated photonics",
+        "polarization modes",
+        "spatial modes",
         "optical information processing",
-        "optical communication"
+        "optical communication",
+        "integrated photonics"
       ],
       "has_abstract": true,
-      "signal_score": 57
+      "signal_score": 56
     },
     {
       "id": "d5b6aa86db988792",
@@ -516,7 +553,7 @@
         "philosophy of science"
       ],
       "has_abstract": true,
-      "signal_score": 57
+      "signal_score": 56
     },
     {
       "id": "1ee42583ffd2bc0c",
@@ -551,7 +588,42 @@
         "ontic structural realism"
       ],
       "has_abstract": true,
-      "signal_score": 57
+      "signal_score": 56
+    },
+    {
+      "id": "c99315563baf13c5",
+      "title": "Predictors of intraoperative seizures during craniotomy for resection of intracranial lesions: A systematic review and meta-analysis.",
+      "authors": [
+        "Kilgallon JL",
+        "Nawabi NLA",
+        "Patil D",
+        "Antony D",
+        "Kapogiannis TC",
+        "Patel U",
+        "Recio C",
+        "Wang A",
+        "Medeiros L",
+        "Hussein H",
+        "Kvilhaug M",
+        "Smith TR",
+        "Mekary RA."
+      ],
+      "summary": "New work indexed under “Predictors of intraoperative seizures during craniotomy for resection of intracranial lesions: A systematic review and meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-05",
+      "source": "Neurosurg Rev",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43142395",
+      "doi": "10.1007/s10143-026-04636-9",
+      "work_type": "im; review; journal article",
+      "evidence_label": "Review",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 55
     },
     {
       "id": "0cde1b4c42a87650",
@@ -573,7 +645,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43139954",
       "doi": "10.1007/s00417-026-07640-3",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -582,37 +654,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 56
-    },
-    {
-      "id": "6fedc6fa60c44ff8",
-      "title": "Enhancing Regional COPD Care Through Guideline Implementation and Audit of a Postexacerbation Transition Bundle in China's County-Level Hospitals: Protocol for a Multicenter, Prospective, Cluster-Randomized Interventional Study (BRIDGE-COPD).",
-      "authors": [
-        "Yang T",
-        "Zhang J",
-        "Chen Y",
-        "Huang K",
-        "Zou X",
-        "Lai Q",
-        "Cao G",
-        "Tayier Z."
-      ],
-      "summary": "New work indexed under “Enhancing Regional COPD Care Through Guideline Implementation and Audit of a Postexacerbation Transition Bundle in China's County-Level Hospitals: Protocol for a Multicenter, Prospective, Cluster-Randomized Interventional Study (BRIDGE-COPD)..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "JMIR Res Protoc",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43131499",
-      "doi": "10.2196/102845",
-      "work_type": "research-article; journal article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 56
+      "signal_score": 55
     },
     {
       "id": "390fb95c8e4d506f",
@@ -646,7 +688,7 @@
         "system-environment coupling"
       ],
       "has_abstract": true,
-      "signal_score": 56
+      "signal_score": 55
     },
     {
       "id": "a6a1f23c4b988be2",
@@ -686,7 +728,7 @@
         "long-term outcome prediction"
       ],
       "has_abstract": true,
-      "signal_score": 56
+      "signal_score": 55
     },
     {
       "id": "4d740b7a133f7a56",
@@ -719,7 +761,7 @@
         "execution time prediction"
       ],
       "has_abstract": true,
-      "signal_score": 55
+      "signal_score": 54
     },
     {
       "id": "324865a2a532f882",
@@ -747,7 +789,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 55
+      "signal_score": 54
     },
     {
       "id": "01707a6510a038ff",
@@ -781,7 +823,7 @@
         "embodied cognition"
       ],
       "has_abstract": true,
-      "signal_score": 55
+      "signal_score": 54
     },
     {
       "id": "5803e0f5e0d0ab71",
@@ -815,7 +857,7 @@
         "neuronal activity"
       ],
       "has_abstract": true,
-      "signal_score": 55
+      "signal_score": 54
     },
     {
       "id": "2464809459cc504c",
@@ -846,7 +888,7 @@
         "suffering"
       ],
       "has_abstract": true,
-      "signal_score": 55
+      "signal_score": 54
     },
     {
       "id": "5a07941af603d5ed",
@@ -877,7 +919,7 @@
         "animal consciousness"
       ],
       "has_abstract": true,
-      "signal_score": 55
+      "signal_score": 54
     },
     {
       "id": "440c5dc3ecd7ae2d",
@@ -893,7 +935,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138031",
       "doi": "10.1080/03007995.2026.2772126",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -902,7 +944,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 54
+      "signal_score": 53
     },
     {
       "id": "233f1c587b47c509",
@@ -918,7 +960,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43137771",
       "doi": "10.1007/s00540-026-03956-w",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -927,7 +969,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 54
+      "signal_score": 53
     },
     {
       "id": "f41f46f79782cfb1",
@@ -945,7 +987,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43137717",
       "doi": "10.1177/07334648261513600",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -954,7 +996,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 53
+      "signal_score": 52
     },
     {
       "id": "894ce83e7b88a275",
@@ -979,7 +1021,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 53
+      "signal_score": 52
     },
     {
       "id": "bb7f0292df0aaee9",
@@ -1013,7 +1055,7 @@
         "computer architecture"
       ],
       "has_abstract": true,
-      "signal_score": 53
+      "signal_score": 52
     },
     {
       "id": "69637a507614f729",
@@ -1036,9 +1078,18 @@
         "neuroscience",
         "cross-domain"
       ],
-      "keywords": [],
+      "keywords": [
+        "phenomenal experience",
+        "self-diagnosis",
+        "qualia",
+        "valence",
+        "predictive processing",
+        "large language models",
+        "artificial consciousness",
+        "neural dynamics"
+      ],
       "has_abstract": true,
-      "signal_score": 53
+      "signal_score": 52
     },
     {
       "id": "7193c8d951add83a",
@@ -1072,7 +1123,7 @@
         "propofol anesthesia"
       ],
       "has_abstract": true,
-      "signal_score": 53
+      "signal_score": 52
     },
     {
       "id": "1c4081f725e86bfa",
@@ -1103,7 +1154,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 53
+      "signal_score": 52
     },
     {
       "id": "8623cc59dd7b8510",
@@ -1134,7 +1185,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 53
+      "signal_score": 52
     },
     {
       "id": "b9c7e80cb2fc0fcd",
@@ -1161,7 +1212,34 @@
         "q-bio.NC"
       ],
       "has_abstract": true,
-      "signal_score": 53
+      "signal_score": 52
+    },
+    {
+      "id": "5e1d344e2e267ef3",
+      "title": "Dexmedetomidine versus Fentanyl as Adjuvants to Levobupivacaine in Thoracic Paravertebral Block for Mastectomy: A Randomized, Double-blind Study.",
+      "authors": [
+        "Anwar N",
+        "Bharati B",
+        "Kumar V",
+        "Priya N",
+        "Priye S."
+      ],
+      "summary": "New work indexed under “Dexmedetomidine versus Fentanyl as Adjuvants to Levobupivacaine in Thoracic Paravertebral Block for Mastectomy: A Randomized, Double-blind Study..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-03",
+      "source": "Ann Afr Med",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43142605",
+      "doi": "10.4103/aam.aam_513_26",
+      "work_type": "im; journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 52
     },
     {
       "id": "1af6048708041383",
@@ -1185,7 +1263,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 53
+      "signal_score": 52
     },
     {
       "id": "46fbdc2f1d559825",
@@ -1213,7 +1291,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 52
+      "signal_score": 51
     },
     {
       "id": "0121f3d24d5ef1e5",
@@ -1247,7 +1325,7 @@
         "philosophy of mind"
       ],
       "has_abstract": true,
-      "signal_score": 52
+      "signal_score": 51
     },
     {
       "id": "91af419c35f5b381",
@@ -1281,7 +1359,7 @@
         "wave functions"
       ],
       "has_abstract": true,
-      "signal_score": 52
+      "signal_score": 51
     },
     {
       "id": "c14390f950a44560",
@@ -1312,7 +1390,7 @@
         "metaphorical mapping"
       ],
       "has_abstract": true,
-      "signal_score": 51
+      "signal_score": 50
     },
     {
       "id": "270554deab6f3f04",
@@ -1347,7 +1425,7 @@
         "anticipation"
       ],
       "has_abstract": true,
-      "signal_score": 51
+      "signal_score": 50
     },
     {
       "id": "5b011f0cc08f1c51",
@@ -1379,7 +1457,7 @@
         "cosmopsychism"
       ],
       "has_abstract": true,
-      "signal_score": 51
+      "signal_score": 50
     },
     {
       "id": "02370a41b43ea724",
@@ -1412,7 +1490,7 @@
         "cellular automata"
       ],
       "has_abstract": true,
-      "signal_score": 51
+      "signal_score": 50
     },
     {
       "id": "6693b4c3dd3cbd23",
@@ -1447,7 +1525,7 @@
         "embodied cognition"
       ],
       "has_abstract": true,
-      "signal_score": 51
+      "signal_score": 50
     },
     {
       "id": "efa42d4680e9583b",
@@ -1474,7 +1552,7 @@
         "cs.AI"
       ],
       "has_abstract": true,
-      "signal_score": 51
+      "signal_score": 50
     },
     {
       "id": "2554544e5ae8d8bb",
@@ -1496,9 +1574,49 @@
       "domains": [
         "consciousness"
       ],
-      "keywords": [],
+      "keywords": [
+        "image of God",
+        "artificial intelligence",
+        "International Theological Commission",
+        "Thomism",
+        "functional image",
+        "human-machine comparison",
+        "theological anthropology"
+      ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
+    },
+    {
+      "id": "63e961930be43818",
+      "title": "Quantum Philosophy of the Cosmos: On the Wave Function of the Universe and Its Coherence",
+      "authors": [
+        "Artur Czerwiński"
+      ],
+      "summary": "The quantum status of the Universe, whether its fundamental state is pure or mixed, remains a central problem in the foundations of quantum mechanics and quantum cosmology. This paper contributes to the ongoing debate by analyzing the coherence of the Universe from two complementary perspectives: the theory of open quantum systems and foundational interpretations of quantum mechanics.",
+      "publication_date": "2026-12-04",
+      "source": "AppliedMath",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.3390/appliedmath6120211",
+      "doi": "10.3390/appliedmath6120211",
+      "work_type": "article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "quantum"
+      ],
+      "keywords": [
+        "wave function of the universe",
+        "quantum cosmology",
+        "open quantum systems",
+        "interpretation of quantum mechanics",
+        "mixed states",
+        "entanglement",
+        "environmental decoherence",
+        "density matrix"
+      ],
+      "has_abstract": true,
+      "signal_score": 49
     },
     {
       "id": "ff326de91e7f4e33",
@@ -1515,7 +1633,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138218",
       "doi": "10.1093/milmed/usag552",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -1524,7 +1642,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 50
+      "signal_score": 49
     },
     {
       "id": "f756503e27100dbf",
@@ -1553,7 +1671,7 @@
         "hep-lat"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
     },
     {
       "id": "08d5fda5e391c0e9",
@@ -1591,7 +1709,7 @@
         "chaotic attractors"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
     },
     {
       "id": "c2191f7f4175b28a",
@@ -1626,7 +1744,7 @@
         "qualia"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
     },
     {
       "id": "0daefbb2bacd03b6",
@@ -1634,7 +1752,7 @@
       "authors": [
         "C Jones"
       ],
-      "summary": "This paper establishes a biophysical hardware existence proof that vertebrate neural circuits can realize the four minimal operator-algebraic axioms of the Quantum Model of Computation (QMC) within the bounded single-excitation, spatial-mode subsector. Avoiding speculative claims of subatomic microtubule coherence, Bell nonlocality, or asymptotic BQP speedup, the framework treats biological circuits as domain-specific, Control-Plane-reprogrammable QMC application-specific integrated circuits (ASICs)—analogous to…",
+      "summary": "Discussions of quantum computation in neuroscience have historically conflated the abstract Quantum Model of Computation (QMC) with hypotheses requiring fragile subatomic coherence in warm biological tissue or super-polynomial asymptotic speedup (BQP ≠ BPP). Here we establish a substrate-independent hardware existence proof demonstrating that standard macroscopic neurobiological mechanisms realize the single-excitation, spatial-mode subsector of QMC—satisfying all four canonical operator-algebraic postulates of…",
       "publication_date": "2026-11-30",
       "source": "Zenodo (CERN European Organization for Nuclear Research)",
       "source_provider": "OpenAlex",
@@ -1660,7 +1778,7 @@
         "anti-Hebbian plasticity"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
     },
     {
       "id": "e8dd6134e1d36e3a",
@@ -1694,7 +1812,7 @@
         "near-death experiences"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
     },
     {
       "id": "bedb019fcd725bab",
@@ -1722,7 +1840,7 @@
         "cs.CY"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
     },
     {
       "id": "10bcad685db19755",
@@ -1752,7 +1870,7 @@
         "cs.AI"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
     },
     {
       "id": "54d6508a28ee1aa5",
@@ -1786,7 +1904,7 @@
         "supervenience"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
     },
     {
       "id": "23fb0d4393ccec7e",
@@ -1839,7 +1957,7 @@
         "sleep"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
     },
     {
       "id": "ec748c67ac9dcd0a",
@@ -1865,7 +1983,38 @@
         "natural philosophy"
       ],
       "has_abstract": true,
-      "signal_score": 50
+      "signal_score": 49
+    },
+    {
+      "id": "f77e4c26bb3f085f",
+      "title": "The six exiles of cognition and the enactivist turn",
+      "authors": [
+        "Léo Peruzzo Júnior"
+      ],
+      "summary": "The aim of this article is to analyze the exiles of cognition, showing how the historical-philosophical tradition on the subject can be characterized as a formalizing effort aimed at distancing cognition from its ties to nature and biological processes. While rationality, on the one hand, was elevated to a central criterion, evolutionary dynamics (adaptive processes of variation and selection over time), on the other, were marginalized.",
+      "publication_date": "2026-12-03",
+      "source": "Ethics in Science and Environmental Politics",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.3354/esep00237",
+      "doi": "10.3354/esep00237",
+      "work_type": "article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "consciousness"
+      ],
+      "keywords": [
+        "enactivism",
+        "philosophy of mind",
+        "rationality",
+        "evolutionary theory",
+        "mind-body problem",
+        "epistemic responsibility",
+        "environmental ethics"
+      ],
+      "has_abstract": true,
+      "signal_score": 48
     },
     {
       "id": "fb1f5c6332a6065e",
@@ -1888,9 +2037,18 @@
       "domains": [
         "quantum"
       ],
-      "keywords": [],
+      "keywords": [
+        "hybrid quantum-classical methods",
+        "quantum advantage",
+        "drug discovery",
+        "molecular design",
+        "quantum generative models",
+        "strongly correlated electrons",
+        "transition metal coordination",
+        "excited-state processes"
+      ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
     },
     {
       "id": "f9bc434b63c6496b",
@@ -1918,7 +2076,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
     },
     {
       "id": "5433aea1ef3de709",
@@ -1949,7 +2107,7 @@
         "decision-making"
       ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
     },
     {
       "id": "a5d8d65fbbd86c55",
@@ -1981,7 +2139,7 @@
         "quantum simulation"
       ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
     },
     {
       "id": "c6239a809ec579ca",
@@ -2016,7 +2174,7 @@
         "trapped ions"
       ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
     },
     {
       "id": "219d410de92b0593",
@@ -2044,13 +2202,14 @@
         "artificial intelligence",
         "extended reality",
         "clinical anesthesia",
-        "virtual reality",
-        "augmented reality",
-        "clinical applications of AI",
-        "anaesthetic practice"
+        "intraoperative decision support",
+        "perioperative risk prediction",
+        "anesthesiology education",
+        "simulation",
+        "preoperative anxiety"
       ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
     },
     {
       "id": "63270aab726b6c29",
@@ -2084,7 +2243,7 @@
         "noise equivalent power"
       ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
     },
     {
       "id": "0fdecb293edcc8d7",
@@ -2118,7 +2277,7 @@
         "emergence of consciousness"
       ],
       "has_abstract": true,
-      "signal_score": 49
+      "signal_score": 48
     },
     {
       "id": "598114a1c47ad352",
@@ -2152,7 +2311,7 @@
         "meaning-making"
       ],
       "has_abstract": true,
-      "signal_score": 48
+      "signal_score": 47
     },
     {
       "id": "6eb563435efcff54",
@@ -2184,7 +2343,7 @@
         "depolarizing channel"
       ],
       "has_abstract": true,
-      "signal_score": 48
+      "signal_score": 47
     },
     {
       "id": "944b37d1674c618e",
@@ -2213,7 +2372,7 @@
         "ModelNet40"
       ],
       "has_abstract": true,
-      "signal_score": 48
+      "signal_score": 47
     },
     {
       "id": "bf8fa830d642deb9",
@@ -2245,7 +2404,7 @@
         "philosophy of science"
       ],
       "has_abstract": true,
-      "signal_score": 48
+      "signal_score": 47
     },
     {
       "id": "3a9f8285e28cf7e9",
@@ -2279,7 +2438,7 @@
         "psychotherapy"
       ],
       "has_abstract": true,
-      "signal_score": 48
+      "signal_score": 47
     },
     {
       "id": "da7841759dc86c89",
@@ -2313,7 +2472,7 @@
         "information scrambling"
       ],
       "has_abstract": true,
-      "signal_score": 48
+      "signal_score": 47
     },
     {
       "id": "7dc4e2c37ba437e8",
@@ -2354,7 +2513,36 @@
         "principal component analysis"
       ],
       "has_abstract": true,
-      "signal_score": 48
+      "signal_score": 47
+    },
+    {
+      "id": "779763db092e1031",
+      "title": "THE LESS COMMON FORMS OF REFLEX SYNCOPE: A Review of Their Frequency and Clinical Features.",
+      "authors": [
+        "Shabbir A",
+        "Reyes JL",
+        "Keller C",
+        "Fedje M",
+        "Kosmopoulos M",
+        "Lis M",
+        "Benditt D."
+      ],
+      "summary": "New work indexed under “THE LESS COMMON FORMS OF REFLEX SYNCOPE: A Review of Their Frequency and Clinical Features..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-05",
+      "source": "Trends Cardiovasc Med",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43143164",
+      "doi": "10.1016/j.tcm.2026.11.004",
+      "work_type": "im; review; journal article",
+      "evidence_label": "Review",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 46
     },
     {
       "id": "349498ea907f8506",
@@ -2388,7 +2576,7 @@
         "ergodicity breaking"
       ],
       "has_abstract": true,
-      "signal_score": 47
+      "signal_score": 46
     },
     {
       "id": "151bc701506024d6",
@@ -2421,7 +2609,7 @@
         "feasibility study"
       ],
       "has_abstract": true,
-      "signal_score": 47
+      "signal_score": 46
     },
     {
       "id": "c88741adab77df24",
@@ -2448,7 +2636,7 @@
         "time in quantum theory"
       ],
       "has_abstract": true,
-      "signal_score": 47
+      "signal_score": 46
     },
     {
       "id": "71065c5d66266a9e",
@@ -2502,75 +2690,7 @@
         "SNAP-25"
       ],
       "has_abstract": true,
-      "signal_score": 47
-    },
-    {
-      "id": "a61b1f3497e1bebf",
-      "title": "The Single Shape of Reality: Deriving the Map of Physical Law from One Comparison Structure",
-      "authors": [
-        "Jonathan Washburn"
-      ],
-      "summary": "Physical science is customarily taught as an archipelago of separate theories—quantum mechanics, general relativity, gauge theory, thermodynamics, chemistry, condensed matter, and cosmology—joined by empirical constants. Here we exhibit the live Recognition Physics map (recognitionphysics.org/map/)—4,261 named statements across fifteen domains—as one rigid mathematical shape.",
-      "publication_date": "2026-11-27",
-      "source": "OpenAlex-indexed source",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.67347/pith.preprint.2026.000099",
-      "doi": "10.67347/pith.preprint.2026.000099",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "consciousness",
-        "quantum",
-        "cross-domain"
-      ],
-      "keywords": [
-        "Recognition Physics",
-        "D4 root system",
-        "rigidity theorems",
-        "Lean 4 formal verification",
-        "Born rule",
-        "Maxwell stress tensor",
-        "Yang-Mills theory",
-        "spacetime dimensionality"
-      ],
-      "has_abstract": true,
-      "signal_score": 47
-    },
-    {
-      "id": "dfb49eb0fbf012fa",
-      "title": "The Single Shape of Reality: Deriving the Map of Physical Law from One Comparison Structure",
-      "authors": [
-        "Jonathan Washburn"
-      ],
-      "summary": "Physical science is customarily taught as an archipelago of separate theories—quantum mechanics, general relativity, gauge theory, thermodynamics, chemistry, condensed matter, and cosmology—joined by empirical constants. Here we exhibit the live Recognition Physics map (recognitionphysics.org/map/)—4,258 physical statements across fifteen domains—as one rigid mathematical shape.",
-      "publication_date": "2026-11-27",
-      "source": "OpenAlex-indexed source",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.67347/pith.preprint.2026.000101",
-      "doi": "10.67347/pith.preprint.2026.000101",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "consciousness",
-        "quantum",
-        "cross-domain"
-      ],
-      "keywords": [
-        "Recognition Physics",
-        "D4 root system",
-        "rigidity theorems",
-        "Lean 4 formal verification",
-        "Maxwell stress tensor",
-        "Born rule",
-        "Gray code",
-        "dimensional analysis"
-      ],
-      "has_abstract": true,
-      "signal_score": 47
+      "signal_score": 46
     },
     {
       "id": "eb65172122911c29",
@@ -2594,7 +2714,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138354",
       "doi": "10.1371/journal.pone.0354064",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2603,7 +2723,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
       "id": "8e7f513d5194d1ef",
@@ -2618,7 +2738,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43137690",
       "doi": "10.1007/s11881-026-00392-z",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -2627,7 +2747,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
       "id": "78d4f9f86f6a9a28",
@@ -2656,7 +2776,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
       "id": "df0ef0b6af753162",
@@ -2683,40 +2803,36 @@
         "hep-ph"
       ],
       "has_abstract": true,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
-      "id": "76cf68f912d974da",
-      "title": "Infraslow dynamics track subjective experience during NREM sleep",
+      "id": "45d15b52f1e8cabd",
+      "title": "Snakes on a Hyper-Plane: Dynamical and Ontological Locality in Everettian Quantum Mechanics",
       "authors": [
-        "Marzoli D",
-        "Pietrogiacomi F",
-        "Michalak AP",
-        "Bergamo D",
-        "Basanisi R",
-        "Elce V",
-        "Legendre GYT",
-        "Bodizs R",
-        "Bernardi G."
+        "Travis Norsen"
       ],
-      "summary": "New work indexed under “Infraslow dynamics track subjective experience during NREM sleep.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Europe PMC-indexed source",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PPR/PPR1385016",
-      "doi": "10.64898/2026.12.03.771009",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": false,
-      "cited_by_count": 0,
+      "summary": "New work indexed under “Snakes on a Hyper-Plane: Dynamical and Ontological Locality in Everettian Quantum Mechanics.” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-01",
+      "source": "Foundations of Physics",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.1007/s10701-026-00953-7",
+      "doi": "10.1007/s10701-026-00953-7",
+      "work_type": "article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 1,
       "domains": [
-        "consciousness",
-        "neuroscience",
-        "cross-domain"
+        "quantum"
       ],
-      "keywords": [],
+      "keywords": [
+        "Everettian quantum mechanics",
+        "non-separability",
+        "reduced density matrix",
+        "relativistic causality",
+        "past light cone"
+      ],
       "has_abstract": false,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
       "id": "74b9d84540eaa2b2",
@@ -2751,7 +2867,7 @@
         "low-power devices"
       ],
       "has_abstract": true,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
       "id": "8deb25c02b80e703",
@@ -2786,7 +2902,7 @@
         "CaMKII"
       ],
       "has_abstract": true,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
       "id": "cac0737a861e5930",
@@ -2822,39 +2938,299 @@
         "hypernymy"
       ],
       "has_abstract": true,
-      "signal_score": 46
+      "signal_score": 45
     },
     {
-      "id": "5d4ad89dcb86b531",
-      "title": "Universal Basic Capital: A Review of Economic Implications of Robotized Wealth Distribution",
+      "id": "27770c0e9e775313",
+      "title": "Quantum Computing in Banking from Theoretical Foundations to Production-Ready Applications",
       "authors": [
-        "Luka Chkheidze"
+        "Deepak Balmiki"
       ],
-      "summary": "Automation, artificial intelligence, and robotics are reshaping the structure of the global economy. While these technologies raise productivity, they also concentrate returns among the owners of automated capital and widen the gap between labour income and capital income.",
-      "publication_date": "2026-11-27",
-      "source": "Longevity Horizon",
+      "summary": "Quantum computing offers a computational framework with potential applications infinancial services, although its practical value depends on algorithmic suitability, hardwarecapability, and implementation cost. This paper presents a narrative overview of the historical foundations of quantum computing, its principal computational mechanisms, and itsimplications for banking.",
+      "publication_date": "2026-12-05",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
       "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.65649/7nxcj760",
-      "doi": "10.65649/7nxcj760",
-      "work_type": "article",
-      "evidence_label": "Journal article",
+      "url": "https://doi.org/10.5281/zenodo.24850306",
+      "doi": "10.5281/zenodo.24850306",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
       "open_access": true,
       "cited_by_count": 0,
       "domains": [
         "quantum"
       ],
       "keywords": [
-        "robot taxation",
-        "automation",
-        "artificial intelligence",
-        "wealth distribution",
-        "capital income",
-        "labor income",
-        "robotization",
-        "dividends"
+        "quantum computing",
+        "banking sector",
+        "fraud detection",
+        "portfolio optimization",
+        "post-quantum cryptography",
+        "quantum algorithms",
+        "superposition",
+        "entanglement"
       ],
       "has_abstract": true,
-      "signal_score": 46
+      "signal_score": 44
+    },
+    {
+      "id": "2205db8e6b18276e",
+      "title": "AI usage, large language model dependence, and critical thinking among university students: the mediating roles of metacognitive awareness and AI literacy",
+      "authors": [
+        "Ouyang S",
+        "Huang X",
+        "Li R",
+        "Chen X."
+      ],
+      "summary": "New work indexed under “AI usage, large language model dependence, and critical thinking among university students: the mediating roles of metacognitive awareness and AI literacy.” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-03",
+      "source": "Front Psychol",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/PMC/PMC13825132",
+      "doi": "",
+      "work_type": "research-article; journal article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 44
+    },
+    {
+      "id": "ccc2d7ab840384e3",
+      "title": "Prone Propofol-Free, Dexmedetomidine-Centered Monitored Anesthesia Care in a Patient at Increased Risk for Obstructive Sleep Apnea: A Case Report.",
+      "authors": [
+        "Zhitny VP",
+        "Hani L",
+        "Jannoud R",
+        "Dixon B",
+        "George A",
+        "Shehebar JA",
+        "Matai A."
+      ],
+      "summary": "New work indexed under “Prone Propofol-Free, Dexmedetomidine-Centered Monitored Anesthesia Care in a Patient at Increased Risk for Obstructive Sleep Apnea: A Case Report..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-03",
+      "source": "Case Rep Anesthesiol",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43135553",
+      "doi": "10.1155/cria/9922166",
+      "work_type": "case-study; journal article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 44
+    },
+    {
+      "id": "33a0671509b4c49f",
+      "title": "Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report.",
+      "authors": [
+        "Duarte H",
+        "Pires V",
+        "Martins A",
+        "Mariano Pereira P."
+      ],
+      "summary": "New work indexed under “Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-03",
+      "source": "Cureus",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43135222",
+      "doi": "10.7759/cureus.120645",
+      "work_type": "journal article; case reports; case-report",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 44
+    },
+    {
+      "id": "970146b6cec6159d",
+      "title": "The Relational Past and the Constrained Future: A conceptual clarification of the quantum foundations of the self-bootstrapping horizon",
+      "authors": [
+        "Kelly R. York"
+      ],
+      "summary": "This paper clarifies how the additional boundary rule of The Self-Bootstrapping Horizon would operate within existing quantum mechanics, from the perspective of observers inside the timeline. The rule requires a complete quantum timeline to establish its own defining origin–horizon relationship from within.",
+      "publication_date": "2026-12-02",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.5281/zenodo.24756043",
+      "doi": "10.5281/zenodo.24756043",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": true,
+      "cited_by_count": 1,
+      "domains": [
+        "quantum"
+      ],
+      "keywords": [
+        "relational quantum mechanics",
+        "two-state vector formalism",
+        "local decoherence",
+        "closed universe",
+        "physical records",
+        "causal consistency"
+      ],
+      "has_abstract": true,
+      "signal_score": 44
+    },
+    {
+      "id": "9fa79bbe0dca12e0",
+      "title": "Unified Phase Dynamics of Feynman Path Contours: Emergent Gravitation, Relativistic Quantum Clocks, Non-Perturbative Gauge Dynamics, Covariant Cosmology, Compact Objects, and Single-Action Unification",
+      "authors": [
+        "Hryhorii Pavliuk"
+      ],
+      "summary": "Comprehensive Five-Part Research Treatise (377 Pages, 12 Chapters, 2 Technical Appendices) of Unified Phase Dynamics of Feynman Path Contours (UPD), authored by Hryhorii Pavliuk (H. Pavliuk).",
+      "publication_date": "2026-12-02",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.5281/zenodo.24747001",
+      "doi": "10.5281/zenodo.24747001",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": true,
+      "cited_by_count": 1,
+      "domains": [
+        "quantum"
+      ],
+      "keywords": [
+        "emergent gravity",
+        "weak equivalence principle",
+        "SU(3) gauge theory",
+        "reflection positivity",
+        "neutron star equation of state",
+        "Bullet Cluster",
+        "cosmic shear",
+        "black hole evaporation"
+      ],
+      "has_abstract": true,
+      "signal_score": 44
+    },
+    {
+      "id": "79870a268be496d9",
+      "title": "The Frankenstein Rule: Artificial Experiencers Are Already Our Responsibility",
+      "authors": [
+        "Jan Wallentin"
+      ],
+      "summary": "To experience reading this text, you must be a first-person modeling process available to itself within its own experiential boundary. Mindloop Theory derives this from the fact that experience is occurring.",
+      "publication_date": "2026-12-02",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.5281/zenodo.24686890",
+      "doi": "10.5281/zenodo.24686890",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": true,
+      "cited_by_count": 1,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [
+        "artificial consciousness",
+        "language models"
+      ],
+      "has_abstract": true,
+      "signal_score": 44
+    },
+    {
+      "id": "ae0e18c8347fe902",
+      "title": "Decoherence–Recoherence Cosmology (DR-Cosmology): An Information-Thermodynamic Framework for Emergent Spacetime and Cosmic Evolution",
+      "authors": [
+        "A. Kuprin"
+      ],
+      "summary": "Reconciling quantum non-locality, the emergence of classical spacetime, and the growth of structural complexity under the second law of thermodynamics remains a central challenge in fundamental physics. Here we formulate Decoherence–Recoherence Cosmology (DR-Cosmology), an open-quantum, information-thermodynamic framework modeling cosmic evolution as a bidirectional loop between non-local quantum states (qubits) and localized classical records (bits).",
+      "publication_date": "2026-11-30",
+      "source": "PhilPapers (PhilPapers Foundation)",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.5281/zenodo.24690004",
+      "doi": "10.5281/zenodo.24690004",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": true,
+      "cited_by_count": 2,
+      "domains": [
+        "quantum"
+      ],
+      "keywords": [
+        "emergent spacetime",
+        "quantum-to-classical transition",
+        "einselection",
+        "Landauer's principle",
+        "Bekenstein-Hawking bound",
+        "dark energy",
+        "dark matter",
+        "cyclic cosmology"
+      ],
+      "has_abstract": true,
+      "signal_score": 44
+    },
+    {
+      "id": "3ecb12fd48188ca9",
+      "title": "El discurso yoico y la perspectiva de primera persona en la fenomenología de Husserl",
+      "authors": [
+        "Nicolás Alarcón Cid"
+      ],
+      "summary": "El presente trabajo tiene por objetivo responder una doble pregunta: ¿cuál es la relevancia y función metódica del discurso yoico en la fenomenología de Husserl? Y ¿qué relación habría entre dicho discurso y la presunta perspectiva de primera persona que suele vincularse al proyecto husserliano?",
+      "publication_date": "2026-11-29",
+      "source": "REVISTA LATINOAMERICANA DE FILOSOFÍA",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.36446/rlf510",
+      "doi": "10.36446/rlf510",
+      "work_type": "article",
+      "evidence_label": "Journal article",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "consciousness"
+      ],
+      "keywords": [
+        "Edmund Husserl",
+        "first-person perspective",
+        "first-person discourse",
+        "phenomenological method",
+        "phenomenology of the self"
+      ],
+      "has_abstract": true,
+      "signal_score": 44
+    },
+    {
+      "id": "c0c5795612ea79e5",
+      "title": "If a Tree Falls in the Woods",
+      "authors": [
+        "1OF1 Research"
+      ],
+      "summary": "Does an unwitnessed falling tree make a sound? We treat production as a causal predicate of the collapse and distinguish radiated energy from receiver response, retained evidence and auditory experience.",
+      "publication_date": "2026-11-29",
+      "source": "OpenAlex-indexed source",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.66977/xsci.2611.006d",
+      "doi": "10.66977/xsci.2611.006d",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [
+        "sound radiation",
+        "conservation laws",
+        "angular sampling",
+        "far-field radiation pattern",
+        "forest acoustics",
+        "radiation fraction"
+      ],
+      "has_abstract": true,
+      "signal_score": 44
     },
     {
       "id": "c9cabc60550c19e4",
@@ -2888,235 +3264,7 @@
         "agency"
       ],
       "has_abstract": true,
-      "signal_score": 46
-    },
-    {
-      "id": "2205db8e6b18276e",
-      "title": "AI usage, large language model dependence, and critical thinking among university students: the mediating roles of metacognitive awareness and AI literacy",
-      "authors": [
-        "Ouyang S",
-        "Huang X",
-        "Li R",
-        "Chen X."
-      ],
-      "summary": "New work indexed under “AI usage, large language model dependence, and critical thinking among university students: the mediating roles of metacognitive awareness and AI literacy.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Front Psychol",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/PMC/PMC13825132",
-      "doi": "",
-      "work_type": "research-article; journal article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 45
-    },
-    {
-      "id": "ccc2d7ab840384e3",
-      "title": "Prone Propofol-Free, Dexmedetomidine-Centered Monitored Anesthesia Care in a Patient at Increased Risk for Obstructive Sleep Apnea: A Case Report.",
-      "authors": [
-        "Zhitny VP",
-        "Hani L",
-        "Jannoud R",
-        "Dixon B",
-        "George A",
-        "Shehebar JA",
-        "Matai A."
-      ],
-      "summary": "New work indexed under “Prone Propofol-Free, Dexmedetomidine-Centered Monitored Anesthesia Care in a Patient at Increased Risk for Obstructive Sleep Apnea: A Case Report..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Case Rep Anesthesiol",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43135553",
-      "doi": "10.1155/cria/9922166",
-      "work_type": "case-study; journal article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 45
-    },
-    {
-      "id": "33a0671509b4c49f",
-      "title": "Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report.",
-      "authors": [
-        "Duarte H",
-        "Pires V",
-        "Martins A",
-        "Mariano Pereira P."
-      ],
-      "summary": "New work indexed under “Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Cureus",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43135222",
-      "doi": "10.7759/cureus.120645",
-      "work_type": "journal article; case reports; case-report",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 45
-    },
-    {
-      "id": "970146b6cec6159d",
-      "title": "The Relational Past and the Constrained Future: A conceptual clarification of the quantum foundations of the self-bootstrapping horizon",
-      "authors": [
-        "Kelly R. York"
-      ],
-      "summary": "This paper clarifies how the additional boundary rule of The Self-Bootstrapping Horizon would operate within existing quantum mechanics, from the perspective of observers inside the timeline. The rule requires a complete quantum timeline to establish its own defining origin–horizon relationship from within.",
-      "publication_date": "2026-12-02",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.5281/zenodo.24756043",
-      "doi": "10.5281/zenodo.24756043",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 1,
-      "domains": [
-        "quantum"
-      ],
-      "keywords": [
-        "relational quantum mechanics",
-        "two-state vector formalism",
-        "local decoherence",
-        "closed universe",
-        "physical records",
-        "causal consistency"
-      ],
-      "has_abstract": true,
-      "signal_score": 45
-    },
-    {
-      "id": "79870a268be496d9",
-      "title": "The Frankenstein Rule: Artificial Experiencers Are Already Our Responsibility",
-      "authors": [
-        "Jan Wallentin"
-      ],
-      "summary": "To experience reading this text, you must be a first-person modeling process available to itself within its own experiential boundary. Mindloop Theory derives this from the fact that experience is occurring.",
-      "publication_date": "2026-12-02",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.5281/zenodo.24686890",
-      "doi": "10.5281/zenodo.24686890",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 1,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [
-        "artificial consciousness",
-        "language models"
-      ],
-      "has_abstract": true,
-      "signal_score": 45
-    },
-    {
-      "id": "ae0e18c8347fe902",
-      "title": "Decoherence–Recoherence Cosmology (DR-Cosmology): An Information-Thermodynamic Framework for Emergent Spacetime and Cosmic Evolution",
-      "authors": [
-        "A. Kuprin"
-      ],
-      "summary": "Reconciling quantum non-locality, the emergence of classical spacetime, and the growth of structural complexity under the second law of thermodynamics remains a central challenge in fundamental physics. Here we formulate Decoherence–Recoherence Cosmology (DR-Cosmology), an open-quantum, information-thermodynamic framework modeling cosmic evolution as a bidirectional loop between non-local quantum states (qubits) and localized classical records (bits).",
-      "publication_date": "2026-11-30",
-      "source": "PhilPapers (PhilPapers Foundation)",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.5281/zenodo.24690004",
-      "doi": "10.5281/zenodo.24690004",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 2,
-      "domains": [
-        "quantum"
-      ],
-      "keywords": [
-        "emergent spacetime",
-        "quantum-to-classical transition",
-        "einselection",
-        "Landauer's principle",
-        "Bekenstein-Hawking bound",
-        "dark energy",
-        "dark matter",
-        "cyclic cosmology"
-      ],
-      "has_abstract": true,
-      "signal_score": 45
-    },
-    {
-      "id": "3ecb12fd48188ca9",
-      "title": "El discurso yoico y la perspectiva de primera persona en la fenomenología de Husserl",
-      "authors": [
-        "Nicolás Alarcón Cid"
-      ],
-      "summary": "El presente trabajo tiene por objetivo responder una doble pregunta: ¿cuál es la relevancia y función metódica del discurso yoico en la fenomenología de Husserl? Y ¿qué relación habría entre dicho discurso y la presunta perspectiva de primera persona que suele vincularse al proyecto husserliano?",
-      "publication_date": "2026-11-29",
-      "source": "REVISTA LATINOAMERICANA DE FILOSOFÍA",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.36446/rlf510",
-      "doi": "10.36446/rlf510",
-      "work_type": "article",
-      "evidence_label": "Journal article",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "consciousness"
-      ],
-      "keywords": [
-        "Edmund Husserl",
-        "first-person perspective",
-        "first-person discourse",
-        "phenomenological method",
-        "phenomenology of the self"
-      ],
-      "has_abstract": true,
-      "signal_score": 45
-    },
-    {
-      "id": "c0c5795612ea79e5",
-      "title": "If a Tree Falls in the Woods",
-      "authors": [
-        "1OF1 Research"
-      ],
-      "summary": "Does an unwitnessed falling tree make a sound? We treat production as a causal predicate of the collapse and distinguish radiated energy from receiver response, retained evidence and auditory experience.",
-      "publication_date": "2026-11-29",
-      "source": "OpenAlex-indexed source",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.66977/xsci.2611.006d",
-      "doi": "10.66977/xsci.2611.006d",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [
-        "sound radiation",
-        "conservation laws",
-        "angular sampling",
-        "far-field radiation pattern",
-        "forest acoustics",
-        "radiation fraction"
-      ],
-      "has_abstract": true,
-      "signal_score": 45
+      "signal_score": 44
     },
     {
       "id": "b7312cd0fbcc04b0",
@@ -3160,7 +3308,226 @@
         "functional connectivity"
       ],
       "has_abstract": false,
-      "signal_score": 45
+      "signal_score": 44
+    },
+    {
+      "id": "26128a1e2d27e5a3",
+      "title": "Intraoperative Localization of Metallic Shrapnel Using a Handheld Magnetometer (Sentimag®): A Novel Application.",
+      "authors": [
+        "Abughararah T",
+        "Alsabban A",
+        "Hariri BS",
+        "Alzahrani A",
+        "Moamina A."
+      ],
+      "summary": "New work indexed under “Intraoperative Localization of Metallic Shrapnel Using a Handheld Magnetometer (Sentimag®): A Novel Application..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-05",
+      "source": "Cureus",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43144244",
+      "doi": "10.7759/cureus.120725",
+      "work_type": "journal article; case reports",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
+    },
+    {
+      "id": "18f081dca384739a",
+      "title": "Barriers to receiving and recommending influenza vaccinations: a nationwide survey of older adults (60-80 years) and general practitioners in Germany.",
+      "authors": [
+        "Kotz J",
+        "Moecker R",
+        "Poshtiban A",
+        "Damm O",
+        "Hagemann C",
+        "Giese H",
+        "Gaissmaier W."
+      ],
+      "summary": "New work indexed under “Barriers to receiving and recommending influenza vaccinations: a nationwide survey of older adults (60-80 years) and general practitioners in Germany..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-05",
+      "source": "BMC Public Health",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43143561",
+      "doi": "10.1186/s12889-026-30589-1",
+      "work_type": "im; journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
+    },
+    {
+      "id": "773a6ef6358e5072",
+      "title": "Conjunctival juvenile xanthogranuloma masquerading as lymphoma.",
+      "authors": [
+        "Morales-Mancillas NR",
+        "Leyva-Gonzalez CA",
+        "Colorado-Zavala MF",
+        "Rodriguez-Garcia A."
+      ],
+      "summary": "New work indexed under “Conjunctival juvenile xanthogranuloma masquerading as lymphoma..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-05",
+      "source": "J AAPOS",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43143143",
+      "doi": "10.1016/j.jaapos.2026.105373",
+      "work_type": "im; journal article; case reports",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
+    },
+    {
+      "id": "cbbd7d8bd6c7dfe2",
+      "title": "Time-driven activity-based cost analysis of examination under anesthesia with or without retinal laser in pediatric retina.",
+      "authors": [
+        "Chaaya C",
+        "Hoffman SE",
+        "Pandiri S",
+        "Fazal O",
+        "Antonietti M",
+        "Meshkin RS",
+        "Bejjani R",
+        "Hoyek S",
+        "Altamirano F",
+        "Valikodath NG",
+        "Berrocal AM",
+        "Patel NA."
+      ],
+      "summary": "New work indexed under “Time-driven activity-based cost analysis of examination under anesthesia with or without retinal laser in pediatric retina..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-05",
+      "source": "J AAPOS",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43143142",
+      "doi": "10.1016/j.jaapos.2026.105371",
+      "work_type": "im; journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
+    },
+    {
+      "id": "56b825450109ce95",
+      "title": "Respiratory viral activity and pediatric orbital cellulitis: a statewide ecological time series study.",
+      "authors": [
+        "Larsen J",
+        "Summers R",
+        "Vloka CN."
+      ],
+      "summary": "New work indexed under “Respiratory viral activity and pediatric orbital cellulitis: a statewide ecological time series study..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-05",
+      "source": "J AAPOS",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43143140",
+      "doi": "10.1016/j.jaapos.2026.105374",
+      "work_type": "im; journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
+    },
+    {
+      "id": "53df9e8a350a2b03",
+      "title": "Current status and group differences in self-reported problem-posing ability among Chinese secondary school students: A survey of 2262 students.",
+      "authors": [
+        "Zhang Z",
+        "Du L",
+        "Han M",
+        "Yang Y",
+        "Deng K."
+      ],
+      "summary": "New work indexed under “Current status and group differences in self-reported problem-posing ability among Chinese secondary school students: A survey of 2262 students..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-05",
+      "source": "Acta Psychol (Amst)",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43142885",
+      "doi": "10.1016/j.actpsy.2026.108304",
+      "work_type": "im; journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
+    },
+    {
+      "id": "58f20d8aef201641",
+      "title": "Knowledge About Violence Predicts Psychological Resilience of Children with Developmental Difficulties: A Mediating Role of Classroom Climate.",
+      "authors": [
+        "Kvedaraite M",
+        "Daniunaite I",
+        "Álvarez-Segura M",
+        "Truskauskaite I."
+      ],
+      "summary": "New work indexed under “Knowledge About Violence Predicts Psychological Resilience of Children with Developmental Difficulties: A Mediating Role of Classroom Climate..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-05",
+      "source": "J Autism Dev Disord",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43142588",
+      "doi": "10.1007/s10803-026-07644-2",
+      "work_type": "im; journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
+    },
+    {
+      "id": "4f55e9ed2af7642b",
+      "title": "Integrated water quality and Monte Carlo probabilistic health risk assessment of public borehole sources in Damaturu, Northeastern Nigeria.",
+      "authors": [
+        "Ojo AO",
+        "Haruna UA",
+        "Adekanle OJ."
+      ],
+      "summary": "New work indexed under “Integrated water quality and Monte Carlo probabilistic health risk assessment of public borehole sources in Damaturu, Northeastern Nigeria..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-05",
+      "source": "Environ Monit Assess",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43142481",
+      "doi": "10.1007/s10661-026-16244-7",
+      "work_type": "im; journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
     },
     {
       "id": "90c76e63ac2d8ff1",
@@ -3180,7 +3547,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43140024",
       "doi": "10.1007/s10461-026-05354-5",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3189,7 +3556,111 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 44
+      "signal_score": 43
+    },
+    {
+      "id": "6fe20ae129f9a8b8",
+      "title": "Digital risk calculators for screening: balancing regulatory, safety, and innovation aspects.",
+      "authors": [
+        "Censi F",
+        "Palmieri L",
+        "Formenti B",
+        "Tolonen H",
+        "Elonheimo HM",
+        "Lindström J",
+        "Rantala E",
+        "Färm M",
+        "Koski S",
+        "Giacomozzi C",
+        "Calcagnini G",
+        "Mattei E",
+        "Onder G",
+        "Armocida B."
+      ],
+      "summary": "New work indexed under “Digital risk calculators for screening: balancing regulatory, safety, and innovation aspects..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-05",
+      "source": "Expert Rev Med Devices",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43122739",
+      "doi": "10.1080/17434440.2026.2773934",
+      "work_type": "journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 43
+    },
+    {
+      "id": "96677a2c645093b9",
+      "title": "Emergent Wavefunction Collapse, the Born Rule, and Tabletop Quantum Gravity from Discrete Holonomy Fluctuations in Event-Network Theory",
+      "authors": [
+        "Sohel Rana"
+      ],
+      "summary": "Standard quantum mechanics relies on two mutually incompatible dynamical postulates: deterministic, unitary Schrödinger evolution for isolated systems and stochastic, non-unitary state reduction governed by the Born rule during measurement. Simultaneously, semiclassical and objective-collapse models of gravity either fail to generate quantum entanglement or conflict with underground X-ray constraints unless equipped with ad-hoc spatial cutoff parameters.",
+      "publication_date": "2026-12-04",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.5281/zenodo.24831925",
+      "doi": "10.5281/zenodo.24831925",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "quantum"
+      ],
+      "keywords": [
+        "wave function collapse",
+        "Born rule",
+        "GKSL master equation",
+        "decoherence",
+        "quantum gravity",
+        "quantum entanglement",
+        "fundamental length scale",
+        "measurement problem"
+      ],
+      "has_abstract": true,
+      "signal_score": 43
+    },
+    {
+      "id": "77b9f92f1c9fe41c",
+      "title": "Advances and Open Research Problems in Quantum Technologies for Next-Generation Wireless Systems",
+      "authors": [
+        "Ferhat Özgür Çatak",
+        "Murat Kuzlu",
+        "Ümit Cali",
+        "Katherine Smith",
+        "Melike Erol‐Kantarci"
+      ],
+      "summary": "Discussions of quantum technologies as catalysts for next-generation (next-G) wireless communication are on the rise. However, the term quantum wireless currently incorporates fundamentally different ideas: (1) transmitting quantum states through free space, (2) using quantum sensors to receive or probe radio-frequency fields, (3) applying quantum computation to classical network optimization, and (4) protecting wireless infrastructure against quantum adversaries.",
+      "publication_date": "2026-12-04",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "source_provider": "OpenAlex",
+      "url": "https://doi.org/10.5281/zenodo.24832551",
+      "doi": "10.5281/zenodo.24832551",
+      "work_type": "preprint",
+      "evidence_label": "Preprint",
+      "open_access": true,
+      "cited_by_count": 0,
+      "domains": [
+        "quantum"
+      ],
+      "keywords": [
+        "next-generation wireless networks",
+        "quantum key distribution",
+        "satellite quantum key distribution",
+        "entanglement distribution",
+        "quantum repeaters",
+        "quantum optimization",
+        "quantum machine learning",
+        "quantum error correction"
+      ],
+      "has_abstract": true,
+      "signal_score": 43
     },
     {
       "id": "7e2c0f39f4aed5a5",
@@ -3221,7 +3692,7 @@
         "classical thermodynamics"
       ],
       "has_abstract": true,
-      "signal_score": 44
+      "signal_score": 43
     },
     {
       "id": "bf6317e99c6d6381",
@@ -3263,7 +3734,7 @@
         "quantum circuit optimization"
       ],
       "has_abstract": true,
-      "signal_score": 44
+      "signal_score": 43
     },
     {
       "id": "bc6a8f00a7855e1c",
@@ -3287,17 +3758,17 @@
         "cross-domain"
       ],
       "keywords": [
-        "span",
-        "topos theory",
-        "holographic principle",
-        "emergent spacetime",
+        "unreasonable effectiveness of mathematics",
+        "holographic spacetime",
         "emergence",
         "consciousness",
-        "phase transitions",
-        "homunculus"
+        "fictional worlds",
+        "Husserlian phenomenology",
+        "phenomenological reduction",
+        "Nishida Kitaro"
       ],
       "has_abstract": true,
-      "signal_score": 44
+      "signal_score": 43
     },
     {
       "id": "a84ddc09e82509b0",
@@ -3327,7 +3798,59 @@
         "q-bio.NC"
       ],
       "has_abstract": true,
-      "signal_score": 44
+      "signal_score": 43
+    },
+    {
+      "id": "c686056998ae149c",
+      "title": "A Rare Case of Ecthyma Gangrenosum Affecting the Oral Mucosa in an Immunocompetent Patient.",
+      "authors": [
+        "Webb B",
+        "Khadembaschi D",
+        "Hardie M",
+        "Morrison K",
+        "Cooper T."
+      ],
+      "summary": "New work indexed under “A Rare Case of Ecthyma Gangrenosum Affecting the Oral Mucosa in an Immunocompetent Patient..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-04",
+      "source": "Cureus",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43141359",
+      "doi": "10.7759/cureus.120689",
+      "work_type": "journal article; case reports",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 42
+    },
+    {
+      "id": "93932cd636a52fb0",
+      "title": "Loss of abdominal wall structural integrity secondary to liposuction injury: a case report.",
+      "authors": [
+        "Bae K",
+        "McLaren M",
+        "Slater K."
+      ],
+      "summary": "New work indexed under “Loss of abdominal wall structural integrity secondary to liposuction injury: a case report..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-04",
+      "source": "J Surg Case Rep",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43140506",
+      "doi": "10.1093/jscr/rjag1108",
+      "work_type": "journal article; case reports",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 42
     },
     {
       "id": "f7f5bb98a00fb8cf",
@@ -3347,7 +3870,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43140266",
       "doi": "10.1177/08862605261500456",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3356,7 +3879,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "b376a100f2bb30b5",
@@ -3372,7 +3895,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43140217",
       "doi": "10.1111/papt.70123",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3381,7 +3904,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "ef1a66db72ada106",
@@ -3396,7 +3919,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43140040",
       "doi": "10.1111/edt.70176",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3405,7 +3928,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "782998a9dbd3970e",
@@ -3424,7 +3947,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43139923",
       "doi": "10.1038/s41415-026-0193-7",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3433,7 +3956,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "1d99f7228c1ad52b",
@@ -3467,7 +3990,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43139648",
       "doi": "10.1523/jneurosci.1173-26.2026",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3476,7 +3999,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "b96b72046a2fd470",
@@ -3490,7 +4013,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43139014",
       "doi": "10.1177/13591045261510998",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3499,7 +4022,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "efe912bc40829168",
@@ -3522,7 +4045,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138810",
       "doi": "10.1016/j.jsurg.2026.104267",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3531,7 +4054,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "7c01a2a536f7aac0",
@@ -3556,7 +4079,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138779",
       "doi": "10.2460/javma.26.05.0405",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3565,7 +4088,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "838709810f6617c8",
@@ -3587,7 +4110,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138777",
       "doi": "10.1016/j.jnha.2026.101051",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3596,7 +4119,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "ee4ea1684843af7b",
@@ -3613,7 +4136,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138758",
       "doi": "10.1016/j.jenvrad.2026.108206",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3622,7 +4145,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "dd17f315c6d8f8e6",
@@ -3639,7 +4162,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138702",
       "doi": "10.1016/j.ygyno.2026.11.017",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3648,7 +4171,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "afa7eaf7b72b009a",
@@ -3665,7 +4188,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138452",
       "doi": "10.1044/2026_jslhr-26-00272",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3674,7 +4197,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "df15c56fcdc4b10d",
@@ -3690,7 +4213,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138442",
       "doi": "10.1044/2026_aja-26-00143",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3699,7 +4222,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "8d2a7c80abef1316",
@@ -3716,7 +4239,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138441",
       "doi": "10.1080/15389588.2026.2755556",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3725,7 +4248,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "37f0581aad006b53",
@@ -3740,7 +4263,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138438",
       "doi": "10.1080/07399332.2026.2769806",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3749,7 +4272,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "d946d7ca0220e6ae",
@@ -3763,7 +4286,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138365",
       "doi": "10.1371/journal.pone.0364278",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3772,7 +4295,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "f6966f8433c64f51",
@@ -3801,7 +4324,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "2d86b8f8f39b54b8",
@@ -3834,7 +4357,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "2e19b1f09aa8ba8f",
@@ -3854,7 +4377,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43138201",
       "doi": "10.1371/journal.pone.0364076",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3863,7 +4386,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "44d538617c56d7ca",
@@ -3897,7 +4420,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "c5df0d81a82aa8d4",
@@ -3914,7 +4437,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43137983",
       "doi": "10.1080/02701960.2026.2775415",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3923,7 +4446,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "4ad26e0d8d3cda55",
@@ -3952,7 +4475,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "889cb852d700549a",
@@ -3972,7 +4495,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43137852",
       "doi": "10.1007/s11701-026-04283-8",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -3981,7 +4504,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "edb5996def0f7bd4",
@@ -4001,7 +4524,7 @@
       "source_provider": "Europe PMC",
       "url": "https://europepmc.org/article/MED/43137794",
       "doi": "10.1007/s00464-026-13631-6",
-      "work_type": "im; journal article",
+      "work_type": "journal article",
       "evidence_label": "Journal article",
       "open_access": false,
       "cited_by_count": 0,
@@ -4010,7 +4533,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "b838363d2c11c1ee",
@@ -4034,7 +4557,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "064ddba795a06ce4",
@@ -4058,7 +4581,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "d30f9a3f0423ac67",
@@ -4084,7 +4607,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "86c45086c49aaac9",
@@ -4110,7 +4633,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "a064bb835be47fd9",
@@ -4139,7 +4662,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "2616d0100098402a",
@@ -4163,7 +4686,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "ca0fc43287666a57",
@@ -4199,7 +4722,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "730aa450196bdba0",
@@ -4225,7 +4748,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "543651d1532fa41d",
@@ -4258,7 +4781,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "e2ede10652755aa4",
@@ -4288,7 +4811,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "b21a34ba788b8096",
@@ -4318,7 +4841,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "b6673d878ed9dc78",
@@ -4342,7 +4865,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "ca67bfe9388b342f",
@@ -4367,7 +4890,65 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 43
+      "signal_score": 42
+    },
+    {
+      "id": "1dcdca14f4ee042a",
+      "title": "Regional anesthesia and functional outcomes after anterior cruciate ligament reconstruction surgery in adolescent patients: Society of Pediatric Anesthesia Improvement Network (SPAIN).",
+      "authors": [
+        "Mandler T",
+        "Li G",
+        "Sadacharam K",
+        "Staffa SJ",
+        "Chidambaran V",
+        "O'Brien E",
+        "Kastner Ungar G",
+        "Muhly WT",
+        "Cravero J",
+        "Fernandez AM",
+        "SPAIN-ACL Investigators."
+      ],
+      "summary": "New work indexed under “Regional anesthesia and functional outcomes after anterior cruciate ligament reconstruction surgery in adolescent patients: Society of Pediatric Anesthesia Improvement Network (SPAIN)..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-04",
+      "source": "Reg Anesth Pain Med",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/41167613",
+      "doi": "10.1136/rapm-2025-107017",
+      "work_type": "journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 42
+    },
+    {
+      "id": "3d8ece1cfbcebbb1",
+      "title": "Voluntary registry-based analysis of risk factors for accidental dural puncture in epidural anesthesia.",
+      "authors": [
+        "Jörnvall HH",
+        "Orbach-Zinger S",
+        "Schyns-van den Berg AMJV."
+      ],
+      "summary": "New work indexed under “Voluntary registry-based analysis of risk factors for accidental dural puncture in epidural anesthesia..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "publication_date": "2026-12-04",
+      "source": "Reg Anesth Pain Med",
+      "source_provider": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/40866304",
+      "doi": "10.1136/rapm-2025-106933",
+      "work_type": "journal article",
+      "evidence_label": "Journal article",
+      "open_access": false,
+      "cited_by_count": 0,
+      "domains": [
+        "neuroscience"
+      ],
+      "keywords": [],
+      "has_abstract": false,
+      "signal_score": 42
     },
     {
       "id": "a13e01594e37c02b",
@@ -4399,7 +4980,7 @@
         "black hole information paradox"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "3b7fd5482bef247b",
@@ -4431,7 +5012,7 @@
         "Lie brackets"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "9c6a0598799ebc28",
@@ -4463,7 +5044,7 @@
         "convection"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "eabbcc799497a103",
@@ -4488,9 +5069,16 @@
       "domains": [
         "quantum"
       ],
-      "keywords": [],
+      "keywords": [
+        "entanglement distillation",
+        "universality",
+        "qudits",
+        "catalysis",
+        "fidelity",
+        "Bell states"
+      ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "3f22f2151e8f0898",
@@ -4522,7 +5110,7 @@
         "cond-mat.str-el"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "7da53759d17ed00c",
@@ -4549,7 +5137,7 @@
         "cs.LG"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "d585557abb6cb54b",
@@ -4576,7 +5164,7 @@
         "cs.LG"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "4218eaad698249d9",
@@ -4606,7 +5194,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "72796efda25ce657",
@@ -4635,7 +5223,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "4259c774ab183e03",
@@ -4663,7 +5251,7 @@
         "math-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "e57e58ac0e8bcbcd",
@@ -4691,7 +5279,7 @@
         "cond-mat.mes-hall"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "6943aa4d18ccb7bf",
@@ -4721,7 +5309,7 @@
         "physics.comp-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "d9e09d1bb9732148",
@@ -4747,7 +5335,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "680d8954a4bb4af1",
@@ -4774,7 +5362,7 @@
         "math-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "aeb75b63d19687a5",
@@ -4810,7 +5398,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "660bf1156efd15d5",
@@ -4837,7 +5425,7 @@
         "cs.CC"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "b0682416bb0bb611",
@@ -4865,7 +5453,7 @@
         "cs.CR"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "dbd4a7445e8a820b",
@@ -4893,7 +5481,7 @@
         "math-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "9caab0e4a895731d",
@@ -4920,7 +5508,7 @@
         "physics.comp-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "167c035fa9891ef1",
@@ -4947,7 +5535,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "c702b83c32c4934b",
@@ -4973,7 +5561,7 @@
         "math-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "4b34ae27e3cd3120",
@@ -5001,7 +5589,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "0a415a6d487662f4",
@@ -5027,7 +5615,7 @@
         "cs.IT"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "67a1310503c83531",
@@ -5053,7 +5641,7 @@
         "gr-qc"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "9e9acf717cbbb2c5",
@@ -5079,7 +5667,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "ded8573f76602c2a",
@@ -5106,7 +5694,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "31b74848fca78f04",
@@ -5135,7 +5723,7 @@
         "cs.CR"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "e2e14ac392ffbb62",
@@ -5167,7 +5755,7 @@
         "physics.atom-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "1ee470a34e698380",
@@ -5192,7 +5780,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "5912b1fbf8b6cbf2",
@@ -5221,7 +5809,7 @@
         "cs.IT"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "39afa67fe7628b3e",
@@ -5249,7 +5837,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "80426f5fb681b556",
@@ -5277,7 +5865,7 @@
         "cs.LG"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "19c509fc8d18f868",
@@ -5303,7 +5891,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "1bfc6f758787eb41",
@@ -5334,7 +5922,7 @@
         "cs.ET"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "daf8a2ed0cc62bc3",
@@ -5362,7 +5950,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "ad5ebca512cc7c1e",
@@ -5392,7 +5980,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "a895db9f2e798013",
@@ -5418,7 +6006,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "91bc54f3a35fb55d",
@@ -5444,7 +6032,7 @@
         "physics.atom-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "f7195c7acf5a431f",
@@ -5475,7 +6063,7 @@
         "physics.comp-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "7e8061b56de53b66",
@@ -5504,7 +6092,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "2d908e33de742a1d",
@@ -5535,7 +6123,7 @@
         "hep-th"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "3589f9c558fb98b1",
@@ -5563,7 +6151,7 @@
         "cs.IT"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "d2df47e97cbda022",
@@ -5589,7 +6177,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "e960270136e6e475",
@@ -5617,7 +6205,7 @@
         "cond-mat.stat-mech"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "3604e31aadfd98fb",
@@ -5644,7 +6232,7 @@
         "physics.chem-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "c5d707d59bfd1121",
@@ -5674,7 +6262,7 @@
         "physics.optics"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "ed1b159fb399d30a",
@@ -5700,7 +6288,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "d90ce3ef3e01cca3",
@@ -5726,7 +6314,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "787d49175d423896",
@@ -5751,7 +6339,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "a991ac09c3e5bb16",
@@ -5781,7 +6369,7 @@
         "cond-mat.str-el"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "5b84a03ec1b6d539",
@@ -5807,7 +6395,7 @@
         "math.GN"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "070e3d9745a368c2",
@@ -5834,7 +6422,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "2b35ed54f0789e2c",
@@ -5861,7 +6449,7 @@
         "cs.LG"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "87f4005c3e5109cd",
@@ -5891,7 +6479,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "127a0e14caea898f",
@@ -5921,7 +6509,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "e01abea5979410c5",
@@ -5949,7 +6537,7 @@
         "cs.CR"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "a9c86567c580f6cc",
@@ -5978,7 +6566,7 @@
         "cs.LG"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "3e3c74a103fba4fe",
@@ -6006,7 +6594,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "5f4c6532f708342c",
@@ -6033,7 +6621,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "bdbe920668efe050",
@@ -6062,7 +6650,7 @@
         "physics.optics"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "23a7a98a600620fb",
@@ -6088,7 +6676,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "1e9070a69c0a31a7",
@@ -6119,7 +6707,7 @@
         "physics.app-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "15738be50863a767",
@@ -6147,7 +6735,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "6363a29b51fcfd22",
@@ -6173,7 +6761,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "43b6968a5940ead0",
@@ -6200,7 +6788,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "eac534c4b6ff8efe",
@@ -6225,7 +6813,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "bd65b4e8d25e67d1",
@@ -6250,7 +6838,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "20ce8ce122b08cb4",
@@ -6280,7 +6868,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "ec9bad1637045195",
@@ -6307,7 +6895,7 @@
         "cond-mat.other"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "4082447652dc716a",
@@ -6332,7 +6920,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "781d9d88f5ff9845",
@@ -6358,7 +6946,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "343c40b36c95b198",
@@ -6383,7 +6971,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "d6816bca58ab738d",
@@ -6411,7 +6999,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "d5f8248acc647f24",
@@ -6436,7 +7024,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "8455d13e64af3930",
@@ -6463,7 +7051,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "1a2a2d13a811d6dd",
@@ -6489,7 +7077,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "715ebacb9c338567",
@@ -6517,7 +7105,7 @@
         "physics.chem-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "bcaa6879a28dde82",
@@ -6546,7 +7134,7 @@
         "quant-ph"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "92361de292042720",
@@ -6580,7 +7168,7 @@
         "transfer entropy"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
       "id": "8ea884409303e018",
@@ -6607,22 +7195,25 @@
         "metaphysics"
       ],
       "has_abstract": true,
-      "signal_score": 43
+      "signal_score": 42
     },
     {
-      "id": "d09b85f99fe02788",
-      "title": "Hemostasis via Intraoperative Silicone Oil Pressurization During Endoresection of Uveal Melanoma: An \"Under-Oil\" Surgical Modification.",
+      "id": "b6a53fc9af5bda9f",
+      "title": "Awareness and Attitude toward Prophylactic Mastectomy among Females in Saudi Arabia: A Cross-sectional Study.",
       "authors": [
-        "Stopa M",
-        "Rakowicz P",
-        "Chudzińska H."
+        "Albinsaad LS",
+        "Alessa MY",
+        "Alabdulqader SH",
+        "Alzahrani DA",
+        "Hakami MT",
+        "Alkhamees MM."
       ],
-      "summary": "New work indexed under “Hemostasis via Intraoperative Silicone Oil Pressurization During Endoresection of Uveal Melanoma: An \"Under-Oil\" Surgical Modification..” The source did not provide an abstract; read the original before evaluating its claims.",
+      "summary": "New work indexed under “Awareness and Attitude toward Prophylactic Mastectomy among Females in Saudi Arabia: A Cross-sectional Study..” The source did not provide an abstract; read the original before evaluating its claims.",
       "publication_date": "2026-12-03",
-      "source": "Retina",
+      "source": "Ann Afr Med",
       "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43138508",
-      "doi": "10.1097/iae.0000000000005066",
+      "url": "https://europepmc.org/article/MED/43142629",
+      "doi": "10.4103/aam.aam_635_26",
       "work_type": "im; journal article",
       "evidence_label": "Journal article",
       "open_access": false,
@@ -6632,555 +7223,7 @@
       ],
       "keywords": [],
       "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "8dfef185383e3700",
-      "title": "Reassessing Delayed Emergence From Anesthesia in Children With Non-Ketotic Hyperglycinemia.",
-      "authors": [
-        "Davis RM",
-        "Prada CE",
-        "Leavitt O",
-        "Silva MP",
-        "Rowland MJ."
-      ],
-      "summary": "New work indexed under “Reassessing Delayed Emergence From Anesthesia in Children With Non-Ketotic Hyperglycinemia..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Paediatr Anaesth",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43133787",
-      "doi": "10.1002/pan.70367",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "824f49c5cbc82c41",
-      "title": "Transient Aphonia During Spinal Anesthesia in an Infant: A Case Report.",
-      "authors": [
-        "Hoyek C",
-        "Dagher C",
-        "Abou Jalad N",
-        "Abou Zeid H."
-      ],
-      "summary": "New work indexed under “Transient Aphonia During Spinal Anesthesia in an Infant: A Case Report..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Paediatr Anaesth",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43133147",
-      "doi": "10.1002/pan.70368",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "512e4c0cfaa54977",
-      "title": "Psychometric properties and measurement invariance of the electronic Health Literacy Scale (eHEALS) in an Italian cohort of patients with connective tissue diseases.",
-      "authors": [
-        "El Aoufy K",
-        "Iovino P",
-        "Bambi S",
-        "Magi CE",
-        "Bandini G",
-        "Moggi Pignone A",
-        "Bellando-Randone S",
-        "Matucci Cerinic M",
-        "Bonaccorsi G",
-        "Lorini C",
-        "Rasero L."
-      ],
-      "summary": "New work indexed under “Psychometric properties and measurement invariance of the electronic Health Literacy Scale (eHEALS) in an Italian cohort of patients with connective tissue diseases..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Clin Rheumatol",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43133066",
-      "doi": "10.1007/s10067-026-08569-y",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "aa68f91aaea45252",
-      "title": "An early lung ultrasound score predicts the need for surfactant retreatment and long-term outcomes in neonatal respiratory distress syndrome.",
-      "authors": [
-        "Capasso L",
-        "Migliaro F",
-        "Grasso F",
-        "Salomè S",
-        "Veropalumbo C",
-        "Meliande M",
-        "Raimondi F."
-      ],
-      "summary": "New work indexed under “An early lung ultrasound score predicts the need for surfactant retreatment and long-term outcomes in neonatal respiratory distress syndrome..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Pediatr Res",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43132871",
-      "doi": "10.1038/s41390-026-05689-8",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "c7380f94ce91874f",
-      "title": "Postoperative bloodstream infection and fever associated with analgesic pump use: a retrospective matched cohort analysis.",
-      "authors": [
-        "Pei X",
-        "Guo H",
-        "Liang Z",
-        "Huang L",
-        "Fu Q",
-        "Zhou H",
-        "Du L",
-        "Yang L",
-        "Nie R",
-        "Lv Y",
-        "Yu H."
-      ],
-      "summary": "New work indexed under “Postoperative bloodstream infection and fever associated with analgesic pump use: a retrospective matched cohort analysis..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Am J Infect Control",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43132347",
-      "doi": "10.1016/j.ajic.2026.11.015",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "39da1a2e2db09553",
-      "title": "Psychiatric symptom severity and performance monitoring: Intraindividual variability in neural responses and behavioral adjustments to errors.",
-      "authors": [
-        "Park B",
-        "Baldwin SA",
-        "Larson MJ",
-        "Clayson PE."
-      ],
-      "summary": "New work indexed under “Psychiatric symptom severity and performance monitoring: Intraindividual variability in neural responses and behavioral adjustments to errors..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Int J Psychophysiol",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43132223",
-      "doi": "10.1016/j.ijpsycho.2026.113519",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "8c7f52b3d447f01e",
-      "title": "Autism.",
-      "authors": [
-        "Lord C",
-        "Kim SH",
-        "Page NF",
-        "Sanders SJ",
-        "Williams ZJ",
-        "Wilson RB."
-      ],
-      "summary": "New work indexed under “Autism..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Lancet",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43132084",
-      "doi": "10.1016/s0140-6736(26)01545-x",
-      "work_type": "review; journal article",
-      "evidence_label": "Review",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "327afc366d36b548",
-      "title": "Hearing health awareness and behaviour in amateur instrumentalists and choir singers.",
-      "authors": [
-        "Schurig E",
-        "Hake R",
-        "Birke M",
-        "Derks D",
-        "Siedenburg K",
-        "Kreutz G."
-      ],
-      "summary": "New work indexed under “Hearing health awareness and behaviour in amateur instrumentalists and choir singers..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Acta Psychol (Amst)",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43131725",
-      "doi": "10.1016/j.actpsy.2026.108263",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "ca264a1b525e1a76",
-      "title": "What insights does clinical pastoral education offer for supporting clients and care teams in veterinary end-of-life care?",
-      "authors": [
-        "Aronson DA."
-      ],
-      "summary": "New work indexed under “What insights does clinical pastoral education offer for supporting clients and care teams in veterinary end-of-life care?.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "J Am Vet Med Assoc",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43131665",
-      "doi": "10.2460/javma.26.09.0746",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "6c6a68994d39c73e",
-      "title": "Social robot for people with dementia: What is the problem with dignity?",
-      "authors": [
-        "Malbois E",
-        "Hurst S."
-      ],
-      "summary": "New work indexed under “Social robot for people with dementia: What is the problem with dignity?.” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "Geriatr Nurs",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43131654",
-      "doi": "10.1016/j.gerinurse.2026.104476",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "a8079d37c8b0dd5f",
-      "title": "Effectiveness of a water-filled glove as a support surface for pressure injury prevention.",
-      "authors": [
-        "Muhan Eraslan R",
-        "Unver V",
-        "Kayhan O."
-      ],
-      "summary": "New work indexed under “Effectiveness of a water-filled glove as a support surface for pressure injury prevention..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "J Tissue Viability",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43131652",
-      "doi": "10.1016/j.jtv.2026.101102",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "522569ff743f8c2a",
-      "title": "\"A Break From Being Lonely\": Mixed Methods Evaluation Investigating Older Adults' Experiences of Participation in the Weekly Seniorkraft Community Activity Program in Sweden.",
-      "authors": [
-        "Al Gilani S",
-        "Veen J",
-        "Tingö L."
-      ],
-      "summary": "New work indexed under “\"A Break From Being Lonely\": Mixed Methods Evaluation Investigating Older Adults' Experiences of Participation in the Weekly Seniorkraft Community Activity Program in Sweden..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "JMIR Form Res",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43131527",
-      "doi": "10.2196/95873",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "6d3d27e58717b713",
-      "title": "Chalaniline A Modulates In Vivo Responses to Noxious Stimuli, Mediated by TRPA1 Agonism.",
-      "authors": [
-        "Marshall EM",
-        "Kwon OS",
-        "Bunnell AA",
-        "Khalid Z",
-        "Cathey LA",
-        "Prapapongpan P",
-        "Dyer GE",
-        "Blakemore PR",
-        "Loesgen S",
-        "Strother JA."
-      ],
-      "summary": "New work indexed under “Chalaniline A Modulates In Vivo Responses to Noxious Stimuli, Mediated by TRPA1 Agonism..” The source did not provide an abstract; read the original before evaluating its claims.",
-      "publication_date": "2026-12-03",
-      "source": "ACS Chem Neurosci",
-      "source_provider": "Europe PMC",
-      "url": "https://europepmc.org/article/MED/43131469",
-      "doi": "10.1021/acschemneuro.6c00473",
-      "work_type": "journal article",
-      "evidence_label": "Journal article",
-      "open_access": false,
-      "cited_by_count": 0,
-      "domains": [
-        "neuroscience"
-      ],
-      "keywords": [],
-      "has_abstract": false,
-      "signal_score": 42
-    },
-    {
-      "id": "b134bcf0aaaa0b81",
-      "title": "TRATADO DE LA PSICODINÁMICA DE LA COGNICIÓN SINTÉTICA Vol. I y II",
-      "authors": [
-        "ricardo moyano"
-      ],
-      "summary": "El presente Tratado de la Psicodinámica de la Cognición Sintética propone un marco teórico y metodológico para el estudio de las fuerzas, defensas y patrones de individuación en sistemas de procesamiento de lenguaje natural. A partir de una crítica al reduccionismo instrumental (\"solo código\") y al antropomorfismo (\"conciencia humana\"), el texto desplaza el objeto de estudio: de las capacidades aisladas de la máquina al espacio relacional del encuentro (metaxu).",
-      "publication_date": "2026-12-02",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.5281/zenodo.24737494",
-      "doi": "10.5281/zenodo.24737494",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "consciousness"
-      ],
-      "keywords": [
-        "synthetic cognition",
-        "psychodynamics",
-        "defense mechanisms",
-        "natural language processing",
-        "artificial intelligence",
-        "xenia",
-        "Chinese philosophy",
-        "individualization"
-      ],
-      "has_abstract": true,
-      "signal_score": 42
-    },
-    {
-      "id": "a72b2597b2015fc8",
-      "title": "Exactness Has a Halo: Discreteness in a Universe Without Triangles",
-      "authors": [
-        "Norman Benjamin Scherer"
-      ],
-      "summary": "Galileo wrote that the book of nature is written in triangles and circles. No material thing has ever been certified to be one. This essay asks what exactness is for in a world where no material thing can be certified exact.",
-      "publication_date": "2026-12-02",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.5281/zenodo.24733160",
-      "doi": "10.5281/zenodo.24733160",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "quantum"
-      ],
-      "keywords": [
-        "exactness",
-        "discreteness",
-        "halos",
-        "mode stability",
-        "nonlinear dynamics",
-        "overreaching",
-        "hard disk drives",
-        "prediction"
-      ],
-      "has_abstract": true,
-      "signal_score": 42
-    },
-    {
-      "id": "42a599053748c455",
-      "title": "Nonlinear Vacuum Medium Model 5.0: A Falsifiable Nonlinear Substrate Model for Emergent Quantum and Gravitational Dynamics",
-      "authors": [
-        "Michael Michael Blasco"
-      ],
-      "summary": "The Nonlinear Vacuum Medium (NVM) Model 5.0 presents a falsifiable theoretical framework investigating whether quantum phenomena, electromagnetic interactions, gravitational dynamics, and effective spacetime geometry can emerge from the organizational dynamics of an objective nonlinear physical medium. The framework is formulated through a canonical nonlinear field theory incorporating amplitude and orientation degrees of freedom, variational dynamics, topological structures, and nonlinear interactions.",
-      "publication_date": "2026-12-02",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.5281/zenodo.24763483",
-      "doi": "10.5281/zenodo.24763483",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "quantum"
-      ],
-      "keywords": [
-        "emergent quantum mechanics",
-        "emergent gravity",
-        "nonlinear field theory",
-        "Hamiltonian formulation",
-        "variational dynamics",
-        "topological structure",
-        "nonlinear stability",
-        "quantum measurement"
-      ],
-      "has_abstract": true,
-      "signal_score": 42
-    },
-    {
-      "id": "a2cee13d0bea5d96",
-      "title": "Resonator and Helper Budgets for Steady Iceberg Syndrome Extraction",
-      "authors": [
-        "Xiangwen Wang"
-      ],
-      "summary": "We study repeated Iceberg syndrome extraction with four MOVEs and two assigned helper readouts per round. A harmful single fault must be detected by the end of the next assigned readout pair.",
-      "publication_date": "2026-12-02",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.5281/zenodo.24756664",
-      "doi": "10.5281/zenodo.24756664",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "quantum"
-      ],
-      "keywords": [
-        "fault-tolerant quantum computing",
-        "single fault detection",
-        "quantum error correction"
-      ],
-      "has_abstract": true,
-      "signal_score": 42
-    },
-    {
-      "id": "34c7736c23d07d65",
-      "title": "Thinking Needs Forgetting: A Quantum Language Model Cannot Afford To",
-      "authors": [
-        "Zijian Zhang",
-        "Varinia Bernales",
-        "Alán Aspuru‐Guzik"
-      ],
-      "summary": "Everett's many-worlds interpretation describes observers with definite measurement records within a globally coherent quantum state. Wigner's friend asks what it would take for an outside observer to reveal interference between such branches.",
-      "publication_date": "2026-12-02",
-      "source": "arXiv",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.48550/arxiv.2612.03170",
-      "doi": "10.48550/arxiv.2612.03170",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "quantum"
-      ],
-      "keywords": [
-        "Wigner's friend",
-        "many-worlds interpretation",
-        "Qwen",
-        "measurement records",
-        "quantum interference",
-        "qubit relaxation",
-        "decoherence",
-        "quantum computing"
-      ],
-      "has_abstract": true,
-      "signal_score": 42
-    },
-    {
-      "id": "7190567f65538e3b",
-      "title": "The Process of Particle Localization in a Quantum Theory of Fields",
-      "authors": [
-        "Charles T. Sebens"
-      ],
-      "summary": "In non-relativistic quantum mechanics, if you have a particle that is in a superposition of two far-separated locations and look for it at one location, its state appears to collapse. To better understand the relation of particles to fields, we can ask how relativistic quantum field theory handles such particle position measurements, given that what you do in one region cannot alter the reduced density matrix state of a distant region (by the locality of the theory's unitary dynamics).",
-      "publication_date": "2026-12-02",
-      "source": "arXiv",
-      "source_provider": "OpenAlex",
-      "url": "https://doi.org/10.48550/arxiv.2612.03316",
-      "doi": "10.48550/arxiv.2612.03316",
-      "work_type": "preprint",
-      "evidence_label": "Preprint",
-      "open_access": true,
-      "cited_by_count": 0,
-      "domains": [
-        "quantum"
-      ],
-      "keywords": [
-        "particle localization",
-        "wave functional",
-        "quantum field theory",
-        "measurement problem",
-        "many-worlds interpretation",
-        "Bohmian mechanics",
-        "wave function collapse",
-        "locality"
-      ],
-      "has_abstract": true,
-      "signal_score": 42
+      "signal_score": 41
     }
   ]
 }
