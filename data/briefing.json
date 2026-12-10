@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "title": "The latest signal",
   "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Quantum physics, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
@@ -9,7 +9,7 @@
       "title": "A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.",
       "why_it_matters": "This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology, a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium, minimal to no awareness, experiential detachment, enhanced physicality, altered identity, imaginary/fantasy/visionary, and unity/mystical.",
       "url": "https://doi.org/10.1037/cns0000431",
-      "signal_score": 71,
+      "signal_score": 68,
       "evidence_label": "Journal article"
     },
     {
@@ -18,16 +18,16 @@
       "title": "Quantum tomography of fermion pairs in e + e − collisions: Longitudinal beam polarization effects",
       "why_it_matters": "We present a quantum tomography study of fermion pair production at future e + e − colliders, emphasizing how longitudinal beam polarization controls the two-qubit spin density matrix. We study the processes e + e − → t t ¯, e + e − → μ + μ − and Bhabha scattering e + e − → e + e −, representing the mass threshold behavior, the Z pole resonance, and the s / t -channel interplay.",
       "url": "https://doi.org/10.1103/l5x9-z6zh",
-      "signal_score": 67,
+      "signal_score": 65,
       "evidence_label": "Journal article"
     },
     {
       "domain": "neuroscience",
       "domain_label": "Neuroscience",
-      "title": "Hierarchical group-extended quantum Fourier transform for robust and interpretable quantum feature extraction",
-      "why_it_matters": "The Quantum Fourier Transform (QFT) is a fundamental technique for image feature extraction in quantum systems. However, its global spectral representation lacks local structural control, limiting its robustness on current noisy intermediate-scale quantum (NISQ) devices.",
-      "url": "https://doi.org/10.1007/s11128-026-05389-6",
-      "signal_score": 59,
+      "title": "Effect of remimazolam versus propofol on electroencephalographic spectral edge frequency and opioid sensitivity during anesthesia: a single-center randomized controlled trial",
+      "why_it_matters": "Background: The electroencephalographic (EEG) characteristics of remimazolam are less well defined than those of propofol. This study aimed to compare the effects of remimazolam and propofol on the 95% spectral edge frequency (SEF95) and patient state index (PSI) during general anesthesia.",
+      "url": "https://doi.org/10.4097/kja.26191",
+      "signal_score": 60,
       "evidence_label": "Journal article"
     }
   ]

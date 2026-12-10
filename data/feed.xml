@@ -4,7 +4,7 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 23:28:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:53:09 +0000</lastBuildDate>
     <item>
       <title>A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.</title>
       <link>https://doi.org/10.1037/cns0000431</link>
@@ -20,6 +20,20 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Effect of remimazolam versus propofol on electroencephalographic spectral edge frequency and opioid sensitivity during anesthesia: a single-center randomized controlled trial</title>
+      <link>https://doi.org/10.4097/kja.26191</link>
+      <guid>832d749ab07aba36</guid>
+      <description>Background: The electroencephalographic (EEG) characteristics of remimazolam are less well defined than those of propofol. This study aimed to compare the effects of remimazolam and propofol on the 95% spectral edge frequency (SEF95) and patient state index (PSI) during general anesthesia.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Hybrid Quantum-Classical Squeezed Sparse Network for Malignancy Classification of Pulmonary Nodules in CT Images</title>
+      <link>https://doi.org/10.14445/23488549/ijece-v13i11p105</link>
+      <guid>b91543a7fbdf0a3c</guid>
+      <description>Lung cancer is one of the main causes of cancer death throughout the world, and Computed Tomography (CT) is the main imaging tool for the detection and characterisation of pulmonary nodules. Separating small, low-contrast, and morphologically ambiguous nodules remains challenging and contributes to false-positive results and inter-observer variability in automated characterisation.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Retrocausality and Latent Space: Information as Weight — Landauer's Principle in Observer Systems</title>
       <link>https://doi.org/10.5281/zenodo.24910458</link>
       <guid>2e04f74be3c85a99</guid>
@@ -27,11 +41,11 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Elusive phase transition in the replica limit of monitored systems</title>
-      <link>https://doi.org/10.1103/grg5-29g1</link>
-      <guid>48c3f85f79b2d591</guid>
-      <description>We study an exactly solvable model of monitored dynamics in a system of N spin- 1 / 2 particles with pairwise all-to-all noisy interactions, where each spin is continuously weakly measured along a random direction. Using the replica trick to incorporate the Born-rule weighting of measurement outcomes, we obtain an exact large- N description of purification and of the statistics of local observables.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Comparative short-term outcomes of three transcranial magnetic stimulation strategies in patients with prolonged disorders of consciousness following severe acquired brain injury: a two-center retrospective cohort study</title>
+      <link>https://europepmc.org/article/PMC/PMC13845646</link>
+      <guid>da663357cd3aec84</guid>
+      <description>New work indexed under “Comparative short-term outcomes of three transcranial magnetic stimulation strategies in patients with prolonged disorders of consciousness following severe acquired brain injury: a two-center retrospective cohort study.” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Hierarchical group-extended quantum Fourier transform for robust and interpretable quantum feature extraction</title>
@@ -53,20 +67,6 @@
       <guid>149bcd02779a2b2c</guid>
       <description>OBJECTIVE: This study aimed to evaluate the potential short-term therapeutic effect of transcranial alternating current stimulation (tACS) on the recovery of consciousness in patients with early disorders of consciousness (DOC). METHODS: A total of 60 patients with early DOC were randomly assigned, and 57 completed the primary outcome assessment and were included in the modified intention-to-treat analysis.</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Exponential Advantage from One More Replica in Estimating Nonlinear Properties of Quantum States</title>
-      <link>https://doi.org/10.1103/tvd4-nx8f</link>
-      <guid>59561bc8321ea814</guid>
-      <description>Inferring nonlinear features of quantum states is fundamentally important across quantum information science, but remains challenging due to the intrinsic linearity of quantum mechanics. It is widely recognized that quantum memory and coherent operations help avoid exponential sample complexity, by mapping nonlinear properties onto linear observables over multiple copies of the target state.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The One Who Looks: Consciousness, Care, and the Evolution of Culture</title>
-      <link>https://doi.org/10.67291/lruk1216</link>
-      <guid>159f8f58b24eb389</guid>
-      <description>SHA-256 of the PDF of this edition: 890aa6c5d3de52ba58f0f04d2435a8c046145c48c62cd8324f3775121df4b8cc</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Effects and safety of perioperative esketamine in adults undergoing sevoflurane anesthesia: a systematic review and meta-analysis with trial sequential analysis.</title>
@@ -111,39 +111,39 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Effect of remimazolam versus propofol on electroencephalographic spectral edge frequency and opioid sensitivity during anesthesia: a single-center randomized controlled trial.</title>
-      <link>https://europepmc.org/article/MED/43150694</link>
-      <guid>832d749ab07aba36</guid>
-      <description>New work indexed under “Effect of remimazolam versus propofol on electroencephalographic spectral edge frequency and opioid sensitivity during anesthesia: a single-center randomized controlled trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>Exponential Advantage from One More Replica in Estimating Nonlinear Properties of Quantum States</title>
+      <link>https://doi.org/10.1103/tvd4-nx8f</link>
+      <guid>59561bc8321ea814</guid>
+      <description>Inferring nonlinear features of quantum states is fundamentally important across quantum information science, but remains challenging due to the intrinsic linearity of quantum mechanics. It is widely recognized that quantum memory and coherent operations help avoid exponential sample complexity, by mapping nonlinear properties onto linear observables over multiple copies of the target state.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Consciousness as a classifier in epileptology.</title>
+      <link>https://europepmc.org/article/MED/43158637</link>
+      <guid>ae5881e720784390</guid>
+      <description>New work indexed under “Consciousness as a classifier in epileptology..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Parental involvement for pediatric perioperative anxiety: A systematic review and implementation framework.</title>
+      <link>https://europepmc.org/article/MED/42964446</link>
+      <guid>c1b6caf8a025505a</guid>
+      <description>New work indexed under “Parental involvement for pediatric perioperative anxiety: A systematic review and implementation framework..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fast and efficient algorithm for scalable atomic rearrangement using lightweight convolutional neural networks</title>
+      <link>http://arxiv.org/abs/2612.13563v1</link>
+      <guid>a14360c5b5f89615</guid>
+      <description>Atomic rearrangement is crucial for scaling up neutral-atom arrays for quantum computing and simulation. Notably, recently proposed implementations of Shor's algorithm require tens of thousands of reconfigurable qubits.</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>A quantum algorithm with polylogarithmic depth per Trotter step for the extended Hubbard model</title>
-      <link>https://doi.org/10.1038/s41534-026-01387-9</link>
-      <guid>bd7872f09d19bc9b</guid>
-      <description>The extended Hubbard model on a two-dimensional lattice captures key physical phenomena, but its simulation remains challenging because long-range interactions give rise to a large number of interaction terms. Here we present Q2FMM, an efficient quantum algorithm for simulating this model within the Trotter product formula.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Online Neural Postselection of Fault-Tolerant Quantum Resources</title>
-      <link>http://arxiv.org/abs/2612.11713v1</link>
-      <guid>172e1db262991373</guid>
-      <description>Postselection can suppress logical errors in quantum error-correcting codes. Applying it to resource states before use allows rejected resources to be prepared again without restarting the entire computation.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders</title>
-      <link>http://arxiv.org/abs/2612.11630v1</link>
-      <guid>44da0b57fcff6583</guid>
-      <description>A surface code of distance d promises to correct every set of up to t = floor((d-1)/2) faults, which is why its logical error rate falls like p^(t+1). Neural decoders are judged by average error rates, which cannot show whether they keep this promise.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Learning from the classical part of quantum echoes</title>
-      <link>http://arxiv.org/abs/2612.11329v1</link>
-      <guid>c73c1d87603e49d9</guid>
-      <description>Quantum experiments with access to time-reversal can efficiently measure properties such as out-of-time-ordered correlators (OTOCs) and operator space entanglement, even when ordinary correlators have decayed to zero. This has motivated recent quantum advantage proposals to employ instance-wise higher-order OTOCs as a viable path for practical tasks such as Hamiltonian learning.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Connectome-guided qubit layout for a quantum generative model of brain activity</title>
+      <link>http://arxiv.org/abs/2612.13528v1</link>
+      <guid>42f03eac36d43f57</guid>
+      <description>Near-term quantum processors couple each qubit to at most four neighbours, and a generative model that runs without routing can therefore represent only a small, fixed set of pairwise interactions. Which variables are placed on neighbouring qubits then becomes the central modelling decision.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
