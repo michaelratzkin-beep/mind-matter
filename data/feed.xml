@@ -4,7 +4,7 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 02:53:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:46:14 +0000</lastBuildDate>
     <item>
       <title>A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.</title>
       <link>https://doi.org/10.1037/cns0000431</link>
@@ -18,6 +18,13 @@
       <guid>15e55ab61d326824</guid>
       <description>We present a quantum tomography study of fermion pair production at future e + e − colliders, emphasizing how longitudinal beam polarization controls the two-qubit spin density matrix. We study the processes e + e − → t t ¯, e + e − → μ + μ − and Bhabha scattering e + e − → e + e −, representing the mass threshold behavior, the Z pole resonance, and the s / t -channel interplay.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Geometric latent space quantum state tomography with metric-preserving autoencoders</title>
+      <link>https://doi.org/10.1088/2632-2153/aecc96</link>
+      <guid>531ecaca6ea7e358</guid>
+      <description>Neural-network approaches to quantum state tomography learn compact representations of quantum states, but these representations are not designed to reflect the geometric structure of quantum state space. We introduce geometric latent space tomography, combining classical neural encoders with parameterized quantum circuit decoders trained via a Pearson-correlation metric loss and a purity-matching loss that prevents decoder noise collapse.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Effect of remimazolam versus propofol on electroencephalographic spectral edge frequency and opioid sensitivity during anesthesia: a single-center randomized controlled trial</title>
@@ -41,13 +48,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Comparative short-term outcomes of three transcranial magnetic stimulation strategies in patients with prolonged disorders of consciousness following severe acquired brain injury: a two-center retrospective cohort study</title>
-      <link>https://europepmc.org/article/PMC/PMC13845646</link>
-      <guid>da663357cd3aec84</guid>
-      <description>New work indexed under “Comparative short-term outcomes of three transcranial magnetic stimulation strategies in patients with prolonged disorders of consciousness following severe acquired brain injury: a two-center retrospective cohort study.” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Hierarchical group-extended quantum Fourier transform for robust and interpretable quantum feature extraction</title>
       <link>https://doi.org/10.1007/s11128-026-05389-6</link>
       <guid>d428b249c2334886</guid>
@@ -67,27 +67,6 @@
       <guid>149bcd02779a2b2c</guid>
       <description>OBJECTIVE: This study aimed to evaluate the potential short-term therapeutic effect of transcranial alternating current stimulation (tACS) on the recovery of consciousness in patients with early disorders of consciousness (DOC). METHODS: A total of 60 patients with early DOC were randomly assigned, and 57 completed the primary outcome assessment and were included in the modified intention-to-treat analysis.</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Effects and safety of perioperative esketamine in adults undergoing sevoflurane anesthesia: a systematic review and meta-analysis with trial sequential analysis.</title>
-      <link>https://europepmc.org/article/MED/43149846</link>
-      <guid>fb7ae82de7f36f97</guid>
-      <description>New work indexed under “Effects and safety of perioperative esketamine in adults undergoing sevoflurane anesthesia: a systematic review and meta-analysis with trial sequential analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Toward a composite framework of consciousness: Integrating brain–body interactions, sentience, and neuroimaging in disorders of consciousness</title>
-      <link>https://doi.org/10.1162/imag.a.1477</link>
-      <guid>48f4850985d9f0f2</guid>
-      <description>The accurate assessment of consciousness in non-communicative patients remains a major challenge for neuroscience and clinical care. While behavioral scales such as the Coma Recovery Scale-Revised (CRS-R) provide standardized tools for diagnosis, they are limited by patients' motor impairments and the absence of subjective report.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How We Missed the Mindloop: Why We Keep Reinventing the Hard Problem</title>
-      <link>https://doi.org/10.5281/zenodo.24686849</link>
-      <guid>01707a6510a038ff</guid>
-      <description>The Hard Problem asks why a physical system has experience. The question looks new. It is not.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Lard Problem: Why the Hard Problem Has Not Earned Its Split</title>
@@ -111,39 +90,60 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Exponential Advantage from One More Replica in Estimating Nonlinear Properties of Quantum States</title>
-      <link>https://doi.org/10.1103/tvd4-nx8f</link>
-      <guid>59561bc8321ea814</guid>
-      <description>Inferring nonlinear features of quantum states is fundamentally important across quantum information science, but remains challenging due to the intrinsic linearity of quantum mechanics. It is widely recognized that quantum memory and coherent operations help avoid exponential sample complexity, by mapping nonlinear properties onto linear observables over multiple copies of the target state.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Edge-mediated quantum state transfer in Su-Schrieffer-Heeger chains: Resonance, scalability, and disorder compensation</title>
+      <link>http://arxiv.org/abs/2612.17290v1</link>
+      <guid>1224d0c8220e39b1</guid>
+      <description>We investigate autonomous quantum state transfer between two external qubits coupled to a finite Su-Schrieffer-Heeger channel. From the exact finite-size spectrum, we derive an effective four-state Hamiltonian and establish conditions for perfect and pretty good state transfer.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Consciousness as a classifier in epileptology.</title>
-      <link>https://europepmc.org/article/MED/43158637</link>
-      <guid>ae5881e720784390</guid>
-      <description>New work indexed under “Consciousness as a classifier in epileptology..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets</title>
+      <link>http://arxiv.org/abs/2612.17286v1</link>
+      <guid>d4648fbd715b8966</guid>
+      <description>The excitation spectrum of a quantum magnet, which neutron scattering measures, follows from its real-time ground-state spin correlations. Computing these correlations in 2D is hard because it requires both an accurate correlated ground state and its time evolution.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Parental involvement for pediatric perioperative anxiety: A systematic review and implementation framework.</title>
-      <link>https://europepmc.org/article/MED/42964446</link>
-      <guid>c1b6caf8a025505a</guid>
-      <description>New work indexed under “Parental involvement for pediatric perioperative anxiety: A systematic review and implementation framework..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Coherent-core simulation of out-of-time-order correlators</title>
+      <link>http://arxiv.org/abs/2612.17283v1</link>
+      <guid>66aa6f14e552bf88</guid>
+      <description>Here we use our recently introduced coherent-core simulation (CCS) framework to calculate first- and second-order out-of-time-order correlators (OTOCs) for the two-dimensional quantum circuits implemented on Google's Willow quantum processor [Nature 646, 825 (2025)]. Our approach is based on retaining quantum coherence within a subset of qubits selected according to their relevance to the correlator, while accounting for the influence of the remaining qubits through correlated stochastic fields.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Fast and efficient algorithm for scalable atomic rearrangement using lightweight convolutional neural networks</title>
-      <link>http://arxiv.org/abs/2612.13563v1</link>
-      <guid>a14360c5b5f89615</guid>
-      <description>Atomic rearrangement is crucial for scaling up neutral-atom arrays for quantum computing and simulation. Notably, recently proposed implementations of Shor's algorithm require tens of thousands of reconfigurable qubits.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking</title>
+      <link>http://arxiv.org/abs/2612.17273v1</link>
+      <guid>184722999f21dbc0</guid>
+      <description>We use Variational Monte Carlo with Neural Quantum States (NQS) to study real scalar $φ^4$ theory in $1+1$ dimensions with a lattice regulator and take its continuum limit. In the continuum limit, divergent short-wavelength contributions to the energy eclipse long-wavelength contributions, which is one of the key challenges of the variational method in continuum quantum field theories.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Connectome-guided qubit layout for a quantum generative model of brain activity</title>
-      <link>http://arxiv.org/abs/2612.13528v1</link>
-      <guid>42f03eac36d43f57</guid>
-      <description>Near-term quantum processors couple each qubit to at most four neighbours, and a generative model that runs without routing can therefore represent only a small, fixed set of pairwise interactions. Which variables are placed on neighbouring qubits then becomes the central modelling decision.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>A General Framework for Decoding Equivalences</title>
+      <link>http://arxiv.org/abs/2612.17210v1</link>
+      <guid>d01c7b10cc38e6c9</guid>
+      <description>Designing fast, accurate, and flexible decoders is a central challenge in fault-tolerant quantum computing. While the structure of some quantum codes can be leveraged to develop efficient decoding algorithms for them, constructing accurate and fast decoders for a general quantum code is a hard problem.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Multipath Interference of Every Finite Order with Commuting Arm Controls</title>
+      <link>http://arxiv.org/abs/2612.17141v1</link>
+      <guid>c4facc67e3238e17</guid>
+      <description>Exact quantum two-path faces are compatible with Sorkin interference of every finite order under commuting arm controls. Motivated by relativity of simultaneity, we construct a family of finite-dimensional probabilistic models with branch-local phase controls and positive complemented slit filters.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction</title>
+      <link>http://arxiv.org/abs/2612.17014v1</link>
+      <guid>5234da99d98ad8f1</guid>
+      <description>Neutral-atom quantum processors provide a scalable platform for fault-tolerant quantum computing, with atom loss representing a primary physical error mechanism. Lost atoms complicate syndrome decoding and must be actively replaced before vacancies accumulate.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles</title>
+      <link>http://arxiv.org/abs/2612.16842v1</link>
+      <guid>aaa3d724aa159009</guid>
+      <description>Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, preventing the execution of large quantum neural networks (QNNs) on a single device. Meanwhile, chiplet-based quantum architectures are becoming practical, as exemplified by Rigetti's modular multi-chip quantum processors.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

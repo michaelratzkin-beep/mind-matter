@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "title": "The latest signal",
   "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Quantum physics, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
@@ -18,16 +18,16 @@
       "title": "Quantum tomography of fermion pairs in e + e − collisions: Longitudinal beam polarization effects",
       "why_it_matters": "We present a quantum tomography study of fermion pair production at future e + e − colliders, emphasizing how longitudinal beam polarization controls the two-qubit spin density matrix. We study the processes e + e − → t t ¯, e + e − → μ + μ − and Bhabha scattering e + e − → e + e −, representing the mass threshold behavior, the Z pole resonance, and the s / t -channel interplay.",
       "url": "https://doi.org/10.1103/l5x9-z6zh",
-      "signal_score": 65,
+      "signal_score": 64,
       "evidence_label": "Journal article"
     },
     {
       "domain": "neuroscience",
       "domain_label": "Neuroscience",
-      "title": "Effect of remimazolam versus propofol on electroencephalographic spectral edge frequency and opioid sensitivity during anesthesia: a single-center randomized controlled trial",
-      "why_it_matters": "Background: The electroencephalographic (EEG) characteristics of remimazolam are less well defined than those of propofol. This study aimed to compare the effects of remimazolam and propofol on the 95% spectral edge frequency (SEF95) and patient state index (PSI) during general anesthesia.",
-      "url": "https://doi.org/10.4097/kja.26191",
-      "signal_score": 60,
+      "title": "Geometric latent space quantum state tomography with metric-preserving autoencoders",
+      "why_it_matters": "Neural-network approaches to quantum state tomography learn compact representations of quantum states, but these representations are not designed to reflect the geometric structure of quantum state space. We introduce geometric latent space tomography, combining classical neural encoders with parameterized quantum circuit decoders trained via a Pearson-correlation metric loss and a purity-matching loss that prevents decoder noise collapse.",
+      "url": "https://doi.org/10.1088/2632-2153/aecc96",
+      "signal_score": 59,
       "evidence_label": "Journal article"
     }
   ]
