@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "title": "The latest signal",
   "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Quantum physics, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
@@ -9,25 +9,25 @@
       "title": "A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.",
       "why_it_matters": "This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology, a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium, minimal to no awareness, experiential detachment, enhanced physicality, altered identity, imaginary/fantasy/visionary, and unity/mystical.",
       "url": "https://doi.org/10.1037/cns0000431",
-      "signal_score": 68,
+      "signal_score": 67,
       "evidence_label": "Journal article"
     },
     {
       "domain": "quantum",
       "domain_label": "Quantum physics",
-      "title": "Quantum tomography of fermion pairs in e + e − collisions: Longitudinal beam polarization effects",
-      "why_it_matters": "We present a quantum tomography study of fermion pair production at future e + e − colliders, emphasizing how longitudinal beam polarization controls the two-qubit spin density matrix. We study the processes e + e − → t t ¯, e + e − → μ + μ − and Bhabha scattering e + e − → e + e −, representing the mass threshold behavior, the Z pole resonance, and the s / t -channel interplay.",
-      "url": "https://doi.org/10.1103/l5x9-z6zh",
-      "signal_score": 64,
+      "title": "Three Hamiltonians are sufficient for unitary k -design in temporal ensemble",
+      "why_it_matters": "Unitary $k$-designs are central to quantum information and quantum many-body physics, as they provide efficient proxies for Haar-random dynamics. We study how chaotic Hamiltonian evolution can generate unitary $k$-designs using the frame potential (FP).",
+      "url": "https://doi.org/10.1103/13pw-j6ns",
+      "signal_score": 61,
       "evidence_label": "Journal article"
     },
     {
       "domain": "neuroscience",
       "domain_label": "Neuroscience",
-      "title": "Geometric latent space quantum state tomography with metric-preserving autoencoders",
-      "why_it_matters": "Neural-network approaches to quantum state tomography learn compact representations of quantum states, but these representations are not designed to reflect the geometric structure of quantum state space. We introduce geometric latent space tomography, combining classical neural encoders with parameterized quantum circuit decoders trained via a Pearson-correlation metric loss and a purity-matching loss that prevents decoder noise collapse.",
-      "url": "https://doi.org/10.1088/2632-2153/aecc96",
-      "signal_score": 59,
+      "title": "The manifestation of small-world network organization in sleep brain",
+      "why_it_matters": "The small-world organizing principle, characterized by high local clustering and short global path lengths, provides a fundamental framework for understanding the organization and function of complex biological networks, particularly the brain. Growing evidence indicates that small-world topology enables an optimal balance between functional segregation and global integration, thereby supporting efficient information processing while minimizing wiring cost.",
+      "url": "https://doi.org/10.3389/fninf.2026.1930497",
+      "signal_score": 58,
       "evidence_label": "Journal article"
     }
   ]
