@@ -4,13 +4,27 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 03:43:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:59:36 +0000</lastBuildDate>
+    <item>
+      <title>The Observer, Closure, the Double Slit and Entanglement: Measurement as an N-Share Record in Drift Theory's Two-Way Master Equation</title>
+      <link>https://doi.org/10.5281/zenodo.25162165</link>
+      <guid>5ca1616a8acec213</guid>
+      <description>Version 2 (13 December 2026). Drift Theory intends to wipe GR completely out of its predictions: every prediction here comes from the master equation alone with measured inputs, and GR, ΛCDM and QED-as-GR-carrier fits are never a source, an anchor, a cross-check or a sanity bound.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.</title>
       <link>https://doi.org/10.1037/cns0000431</link>
       <guid>fc89d76a55d3c3f5</guid>
-      <description>This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology, a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium, minimal to no awareness, experiential detachment, enhanced physicality, altered identity, imaginary/fantasy/visionary, and unity/mystical.</description>
+      <description>This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology , a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium , minimal to no awareness, experiential detachment , enhanced physicality, altered identity , imaginary/ fantasy /visionary, and unity /mystical.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Causal Presumption: Hard Randomness, Causation as Symmetry, and Where Prediction and Control Give Out</title>
+      <link>https://doi.org/10.67291/hghy1052</link>
+      <guid>7a6b9328aafdc2a4</guid>
+      <description>SHA-256 of the PDF of this edition: 10fa81131914d45eeac4f8c960a396103d5c1d650127eeb6bfdf5f004261874b</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Three Hamiltonians are sufficient for unitary k -design in temporal ensemble</title>
@@ -18,6 +32,13 @@
       <guid>a4312cec41e42cdd</guid>
       <description>Unitary k -designs are central to quantum information and quantum many-body physics, as they provide efficient proxies for Haar-random dynamics. We study how chaotic Hamiltonian evolution can generate unitary k -designs using the frame potential (FP).</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nondiagonal Lindblad master equations in quantum reservoir engineering</title>
+      <link>https://doi.org/10.1103/xjsd-kkq4</link>
+      <guid>0de13eb87e1a7c74</guid>
+      <description>Reservoir engineering has proven to be a practical approach to control open quantum systems, preserving quantum coherence by appropriately manipulating the reservoir and system-reservoir interactions. In this context, for systems comprised of different parts, it is common to describe the dynamics of a subsystem of interest by performing an adiabatic elimination of the remaining components of the system.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Propofol-Induced Neurotoxicity in Children: A Systematic Review of the Literature</title>
@@ -34,11 +55,25 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Physical, Information-Theoretic, and Statistical Constraints on Postmortem Survival and Cases of the Reincarnation Type: A Cross-Disciplinary Framework Evaluated via Multi-Round Cross-Model Adversarial Peer-Review Simulation</title>
+      <link>https://doi.org/10.5281/zenodo.25158324</link>
+      <guid>6bc82b0218350648</guid>
+      <description>Scientific claims of postmortem survival—chiefly children reporting apparent previous-life memories—require simultaneous evaluation against physics, cognitive science, and non-survival rivals. Auditing 504 sources and 153 summaries, we also report one descriptive single-case cross-model adversarial peer-review simulation pairing an AI drafting pipeline with a read-only AI referee under human direction.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Microtubules under general anesthesia: beyond classical receptor mechanisms</title>
       <link>https://doi.org/10.3389/fnmol.2026.2020093</link>
       <guid>a549eb822d8dd9e2</guid>
       <description>For more than 150 years, general anesthesia has been administered with remarkable precision and an excellent safety record, despite the mechanisms underlying its effects remaining incompletely understood. Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular targets.</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mind (Ω_int), Archive (Ω_ext), and Consciousness: The Embodied Invariants of Collective Memory</title>
+      <link>https://doi.org/10.5281/zenodo.25136015</link>
+      <guid>fe5851f63af121b1</guid>
+      <description>How did biologically mortal, metabolically vulnerable human beings—operating without optical telescopes, atomic clocks, or electronic computers—lock planetary synodic cycles down to single-day precision across millennia, synchronize the physiological attention of entire cities, and maintain tamper-resistant civic accounting across continental scales? Rejecting both colonial reductionism and esoteric mirages, this monograph formalizes the deterministic impedance-coupling framework linking the internal cognitive…</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Early Recovery of Consciousness Despite Severe Multiorgan Dysfunction Following Cardiac Arrest Secondary to Massive Postpartum Hemorrhage: A Case Report</title>
@@ -62,88 +97,53 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>ArcQML: A Rust-native Quantum Machine Learning Framework</title>
+      <link>http://arxiv.org/abs/2612.22530v1</link>
+      <guid>2a13cda51f17cc7b</guid>
+      <description>Variational Quantum Algorithms (VQAs) combine a quantum ansatz with classical optimization of a task-dependent loss function. To simplify their implementation, we present ArcQML, a quantum machine learning framework implemented natively in Rust.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quasi-Photon-Number-Resolved Joint Spectral Measurement of a Multiphoton Quantum Light Source</title>
+      <link>http://arxiv.org/abs/2612.22257v1</link>
+      <guid>dbfa62e053a479bb</guid>
+      <description>Characterizing the spectral mode structure of multiphoton quantum states is essential for understanding and controlling the purity and brightness of quantum light sources. Here, we probe the joint spectral structure of a strongly pumped spontaneous parametric down-conversion (SPDC) source using higher-order photon detection events.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reading out topology from an infinitely hot chain</title>
+      <link>http://arxiv.org/abs/2612.21826v1</link>
+      <guid>c3e6346def59799f</guid>
+      <description>At infinite temperature a many-body system has no structure left, and ground-state signatures of topology are gone. We show that one local measurement brings topology back.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Multimodal opioid-free anesthesia with transversus abdominis plane block for open gynecological surgery: A randomized controlled trial.</title>
+      <link>https://europepmc.org/article/MED/43184096</link>
+      <guid>a4d161e28ad9b88d</guid>
+      <description>New work indexed under “Multimodal opioid-free anesthesia with transversus abdominis plane block for open gynecological surgery: A randomized controlled trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cytotoxic lesions of the corpus callosum in pediatric population: a systematic review and proportional meta-analysis.</title>
+      <link>https://europepmc.org/article/MED/43181221</link>
+      <guid>cff42f8e7bba9446</guid>
+      <description>New work indexed under “Cytotoxic lesions of the corpus callosum in pediatric population: a systematic review and proportional meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reply to the comment on "Effect of granisetron on the spinal anesthesia-induced hemodynamic changes: a meta-analysis of randomized controlled trials".</title>
+      <link>https://europepmc.org/article/MED/43180992</link>
+      <guid>2ff7958020e7477c</guid>
+      <description>New work indexed under “Reply to the comment on "Effect of granisetron on the spinal anesthesia-induced hemodynamic changes: a meta-analysis of randomized controlled trials"..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Qualia as Convergent Mutual Information: Subcortical Generation, Self-Referential Phenomenalization, and the Quantitative Structure of Experience</title>
       <link>https://doi.org/10.5281/zenodo.25094873</link>
       <guid>732b9084d9adc4c5</guid>
       <description>Qualia, the felt character of conscious experience, have been treated as irreducible properties that resist physical explanation. Here they are grounded in a two-stage informational architecture.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Review of claims of isotope dependencies in biophysics and neuroscience</title>
-      <link>https://doi.org/10.5281/zenodo.25102421</link>
-      <guid>2773e2461152d59f</guid>
-      <description>Molecular dynamics and analyses of chemical reaction kinetics have established that isotopes of the same element can exhibit distinct physicochemical properties. However, their relevance to sensory perception, neural function, and their potential influence on evolutionary processes remains poorly understood.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Hybrid Quantum-Classical Squeezed Sparse Network for Malignancy Classification of Pulmonary Nodules in CT Images</title>
-      <link>https://doi.org/10.14445/23488549/ijece-v13i11p105</link>
-      <guid>b91543a7fbdf0a3c</guid>
-      <description>Lung cancer is one of the main causes of cancer death throughout the world, and Computed Tomography (CT) is the main imaging tool for the detection and characterisation of pulmonary nodules. Separating small, low-contrast, and morphologically ambiguous nodules remains challenging and contributes to false-positive results and inter-observer variability in automated characterisation.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Falsifying Single-Mode Quantum Computation in Neural Hardware: A Hierarchy of Operational Tests, In-Silico Benchmarks, and Electrosensory Experimental Protocols</title>
-      <link>https://doi.org/10.5281/zenodo.24993654</link>
-      <guid>1dfda60268795d10</guid>
-      <description>A companion structural audit demonstrated that vertebrate sensory circuits satisfy the operator-algebraic postulates of the Quantum Model of Computation (QMC) within a strictly bounded, single-excitation spatial-mode subsector (C^M, 1-15 ms latency) without invoking exponential multi-qubit entanglement. Structural realizability, however, is not empirical proof: generic classical neural nonlinearities—such as conductance shunting, voltage-gated dendritic supralinearity, spike-rate refractoriness, and short-term…</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Retrocausality and Latent Space: Information as Weight — Landauer's Principle in Observer Systems</title>
-      <link>https://doi.org/10.5281/zenodo.24910458</link>
-      <guid>2e04f74be3c85a99</guid>
-      <description>A long-form white paper examining retrocausality, latent space, Landauer's principle, and observer systems. The paper works in three explicitly labeled layers — Measured, Interpreted, and Imagined.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wide-Awake Local Anesthesia With No Tourniquet (WALANT) for Zone I and II Flexor Tendon Repairs: A Systematic Review of Outcomes and Complications.</title>
-      <link>https://europepmc.org/article/MED/43180925</link>
-      <guid>d5ce94d01c8bcf86</guid>
-      <description>New work indexed under “Wide-Awake Local Anesthesia With No Tourniquet (WALANT) for Zone I and II Flexor Tendon Repairs: A Systematic Review of Outcomes and Complications..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Tuning Fork and the Orchestra: What If the Wave Function Never Collapses?</title>
-      <link>https://doi.org/10.5281/zenodo.25126577</link>
-      <guid>ada696b9f7d94255</guid>
-      <description>The Tuning Fork and the Orchestra: What If the Wave Function Never Collapses? An Essay and Discussion Paper on Multi-Scale Quantum States, Observer-Relative Accessibility, and the Proposed Inversion of Gravitational Objective Reduction This exploratory interdisciplinary discussion paper examines whether the apparent definiteness of observation can be understood through observer-relative accessibility within a persistently evolving quantum state, without requiring an additional physical collapse mechanism.</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cost-Optimal Interpolation Between Biased and Unbiased Hamiltonian Simulation</title>
-      <link>http://arxiv.org/abs/2612.17988v1</link>
-      <guid>8eebd3e71fe51739</guid>
-      <description>Randomized product-formula algorithms offer advantages over their deterministic counterparts and are expected to play a key role in achieving the first practical quantum advantage in the early fault-tolerant era. Among them, qDRIFT trades bias against gate count, whereas Time Evolution by Probabilistic Angle Interpolation (TE-PAI) is unbiased but trades gate count against sampling overhead.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Regional Anesthesia and Analgesia Techniques After Kidney Transplantation: A Systematic Review and Network Meta-analysis.</title>
-      <link>https://europepmc.org/article/MED/43171683</link>
-      <guid>3e72b523dbaeb2b2</guid>
-      <description>New work indexed under “Regional Anesthesia and Analgesia Techniques After Kidney Transplantation: A Systematic Review and Network Meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Degrees of Consciousness</title>
-      <link>https://doi.org/10.7551/e2759450.5ce039d8</link>
-      <guid>74080aff0aebd4ce</guid>
-      <description>New work indexed under “Degrees of Consciousness.” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Comparative short-term outcomes of three transcranial magnetic stimulation strategies in patients with prolonged disorders of consciousness following severe acquired brain injury: a two-center retrospective cohort study</title>
-      <link>https://europepmc.org/article/PMC/PMC13845646</link>
-      <guid>da663357cd3aec84</guid>
-      <description>New work indexed under “Comparative short-term outcomes of three transcranial magnetic stimulation strategies in patients with prolonged disorders of consciousness following severe acquired brain injury: a two-center retrospective cohort study.” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Transcranial Alternating Current Stimulation for Promoting Recovery of Consciousness in Patients With Early Disorders of Consciousness: A Randomized Controlled Trial</title>
-      <link>https://doi.org/10.1002/brb3.71970</link>
-      <guid>149bcd02779a2b2c</guid>
-      <description>OBJECTIVE: This study aimed to evaluate the potential short-term therapeutic effect of transcranial alternating current stimulation (tACS) on the recovery of consciousness in patients with early disorders of consciousness (DOC). METHODS: A total of 60 patients with early DOC were randomly assigned, and 57 completed the primary outcome assessment and were included in the modified intention-to-treat analysis.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

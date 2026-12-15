@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "title": "The latest signal",
-  "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Quantum physics, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
+  "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Neuroscience, Quantum physics. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
     {
       "domain": "consciousness",
       "domain_label": "Consciousness / philosophy",
+      "title": "The Observer, Closure, the Double Slit and Entanglement: Measurement as an N-Share Record in Drift Theory's Two-Way Master Equation",
+      "why_it_matters": "Version 2 (13 December 2026). Drift Theory intends to wipe GR completely out of its predictions: every prediction here comes from the master equation alone with measured inputs, and GR, ΛCDM and QED-as-GR-carrier fits are never a source, an anchor, a cross-check or a sanity bound.",
+      "url": "https://doi.org/10.5281/zenodo.25162165",
+      "signal_score": 68,
+      "evidence_label": "Preprint"
+    },
+    {
+      "domain": "neuroscience",
+      "domain_label": "Neuroscience",
       "title": "A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.",
-      "why_it_matters": "This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology, a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium, minimal to no awareness, experiential detachment, enhanced physicality, altered identity, imaginary/fantasy/visionary, and unity/mystical.",
+      "why_it_matters": "This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology , a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium , minimal to no awareness, experiential detachment , enhanced physicality, altered identity , imaginary/ fantasy /visionary, and unity /mystical.",
       "url": "https://doi.org/10.1037/cns0000431",
-      "signal_score": 65,
+      "signal_score": 64,
       "evidence_label": "Journal article"
     },
     {
       "domain": "quantum",
       "domain_label": "Quantum physics",
-      "title": "Three Hamiltonians are sufficient for unitary k -design in temporal ensemble",
-      "why_it_matters": "Unitary k -designs are central to quantum information and quantum many-body physics, as they provide efficient proxies for Haar-random dynamics. We study how chaotic Hamiltonian evolution can generate unitary k -designs using the frame potential (FP).",
-      "url": "https://doi.org/10.1103/13pw-j6ns",
+      "title": "The Causal Presumption: Hard Randomness, Causation as Symmetry, and Where Prediction and Control Give Out",
+      "why_it_matters": "SHA-256 of the PDF of this edition: 10fa81131914d45eeac4f8c960a396103d5c1d650127eeb6bfdf5f004261874b",
+      "url": "https://doi.org/10.67291/hghy1052",
       "signal_score": 59,
-      "evidence_label": "Journal article"
-    },
-    {
-      "domain": "neuroscience",
-      "domain_label": "Neuroscience",
-      "title": "Propofol-Induced Neurotoxicity in Children: A Systematic Review of the Literature",
-      "why_it_matters": "Introduction: The potential neurotoxicity associated with propofol exposure in pediatric patients has been a topic of debate for years, and its clinical significance remains uncertain. This systematic review evaluated the acute and long-term neurological and neurocognitive effects associated with its administration in children.",
-      "url": "https://doi.org/10.3390/children13121755",
-      "signal_score": 58,
-      "evidence_label": "Review"
+      "evidence_label": "Book / chapter"
     }
   ]
 }
