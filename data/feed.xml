@@ -4,7 +4,7 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 09:59:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:52:46 +0000</lastBuildDate>
     <item>
       <title>The Observer, Closure, the Double Slit and Entanglement: Measurement as an N-Share Record in Drift Theory's Two-Way Master Equation</title>
       <link>https://doi.org/10.5281/zenodo.25162165</link>
@@ -34,6 +34,13 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Case Report: Vitamin B12 deficiency without anemia associated with recurrent transient loss of consciousness in an adolescent: recurrence after unplanned interruption of treatment</title>
+      <link>https://europepmc.org/article/PMC/PMC13866004</link>
+      <guid>fe41ca1d5f2a00ee</guid>
+      <description>New work indexed under “Case Report: Vitamin B12 deficiency without anemia associated with recurrent transient loss of consciousness in an adolescent: recurrence after unplanned interruption of treatment.” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Nondiagonal Lindblad master equations in quantum reservoir engineering</title>
       <link>https://doi.org/10.1103/xjsd-kkq4</link>
       <guid>0de13eb87e1a7c74</guid>
@@ -53,6 +60,20 @@
       <guid>238b24e45c836886</guid>
       <description>Contemporary theories of consciousness remain divided between reductive accounts that identify awareness with neural processes and non-reductive approaches that resist such identification but often lack operational structure. This paper advances a disciplined heuristic framework grounded in Hans Vaihinger’s philosophy of “as if,” not to assert a final ontology, but to expand the conditions under which consciousness can be investigated without premature closure.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Intraoperative Noise Isolation and Postoperative Nausea and Vomiting after Gynecological Laparoscopic Surgery: A Randomized Controlled Trial.</title>
+      <link>https://europepmc.org/article/MED/43001736</link>
+      <guid>78f7d3e946bfbf10</guid>
+      <description>New work indexed under “Intraoperative Noise Isolation and Postoperative Nausea and Vomiting after Gynecological Laparoscopic Surgery: A Randomized Controlled Trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Symmetric Quantum Speedups Come in Even Powers, and One Quantum Query Has a Sharp Classical Cost</title>
+      <link>http://arxiv.org/abs/2612.25043v1</link>
+      <guid>a0a50351a026b15b</guid>
+      <description>We study how the symmetries of a decision problem constrain the largest possible quantum speedup in query complexity. For invariant Boolean promise problems over arbitrary finite alphabets, we prove that every optimal uniform polynomial exponent relating randomized to quantum query complexity is an even integer $2K$.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Physical, Information-Theoretic, and Statistical Constraints on Postmortem Survival and Cases of the Reincarnation Type: A Cross-Disciplinary Framework Evaluated via Multi-Round Cross-Model Adversarial Peer-Review Simulation</title>
@@ -76,74 +97,53 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Early Recovery of Consciousness Despite Severe Multiorgan Dysfunction Following Cardiac Arrest Secondary to Massive Postpartum Hemorrhage: A Case Report</title>
-      <link>https://europepmc.org/article/PMC/PMC13863141</link>
-      <guid>edf0e697fbe4961d</guid>
-      <description>New work indexed under “Early Recovery of Consciousness Despite Severe Multiorgan Dysfunction Following Cardiac Arrest Secondary to Massive Postpartum Hemorrhage: A Case Report.” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Hierarchical learning of device noise from syndrome data</title>
+      <link>http://arxiv.org/abs/2612.24639v1</link>
+      <guid>b3e023d159190abb</guid>
+      <description>Syndrome measurements in quantum error correction carry information on the noise of the hardware. Existing syndrome-based estimators learn Pauli fault probabilities of one circuit, not parameters of the device.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The manifestation of small-world network organization in sleep brain</title>
-      <link>https://doi.org/10.3389/fninf.2026.1930497</link>
-      <guid>bb37be1ffdd6d66e</guid>
-      <description>The small-world organizing principle, characterized by high local clustering and short global path lengths, provides a fundamental framework for understanding the organization and function of complex biological networks, particularly the brain. Growing evidence indicates that small-world topology enables an optimal balance between functional segregation and global integration, thereby supporting efficient information processing while minimizing wiring cost.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Towards a definition of an observer in quantum physics</title>
+      <link>http://arxiv.org/abs/2612.24174v1</link>
+      <guid>9eb9bfc20a459066</guid>
+      <description>We investigate how to define an observer from a dynamical point of view, starting from algebras assigned to finite-dimensional systems. We propose that an ideal observer holding facts must be able to (i) read those facts from their memory for communication, processing or subsequent actions, while (ii) retaining them in their memory for subsequent use.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Effect of remimazolam versus propofol on electroencephalographic spectral edge frequency and opioid sensitivity during anesthesia: a single-center randomized controlled trial</title>
-      <link>https://doi.org/10.4097/kja.26191</link>
-      <guid>832d749ab07aba36</guid>
-      <description>Background: The electroencephalographic (EEG) characteristics of remimazolam are less well defined than those of propofol. This study aimed to compare the effects of remimazolam and propofol on the 95% spectral edge frequency (SEF95) and patient state index (PSI) during general anesthesia.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>The Case for Machine Cognition</title>
+      <link>http://arxiv.org/abs/2612.25135v1</link>
+      <guid>4b3bfed3f3b040fd</guid>
+      <description>Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with its own methods, definitions, and standards of evidence.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ArcQML: A Rust-native Quantum Machine Learning Framework</title>
-      <link>http://arxiv.org/abs/2612.22530v1</link>
-      <guid>2a13cda51f17cc7b</guid>
-      <description>Variational Quantum Algorithms (VQAs) combine a quantum ansatz with classical optimization of a task-dependent loss function. To simplify their implementation, we present ArcQML, a quantum machine learning framework implemented natively in Rust.</description>
+      <title>Sentience Engineering: How to Stop Worrying About AI Consciousness</title>
+      <link>http://arxiv.org/abs/2612.25026v1</link>
+      <guid>a0aec62db4ae70cb</guid>
+      <description>Recent advances in AI have fueled growing speculation that AI systems might become conscious, leading some to argue that future AIs could warrant moral consideration or even legal rights. Yet extending legal rights to AIs carries serious risks and creates a slippery slope.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Comparison of postoperative analgesic efficacy between continuous erector spinae plane block and continuous epidural analgesia in renal transplantation: a randomized, open-label, noninferiority trial.</title>
+      <link>https://europepmc.org/article/MED/43188796</link>
+      <guid>cf1d80102256118f</guid>
+      <description>New work indexed under “Comparison of postoperative analgesic efficacy between continuous erector spinae plane block and continuous epidural analgesia in renal transplantation: a randomized, open-label, noninferiority trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lung-Protective Ventilation With PCV-VG Attenuates Optic Nerve Sheath Diameter and Improves Oxygenation During Flexible Ureteroscopy in the Healthy-Side Running Position: A Randomized Trial.</title>
+      <link>https://europepmc.org/article/MED/43188718</link>
+      <guid>9df0fdda8b0f565b</guid>
+      <description>New work indexed under “Lung-Protective Ventilation With PCV-VG Attenuates Optic Nerve Sheath Diameter and Improves Oxygenation During Flexible Ureteroscopy in the Healthy-Side Running Position: A Randomized Trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Commonly used versus advanced meta-analysis models for binary outcomes in oral health systematic reviews: An empirical comparison.</title>
+      <link>https://europepmc.org/article/MED/43186365</link>
+      <guid>612ecd05eccacff0</guid>
+      <description>New work indexed under “Commonly used versus advanced meta-analysis models for binary outcomes in oral health systematic reviews: An empirical comparison..” The source did not provide an abstract; read the original before evaluating its claims.</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quasi-Photon-Number-Resolved Joint Spectral Measurement of a Multiphoton Quantum Light Source</title>
-      <link>http://arxiv.org/abs/2612.22257v1</link>
-      <guid>dbfa62e053a479bb</guid>
-      <description>Characterizing the spectral mode structure of multiphoton quantum states is essential for understanding and controlling the purity and brightness of quantum light sources. Here, we probe the joint spectral structure of a strongly pumped spontaneous parametric down-conversion (SPDC) source using higher-order photon detection events.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reading out topology from an infinitely hot chain</title>
-      <link>http://arxiv.org/abs/2612.21826v1</link>
-      <guid>c3e6346def59799f</guid>
-      <description>At infinite temperature a many-body system has no structure left, and ground-state signatures of topology are gone. We show that one local measurement brings topology back.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Multimodal opioid-free anesthesia with transversus abdominis plane block for open gynecological surgery: A randomized controlled trial.</title>
-      <link>https://europepmc.org/article/MED/43184096</link>
-      <guid>a4d161e28ad9b88d</guid>
-      <description>New work indexed under “Multimodal opioid-free anesthesia with transversus abdominis plane block for open gynecological surgery: A randomized controlled trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cytotoxic lesions of the corpus callosum in pediatric population: a systematic review and proportional meta-analysis.</title>
-      <link>https://europepmc.org/article/MED/43181221</link>
-      <guid>cff42f8e7bba9446</guid>
-      <description>New work indexed under “Cytotoxic lesions of the corpus callosum in pediatric population: a systematic review and proportional meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reply to the comment on "Effect of granisetron on the spinal anesthesia-induced hemodynamic changes: a meta-analysis of randomized controlled trials".</title>
-      <link>https://europepmc.org/article/MED/43180992</link>
-      <guid>2ff7958020e7477c</guid>
-      <description>New work indexed under “Reply to the comment on "Effect of granisetron on the spinal anesthesia-induced hemodynamic changes: a meta-analysis of randomized controlled trials"..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Qualia as Convergent Mutual Information: Subcortical Generation, Self-Referential Phenomenalization, and the Quantitative Structure of Experience</title>
-      <link>https://doi.org/10.5281/zenodo.25094873</link>
-      <guid>732b9084d9adc4c5</guid>
-      <description>Qualia, the felt character of conscious experience, have been treated as irreducible properties that resist physical explanation. Here they are grounded in a two-stage informational architecture.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

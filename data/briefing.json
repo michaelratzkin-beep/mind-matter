@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "title": "The latest signal",
   "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Neuroscience, Quantum physics. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
@@ -9,7 +9,7 @@
       "title": "The Observer, Closure, the Double Slit and Entanglement: Measurement as an N-Share Record in Drift Theory's Two-Way Master Equation",
       "why_it_matters": "Version 2 (13 December 2026). Drift Theory intends to wipe GR completely out of its predictions: every prediction here comes from the master equation alone with measured inputs, and GR, ΛCDM and QED-as-GR-carrier fits are never a source, an anchor, a cross-check or a sanity bound.",
       "url": "https://doi.org/10.5281/zenodo.25162165",
-      "signal_score": 68,
+      "signal_score": 67,
       "evidence_label": "Preprint"
     },
     {
@@ -18,7 +18,7 @@
       "title": "A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.",
       "why_it_matters": "This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology , a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium , minimal to no awareness, experiential detachment , enhanced physicality, altered identity , imaginary/ fantasy /visionary, and unity /mystical.",
       "url": "https://doi.org/10.1037/cns0000431",
-      "signal_score": 64,
+      "signal_score": 63,
       "evidence_label": "Journal article"
     },
     {
@@ -27,7 +27,7 @@
       "title": "The Causal Presumption: Hard Randomness, Causation as Symmetry, and Where Prediction and Control Give Out",
       "why_it_matters": "SHA-256 of the PDF of this edition: 10fa81131914d45eeac4f8c960a396103d5c1d650127eeb6bfdf5f004261874b",
       "url": "https://doi.org/10.67291/hghy1052",
-      "signal_score": 59,
+      "signal_score": 57,
       "evidence_label": "Book / chapter"
     }
   ]
