@@ -1,20 +1,11 @@
 {
   "date": "2026-12-16",
   "title": "The latest signal",
-  "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Neuroscience, Quantum physics. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
+  "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Quantum physics, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
     {
       "domain": "consciousness",
       "domain_label": "Consciousness / philosophy",
-      "title": "The Observer, Closure, the Double Slit and Entanglement: Measurement as an N-Share Record in Drift Theory's Two-Way Master Equation",
-      "why_it_matters": "Version 2 (13 December 2026). Drift Theory intends to wipe GR completely out of its predictions: every prediction here comes from the master equation alone with measured inputs, and GR, ΛCDM and QED-as-GR-carrier fits are never a source, an anchor, a cross-check or a sanity bound.",
-      "url": "https://doi.org/10.5281/zenodo.25162165",
-      "signal_score": 67,
-      "evidence_label": "Preprint"
-    },
-    {
-      "domain": "neuroscience",
-      "domain_label": "Neuroscience",
       "title": "A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.",
       "why_it_matters": "This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology , a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium , minimal to no awareness, experiential detachment , enhanced physicality, altered identity , imaginary/ fantasy /visionary, and unity /mystical.",
       "url": "https://doi.org/10.1037/cns0000431",
@@ -24,11 +15,20 @@
     {
       "domain": "quantum",
       "domain_label": "Quantum physics",
-      "title": "The Causal Presumption: Hard Randomness, Causation as Symmetry, and Where Prediction and Control Give Out",
-      "why_it_matters": "SHA-256 of the PDF of this edition: 10fa81131914d45eeac4f8c960a396103d5c1d650127eeb6bfdf5f004261874b",
-      "url": "https://doi.org/10.67291/hghy1052",
-      "signal_score": 57,
-      "evidence_label": "Book / chapter"
+      "title": "Positing and Breaking A Natural Philosophy of Ideas, Matter and Aseity",
+      "why_it_matters": "Matter and consciousness are not independent substances, but two complementary manifestations of Aseity, the self-grounding condition that makes their differentiation possible. Aseity is not an ordinary cause or an ultimate external origin; rather, it provides the ontological condition under which causal relations emerge as a form of empty causality—a relational order that does not directly produce particular events but establishes the structures and constraints through which they become possible.",
+      "url": "https://doi.org/10.5281/zenodo.25175898",
+      "signal_score": 59,
+      "evidence_label": "Preprint"
+    },
+    {
+      "domain": "neuroscience",
+      "domain_label": "Neuroscience",
+      "title": "Dreams forgotten are dreams nonetheless: A narrative review of dream experiences under anesthesia",
+      "why_it_matters": "States of deep sedation and general anesthesia are commonly treated as states of unconsciousness, yet this inference depends largely on patients’ subsequent ability to report their experiences. Sleep research has long shown that experience reports are highly sensitive to memory decay, the timing of awakening, and how questions are asked.",
+      "url": "https://doi.org/10.31234/ushp5",
+      "signal_score": 56,
+      "evidence_label": "Preprint"
     }
   ]
 }

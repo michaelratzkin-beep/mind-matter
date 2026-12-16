@@ -4,20 +4,27 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 05:52:46 +0000</lastBuildDate>
-    <item>
-      <title>The Observer, Closure, the Double Slit and Entanglement: Measurement as an N-Share Record in Drift Theory's Two-Way Master Equation</title>
-      <link>https://doi.org/10.5281/zenodo.25162165</link>
-      <guid>5ca1616a8acec213</guid>
-      <description>Version 2 (13 December 2026). Drift Theory intends to wipe GR completely out of its predictions: every prediction here comes from the master equation alone with measured inputs, and GR, ΛCDM and QED-as-GR-carrier fits are never a source, an anchor, a cross-check or a sanity bound.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 21:00:10 +0000</lastBuildDate>
     <item>
       <title>A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.</title>
       <link>https://doi.org/10.1037/cns0000431</link>
       <guid>fc89d76a55d3c3f5</guid>
       <description>This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology , a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium , minimal to no awareness, experiential detachment , enhanced physicality, altered identity , imaginary/ fantasy /visionary, and unity /mystical.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Positing and Breaking A Natural Philosophy of Ideas, Matter and Aseity</title>
+      <link>https://doi.org/10.5281/zenodo.25175898</link>
+      <guid>9311da683abd1765</guid>
+      <description>Matter and consciousness are not independent substances, but two complementary manifestations of Aseity, the self-grounding condition that makes their differentiation possible. Aseity is not an ordinary cause or an ultimate external origin; rather, it provides the ontological condition under which causal relations emerge as a form of empty causality—a relational order that does not directly produce particular events but establishes the structures and constraints through which they become possible.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Observer, Closure, the Double Slit and Entanglement: Measurement as an N-Share Record in Drift Theory's Two-Way Master Equation</title>
+      <link>https://doi.org/10.5281/zenodo.25162165</link>
+      <guid>5ca1616a8acec213</guid>
+      <description>Version 4 (15 December 2026). New version of 10.5281/zenodo.25219970 (Version 3); all versions 10.5281/zenodo.25162165. Version 4 applies the series-wide consistency fixes of 15 December 2026.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Causal Presumption: Hard Randomness, Causation as Symmetry, and Where Prediction and Control Give Out</title>
@@ -34,10 +41,10 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Case Report: Vitamin B12 deficiency without anemia associated with recurrent transient loss of consciousness in an adolescent: recurrence after unplanned interruption of treatment</title>
-      <link>https://europepmc.org/article/PMC/PMC13866004</link>
-      <guid>fe41ca1d5f2a00ee</guid>
-      <description>New work indexed under “Case Report: Vitamin B12 deficiency without anemia associated with recurrent transient loss of consciousness in an adolescent: recurrence after unplanned interruption of treatment.” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>Study of entanglement among particle momenta: τ -lepton pairs at Belle II</title>
+      <link>https://doi.org/10.1103/n21r-48pg</link>
+      <guid>d2987245d572fe29</guid>
+      <description>We study the entanglement of the momenta of particle pairs produced at colliders, focusing on τ -lepton pairs at Belle~II. We reduce the momenta to qubits in two ways: by projecting onto hemisphere states, which keep only a part of the produced state, and with pseudo-spin operators, built from the hemisphere projectors and the inversion of the momenta, which keep the whole state.</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -45,6 +52,13 @@
       <link>https://doi.org/10.1103/xjsd-kkq4</link>
       <guid>0de13eb87e1a7c74</guid>
       <description>Reservoir engineering has proven to be a practical approach to control open quantum systems, preserving quantum coherence by appropriately manipulating the reservoir and system-reservoir interactions. In this context, for systems comprised of different parts, it is common to describe the dynamics of a subsystem of interest by performing an adiabatic elimination of the remaining components of the system.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dreams forgotten are dreams nonetheless: A narrative review of dream experiences under anesthesia</title>
+      <link>https://doi.org/10.31234/ushp5</link>
+      <guid>f97ee3f615ee38c3</guid>
+      <description>States of deep sedation and general anesthesia are commonly treated as states of unconsciousness, yet this inference depends largely on patients’ subsequent ability to report their experiences. Sleep research has long shown that experience reports are highly sensitive to memory decay, the timing of awakening, and how questions are asked.</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -62,18 +76,18 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Intraoperative Noise Isolation and Postoperative Nausea and Vomiting after Gynecological Laparoscopic Surgery: A Randomized Controlled Trial.</title>
-      <link>https://europepmc.org/article/MED/43001736</link>
-      <guid>78f7d3e946bfbf10</guid>
-      <description>New work indexed under “Intraoperative Noise Isolation and Postoperative Nausea and Vomiting after Gynecological Laparoscopic Surgery: A Randomized Controlled Trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Symmetric Quantum Speedups Come in Even Powers, and One Quantum Query Has a Sharp Classical Cost</title>
       <link>http://arxiv.org/abs/2612.25043v1</link>
       <guid>a0a50351a026b15b</guid>
       <description>We study how the symmetries of a decision problem constrain the largest possible quantum speedup in query complexity. For invariant Boolean promise problems over arbitrary finite alphabets, we prove that every optimal uniform polynomial exponent relating randomized to quantum query complexity is an even integer $2K$.</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Measurement Problem as One-Sided Booking: The Open Interval, Closure at the Far Share, and the End of the von Neumann Chain in Drift Theory's Two-Way Master Equation</title>
+      <link>https://doi.org/10.5281/zenodo.25193075</link>
+      <guid>4b0c3b43474793b6</guid>
+      <description>Version 3 (15 December 2026). New version of 10.5281/zenodo.25250301 (Version 2); all versions 10.5281/zenodo.25193075. Version 3 applies the series-wide consistency fixes of 15 December 2026.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Physical, Information-Theoretic, and Statistical Constraints on Postmortem Survival and Cases of the Reincarnation Type: A Cross-Disciplinary Framework Evaluated via Multi-Round Cross-Model Adversarial Peer-Review Simulation</title>
@@ -125,25 +139,11 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Comparison of postoperative analgesic efficacy between continuous erector spinae plane block and continuous epidural analgesia in renal transplantation: a randomized, open-label, noninferiority trial.</title>
-      <link>https://europepmc.org/article/MED/43188796</link>
-      <guid>cf1d80102256118f</guid>
-      <description>New work indexed under “Comparison of postoperative analgesic efficacy between continuous erector spinae plane block and continuous epidural analgesia in renal transplantation: a randomized, open-label, noninferiority trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lung-Protective Ventilation With PCV-VG Attenuates Optic Nerve Sheath Diameter and Improves Oxygenation During Flexible Ureteroscopy in the Healthy-Side Running Position: A Randomized Trial.</title>
-      <link>https://europepmc.org/article/MED/43188718</link>
-      <guid>9df0fdda8b0f565b</guid>
-      <description>New work indexed under “Lung-Protective Ventilation With PCV-VG Attenuates Optic Nerve Sheath Diameter and Improves Oxygenation During Flexible Ureteroscopy in the Healthy-Side Running Position: A Randomized Trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Commonly used versus advanced meta-analysis models for binary outcomes in oral health systematic reviews: An empirical comparison.</title>
-      <link>https://europepmc.org/article/MED/43186365</link>
-      <guid>612ecd05eccacff0</guid>
-      <description>New work indexed under “Commonly used versus advanced meta-analysis models for binary outcomes in oral health systematic reviews: An empirical comparison..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <title>The manifestation of small-world network organization in sleep brain</title>
+      <link>https://doi.org/10.3389/fninf.2026.1930497</link>
+      <guid>bb37be1ffdd6d66e</guid>
+      <description>The small-world organizing principle, characterized by high local clustering and short global path lengths, provides a fundamental framework for understanding the organization and function of complex biological networks, particularly the brain. Growing evidence indicates that small-world topology enables an optimal balance between functional segregation and global integration, thereby supporting efficient information processing while minimizing wiring cost.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
