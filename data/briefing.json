@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "title": "The latest signal",
-  "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Quantum physics, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
+  "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Neuroscience, Quantum physics. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
     {
       "domain": "consciousness",
@@ -9,7 +9,16 @@
       "title": "A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.",
       "why_it_matters": "This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology , a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium , minimal to no awareness, experiential detachment , enhanced physicality, altered identity , imaginary/ fantasy /visionary, and unity /mystical.",
       "url": "https://doi.org/10.1037/cns0000431",
-      "signal_score": 63,
+      "signal_score": 62,
+      "evidence_label": "Journal article"
+    },
+    {
+      "domain": "neuroscience",
+      "domain_label": "Neuroscience",
+      "title": "A conserved locus coeruleus fMRI signature of brain-state transitions across sleep, anesthesia, and wakefulness",
+      "why_it_matters": "Neuromodulatory systems dynamically reconfigure large-scale brain networks to support adaptation across behavioral and cognitive states. The locus coeruleus (LC), which broadcasts noradrenaline throughout the forebrain, is a central regulator of arousal and state-dependent dynamics.",
+      "url": "https://doi.org/10.1126/sciadv.aef8321",
+      "signal_score": 60,
       "evidence_label": "Journal article"
     },
     {
@@ -18,16 +27,7 @@
       "title": "Positing and Breaking A Natural Philosophy of Ideas, Matter and Aseity",
       "why_it_matters": "Matter and consciousness are not independent substances, but two complementary manifestations of Aseity, the self-grounding condition that makes their differentiation possible. Aseity is not an ordinary cause or an ultimate external origin; rather, it provides the ontological condition under which causal relations emerge as a form of empty causality—a relational order that does not directly produce particular events but establishes the structures and constraints through which they become possible.",
       "url": "https://doi.org/10.5281/zenodo.25175898",
-      "signal_score": 59,
-      "evidence_label": "Preprint"
-    },
-    {
-      "domain": "neuroscience",
-      "domain_label": "Neuroscience",
-      "title": "Dreams forgotten are dreams nonetheless: A narrative review of dream experiences under anesthesia",
-      "why_it_matters": "States of deep sedation and general anesthesia are commonly treated as states of unconsciousness, yet this inference depends largely on patients’ subsequent ability to report their experiences. Sleep research has long shown that experience reports are highly sensitive to memory decay, the timing of awakening, and how questions are asked.",
-      "url": "https://doi.org/10.31234/ushp5",
-      "signal_score": 56,
+      "signal_score": 58,
       "evidence_label": "Preprint"
     }
   ]

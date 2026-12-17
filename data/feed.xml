@@ -4,13 +4,41 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 21:00:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:52:37 +0000</lastBuildDate>
     <item>
       <title>A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.</title>
       <link>https://doi.org/10.1037/cns0000431</link>
       <guid>fc89d76a55d3c3f5</guid>
       <description>This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology , a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium , minimal to no awareness, experiential detachment , enhanced physicality, altered identity , imaginary/ fantasy /visionary, and unity /mystical.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A conserved locus coeruleus fMRI signature of brain-state transitions across sleep, anesthesia, and wakefulness</title>
+      <link>https://doi.org/10.1126/sciadv.aef8321</link>
+      <guid>43d54de1cbc11504</guid>
+      <description>Neuromodulatory systems dynamically reconfigure large-scale brain networks to support adaptation across behavioral and cognitive states. The locus coeruleus (LC), which broadcasts noradrenaline throughout the forebrain, is a central regulator of arousal and state-dependent dynamics.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Generative Artificial Intelligence</title>
+      <link>http://arxiv.org/abs/2612.26960v1</link>
+      <guid>b3671592e33f1a4a</guid>
+      <description>This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Consciousness Has No Locus: Perception, Mind, and the Limits of Physical Theory</title>
+      <link>https://doi.org/10.67291/ican3524</link>
+      <guid>a9e1445c8cb8c604</guid>
+      <description>Where is consciousness? Nowhere, this book answers: it is the whole of a being's interaction, and so it has no position in any domain at all. Draw how much a being perceives on each of its channels, and perception is the height of the curve at one point, awareness its shape, and consciousness the area under it; an area has no place.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Prevalence, Awareness, and Associated Risk Factors of Hemorrhoidal Disease Among Adults: A Systematic Review and Meta-Analysis</title>
+      <link>https://europepmc.org/article/PMC/PMC13877034</link>
+      <guid>210e8afa9458ca59</guid>
+      <description>New work indexed under “Prevalence, Awareness, and Associated Risk Factors of Hemorrhoidal Disease Among Adults: A Systematic Review and Meta-Analysis.” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Positing and Breaking A Natural Philosophy of Ideas, Matter and Aseity</title>
@@ -20,17 +48,17 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Observer, Closure, the Double Slit and Entanglement: Measurement as an N-Share Record in Drift Theory's Two-Way Master Equation</title>
-      <link>https://doi.org/10.5281/zenodo.25162165</link>
-      <guid>5ca1616a8acec213</guid>
-      <description>Version 4 (15 December 2026). New version of 10.5281/zenodo.25219970 (Version 3); all versions 10.5281/zenodo.25162165. Version 4 applies the series-wide consistency fixes of 15 December 2026.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <title>The Measurement Problem as One-Sided Booking: The Open Interval, Closure at the Far Share, and the End of the von Neumann Chain in Drift Theory's Two-Way Master Equation</title>
+      <link>https://doi.org/10.5281/zenodo.25193075</link>
+      <guid>4b0c3b43474793b6</guid>
+      <description>Version 3 (15 December 2026). New version of 10.5281/zenodo.25250301 (Version 2); all versions 10.5281/zenodo.25193075. Version 3 applies the series-wide consistency fixes of 15 December 2026.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Causal Presumption: Hard Randomness, Causation as Symmetry, and Where Prediction and Control Give Out</title>
       <link>https://doi.org/10.67291/hghy1052</link>
       <guid>7a6b9328aafdc2a4</guid>
-      <description>SHA-256 of the PDF of this edition: 10fa81131914d45eeac4f8c960a396103d5c1d650127eeb6bfdf5f004261874b</description>
+      <description>Why can no one say when a single radioactive atom will split? The Causal Presumption answers from two established results: Gödel showed that mathematics had to give up completeness to keep consistency, and Bell, with the experiments that tested his theorem, showed that physics had to give up a purely causal description to keep laws that hold everywhere, so some events have no cause at all.</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -41,10 +69,24 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Experimental Demonstration of Control-Assisted Interleaved Randomized Benchmarking in a Superconducting Circuit</title>
+      <link>http://arxiv.org/abs/2612.26147v1</link>
+      <guid>7d4eacc4768d7ae9</guid>
+      <description>Quantum gates constitute the fundamental building blocks of quantum computing, with gate fidelity governing the performance and reliability of quantum processors. Although standard interleaved randomized benchmarking is widely adopted to quantify gate fidelities, this standard protocol delivers trustworthy results solely for Clifford gates but cannot faithfully characterize non-Clifford operations.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Study of entanglement among particle momenta: τ -lepton pairs at Belle II</title>
       <link>https://doi.org/10.1103/n21r-48pg</link>
       <guid>d2987245d572fe29</guid>
       <description>We study the entanglement of the momenta of particle pairs produced at colliders, focusing on τ -lepton pairs at Belle~II. We reduce the momenta to qubits in two ways: by projecting onto hemisphere states, which keep only a part of the produced state, and with pseudo-spin operators, built from the hemisphere projectors and the inversion of the momenta, which keep the whole state.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Case Report: Vitamin B12 deficiency without anemia associated with recurrent transient loss of consciousness in an adolescent: recurrence after unplanned interruption of treatment</title>
+      <link>https://europepmc.org/article/PMC/PMC13866004</link>
+      <guid>fe41ca1d5f2a00ee</guid>
+      <description>New work indexed under “Case Report: Vitamin B12 deficiency without anemia associated with recurrent transient loss of consciousness in an adolescent: recurrence after unplanned interruption of treatment.” The source did not provide an abstract; read the original before evaluating its claims.</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -76,74 +118,32 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Symmetric Quantum Speedups Come in Even Powers, and One Quantum Query Has a Sharp Classical Cost</title>
-      <link>http://arxiv.org/abs/2612.25043v1</link>
-      <guid>a0a50351a026b15b</guid>
-      <description>We study how the symmetries of a decision problem constrain the largest possible quantum speedup in query complexity. For invariant Boolean promise problems over arbitrary finite alphabets, we prove that every optimal uniform polynomial exponent relating randomized to quantum query complexity is an even integer $2K$.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Per-event quantum state tomography at particle colliders</title>
+      <link>http://arxiv.org/abs/2612.27204v1</link>
+      <guid>5150f4d27ea570d6</guid>
+      <description>We introduce a new method for inferring the spin-density matrix of a set of decaying particles produced at particle colliders without binning production kinematics. The method allows for a per-event spin-density matrix extraction from data with fiducial cuts and detection inefficiencies.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Measurement Problem as One-Sided Booking: The Open Interval, Closure at the Far Share, and the End of the von Neumann Chain in Drift Theory's Two-Way Master Equation</title>
-      <link>https://doi.org/10.5281/zenodo.25193075</link>
-      <guid>4b0c3b43474793b6</guid>
-      <description>Version 3 (15 December 2026). New version of 10.5281/zenodo.25250301 (Version 2); all versions 10.5281/zenodo.25193075. Version 3 applies the series-wide consistency fixes of 15 December 2026.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Gutzwiller Projected Fermionic Neural Quantum States for Quantum Spin Liquid candidates</title>
+      <link>http://arxiv.org/abs/2612.26948v1</link>
+      <guid>65a93e04ee0d3082</guid>
+      <description>Quantum spin liquids lack conventional magnetic order, and are instead characterized by long range entanglement, emergent gauge structure and, in gapped phases, topological order. Capturing these non local properties with numerical methods remains difficult, since a low variational energy alone does not guarantee a correct representation.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Physical, Information-Theoretic, and Statistical Constraints on Postmortem Survival and Cases of the Reincarnation Type: A Cross-Disciplinary Framework Evaluated via Multi-Round Cross-Model Adversarial Peer-Review Simulation</title>
-      <link>https://doi.org/10.5281/zenodo.25158324</link>
-      <guid>6bc82b0218350648</guid>
-      <description>Scientific claims of postmortem survival—chiefly children reporting apparent previous-life memories—require simultaneous evaluation against physics, cognitive science, and non-survival rivals. Auditing 504 sources and 153 summaries, we also report one descriptive single-case cross-model adversarial peer-review simulation pairing an AI drafting pipeline with a read-only AI referee under human direction.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Improving Shot Efficiency of a Perceptron-inspired Quantum Neural Network</title>
+      <link>http://arxiv.org/abs/2612.26842v1</link>
+      <guid>059c291c1f0fd2d5</guid>
+      <description>The output of a quantum neural network (QNN) is typically an expectation value estimated from a finite number of measurement repetitions, or shots, making the required shot count a central practical cost. How this cost depends on the architecture has received far less attention than expressivity or trainability.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Microtubules under general anesthesia: beyond classical receptor mechanisms</title>
-      <link>https://doi.org/10.3389/fnmol.2026.2020093</link>
-      <guid>a549eb822d8dd9e2</guid>
-      <description>For more than 150 years, general anesthesia has been administered with remarkable precision and an excellent safety record, despite the mechanisms underlying its effects remaining incompletely understood. Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular targets.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mind (Ω_int), Archive (Ω_ext), and Consciousness: The Embodied Invariants of Collective Memory</title>
-      <link>https://doi.org/10.5281/zenodo.25136015</link>
-      <guid>fe5851f63af121b1</guid>
-      <description>How did biologically mortal, metabolically vulnerable human beings—operating without optical telescopes, atomic clocks, or electronic computers—lock planetary synodic cycles down to single-day precision across millennia, synchronize the physiological attention of entire cities, and maintain tamper-resistant civic accounting across continental scales? Rejecting both colonial reductionism and esoteric mirages, this monograph formalizes the deterministic impedance-coupling framework linking the internal cognitive…</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hierarchical learning of device noise from syndrome data</title>
-      <link>http://arxiv.org/abs/2612.24639v1</link>
-      <guid>b3e023d159190abb</guid>
-      <description>Syndrome measurements in quantum error correction carry information on the noise of the hardware. Existing syndrome-based estimators learn Pauli fault probabilities of one circuit, not parameters of the device.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Towards a definition of an observer in quantum physics</title>
-      <link>http://arxiv.org/abs/2612.24174v1</link>
-      <guid>9eb9bfc20a459066</guid>
-      <description>We investigate how to define an observer from a dynamical point of view, starting from algebras assigned to finite-dimensional systems. We propose that an ideal observer holding facts must be able to (i) read those facts from their memory for communication, processing or subsequent actions, while (ii) retaining them in their memory for subsequent use.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Case for Machine Cognition</title>
-      <link>http://arxiv.org/abs/2612.25135v1</link>
-      <guid>4b3bfed3f3b040fd</guid>
-      <description>Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with its own methods, definitions, and standards of evidence.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sentience Engineering: How to Stop Worrying About AI Consciousness</title>
-      <link>http://arxiv.org/abs/2612.25026v1</link>
-      <guid>a0aec62db4ae70cb</guid>
-      <description>Recent advances in AI have fueled growing speculation that AI systems might become conscious, leading some to argue that future AIs could warrant moral consideration or even legal rights. Yet extending legal rights to AIs carries serious risks and creates a slippery slope.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The manifestation of small-world network organization in sleep brain</title>
-      <link>https://doi.org/10.3389/fninf.2026.1930497</link>
-      <guid>bb37be1ffdd6d66e</guid>
-      <description>The small-world organizing principle, characterized by high local clustering and short global path lengths, provides a fundamental framework for understanding the organization and function of complex biological networks, particularly the brain. Growing evidence indicates that small-world topology enables an optimal balance between functional segregation and global integration, thereby supporting efficient information processing while minimizing wiring cost.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Encoded Parastatistical Time Crystals</title>
+      <link>http://arxiv.org/abs/2612.26142v1</link>
+      <guid>1964ec93f7eb806c</guid>
+      <description>Can exchange statistics control how temporal order is stabilized and revealed? Motivated by paraparticles, whose exchange statistics extend beyond those of bosons and fermions, we construct dissipative Floquet systems in which the dominant particle population cycles through sectors with different encoded exchange rules.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
