@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "title": "The latest signal",
-  "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Neuroscience, Quantum physics. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
+  "overview": "Today’s index contains 240 recent records. The strongest signals span Quantum physics, Consciousness / philosophy, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
+    {
+      "domain": "quantum",
+      "domain_label": "Quantum physics",
+      "title": "Quantum computing for transport research: an introduction, systematic review, and perspective",
+      "why_it_matters": "Transport research has significant potential to benefit from quantum computing. The rise of intelligent transport systems, autonomous vehicles, and the Internet of Things has created an unprecedented demand for efficient information processing and computational optimisation.",
+      "url": "https://doi.org/10.1016/j.trc.2026.106213",
+      "signal_score": 61,
+      "evidence_label": "Review"
+    },
     {
       "domain": "consciousness",
       "domain_label": "Consciousness / philosophy",
       "title": "A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.",
       "why_it_matters": "This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology , a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium , minimal to no awareness, experiential detachment , enhanced physicality, altered identity , imaginary/ fantasy /visionary, and unity /mystical.",
       "url": "https://doi.org/10.1037/cns0000431",
-      "signal_score": 62,
+      "signal_score": 61,
       "evidence_label": "Journal article"
     },
     {
       "domain": "neuroscience",
       "domain_label": "Neuroscience",
-      "title": "A conserved locus coeruleus fMRI signature of brain-state transitions across sleep, anesthesia, and wakefulness",
-      "why_it_matters": "Neuromodulatory systems dynamically reconfigure large-scale brain networks to support adaptation across behavioral and cognitive states. The locus coeruleus (LC), which broadcasts noradrenaline throughout the forebrain, is a central regulator of arousal and state-dependent dynamics.",
-      "url": "https://doi.org/10.1126/sciadv.aef8321",
+      "title": "Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems",
+      "why_it_matters": "Recent advances at the intersection of condensed matter physics and artificial intelligence are opening new directions in spintronics. As magnetic devices approach the nanometer scale, continued scaling is increasingly limited by superparamagnetic instability and Joule heating, posing challenges for conventional magnetic memory technologies and motivating the exploration of more complex magnetic phenomena, including topological spin textures and ultrafast antiferromagnetic dynamics.",
+      "url": "https://doi.org/10.1088/1361-6633/aed008",
       "signal_score": 60,
       "evidence_label": "Journal article"
-    },
-    {
-      "domain": "quantum",
-      "domain_label": "Quantum physics",
-      "title": "Positing and Breaking A Natural Philosophy of Ideas, Matter and Aseity",
-      "why_it_matters": "Matter and consciousness are not independent substances, but two complementary manifestations of Aseity, the self-grounding condition that makes their differentiation possible. Aseity is not an ordinary cause or an ultimate external origin; rather, it provides the ontological condition under which causal relations emerge as a form of empty causality—a relational order that does not directly produce particular events but establishes the structures and constraints through which they become possible.",
-      "url": "https://doi.org/10.5281/zenodo.25175898",
-      "signal_score": 58,
-      "evidence_label": "Preprint"
     }
   ]
 }

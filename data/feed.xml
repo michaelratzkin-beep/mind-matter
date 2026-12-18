@@ -4,7 +4,14 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 17:52:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:39:23 +0000</lastBuildDate>
+    <item>
+      <title>Quantum computing for transport research: an introduction, systematic review, and perspective</title>
+      <link>https://doi.org/10.1016/j.trc.2026.106213</link>
+      <guid>57fb095cb3891dc4</guid>
+      <description>Transport research has significant potential to benefit from quantum computing. The rise of intelligent transport systems, autonomous vehicles, and the Internet of Things has created an unprecedented demand for efficient information processing and computational optimisation.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.</title>
       <link>https://doi.org/10.1037/cns0000431</link>
@@ -13,11 +20,18 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>A conserved locus coeruleus fMRI signature of brain-state transitions across sleep, anesthesia, and wakefulness</title>
-      <link>https://doi.org/10.1126/sciadv.aef8321</link>
-      <guid>43d54de1cbc11504</guid>
-      <description>Neuromodulatory systems dynamically reconfigure large-scale brain networks to support adaptation across behavioral and cognitive states. The locus coeruleus (LC), which broadcasts noradrenaline throughout the forebrain, is a central regulator of arousal and state-dependent dynamics.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Channel-constrained Markovian quantum diffusion model from an open system perspective</title>
+      <link>https://doi.org/10.1103/2zd6-6bh8</link>
+      <guid>9ebadcc42572dd7d</guid>
+      <description>We present a channel-constrained Markovian quantum diffusion (CCMQD) model for target-conditioned state preparation in open quantum systems. Each known target density matrix defines an independently trained preparation task.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems</title>
+      <link>https://doi.org/10.1088/1361-6633/aed008</link>
+      <guid>1e74cb8fdb9df9e3</guid>
+      <description>Recent advances at the intersection of condensed matter physics and artificial intelligence are opening new directions in spintronics. As magnetic devices approach the nanometer scale, continued scaling is increasingly limited by superparamagnetic instability and Joule heating, posing challenges for conventional magnetic memory technologies and motivating the exploration of more complex magnetic phenomena, including topological spin textures and ultrafast antiferromagnetic dynamics.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Generative Artificial Intelligence</title>
@@ -34,13 +48,6 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Prevalence, Awareness, and Associated Risk Factors of Hemorrhoidal Disease Among Adults: A Systematic Review and Meta-Analysis</title>
-      <link>https://europepmc.org/article/PMC/PMC13877034</link>
-      <guid>210e8afa9458ca59</guid>
-      <description>New work indexed under “Prevalence, Awareness, and Associated Risk Factors of Hemorrhoidal Disease Among Adults: A Systematic Review and Meta-Analysis.” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Positing and Breaking A Natural Philosophy of Ideas, Matter and Aseity</title>
       <link>https://doi.org/10.5281/zenodo.25175898</link>
       <guid>9311da683abd1765</guid>
@@ -48,10 +55,59 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Is Quantum Computing Overhyped? The State of Four Major Quantum Computing Platforms and Their Readiness for Large-Scale Deployment</title>
+      <link>https://doi.org/10.1051/e3sconf/202676700022</link>
+      <guid>4b59cf99af0369a2</guid>
+      <description>Quantum computing (QC) or quantum information processing is an unconventional paradigm for executing numerical algorithms. It has progressed from theoretical principles to experimentally validated platforms (architectures or systems), particularly: (1) superconducting circuits, (2) trapped ions, (3) photonic systems, and (4) neutral atom arrays.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Certified mirror randomized benchmarking without assuming exponential decay</title>
+      <link>http://arxiv.org/abs/2612.29350v1</link>
+      <guid>75536bddc2d7ae31</guid>
+      <description>Mirror randomized benchmarking (MRB) underlies several error metrics hardware developers report, such as layer error rates, layer fidelities, and errors per layered gate. Computing their uncertainty requires assuming the process polarization decays exponentially with the circuit depth.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Propofol-based Total Intravenous versus Volatile Anesthesia and Mortality after Surgery: A Systematic Review, Meta-analysis, and Trial Sequential Analysis.</title>
+      <link>https://europepmc.org/article/MED/43202705</link>
+      <guid>647562184c2098e1</guid>
+      <description>New work indexed under “Propofol-based Total Intravenous versus Volatile Anesthesia and Mortality after Surgery: A Systematic Review, Meta-analysis, and Trial Sequential Analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Secondary Nasal Surgery Following Closed Nasal Reduction: A Systematic Review and Meta-Analysis.</title>
+      <link>https://europepmc.org/article/MED/43202450</link>
+      <guid>0666935aa8f82903</guid>
+      <description>New work indexed under “Secondary Nasal Surgery Following Closed Nasal Reduction: A Systematic Review and Meta-Analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The perceived role of consciousness in moral status attributions.</title>
+      <link>https://europepmc.org/article/MED/43202211</link>
+      <guid>a9c7509b016b276e</guid>
+      <description>New work indexed under “The perceived role of consciousness in moral status attributions..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Awareness, Attitudes, and Barriers to Long-Acting Injectable HIV Pre-Exposure Prophylaxis Among Adolescent Girls and Young Women in Sub-Saharan Africa: A Systematic Review.</title>
+      <link>https://europepmc.org/article/MED/43201774</link>
+      <guid>b6cfaffcd7f5fe58</guid>
+      <description>New work indexed under “Awareness, Attitudes, and Barriers to Long-Acting Injectable HIV Pre-Exposure Prophylaxis Among Adolescent Girls and Young Women in Sub-Saharan Africa: A Systematic Review..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Research landscape of consciousness scoring systems and computed tomography in traumatic brain injury: a bibliometric analysis.</title>
+      <link>https://europepmc.org/article/MED/43199811</link>
+      <guid>391bec54f08a6057</guid>
+      <description>New work indexed under “Research landscape of consciousness scoring systems and computed tomography in traumatic brain injury: a bibliometric analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>The Measurement Problem as One-Sided Booking: The Open Interval, Closure at the Far Share, and the End of the von Neumann Chain in Drift Theory's Two-Way Master Equation</title>
       <link>https://doi.org/10.5281/zenodo.25193075</link>
       <guid>4b0c3b43474793b6</guid>
-      <description>Version 3 (15 December 2026). New version of 10.5281/zenodo.25250301 (Version 2); all versions 10.5281/zenodo.25193075. Version 3 applies the series-wide consistency fixes of 15 December 2026.</description>
+      <description>Version 4 (16 December 2026). New version of 10.5281/zenodo.25259581 (Version 3); all versions 10.5281/zenodo.25193075. Version 4 closes the Hensen 2015 point value: the apparatus factor is the plain product of the three figures Hensen et al.</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -69,81 +125,25 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Experimental Demonstration of Control-Assisted Interleaved Randomized Benchmarking in a Superconducting Circuit</title>
-      <link>http://arxiv.org/abs/2612.26147v1</link>
-      <guid>7d4eacc4768d7ae9</guid>
-      <description>Quantum gates constitute the fundamental building blocks of quantum computing, with gate fidelity governing the performance and reliability of quantum processors. Although standard interleaved randomized benchmarking is widely adopted to quantify gate fidelities, this standard protocol delivers trustworthy results solely for Clifford gates but cannot faithfully characterize non-Clifford operations.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Imaging spin-glass formation one flip at a time</title>
+      <link>http://arxiv.org/abs/2612.29433v1</link>
+      <guid>97a8fc013cc6b0ef</guid>
+      <description>Glasses, including those occurring in frustrated magnets, are many-body systems whose dynamics freeze in a rugged energy landscape. Mean-field theory predicts that, in equilibrium, the configurations of a spin glass organize into a tree-like ultrametric hierarchy, a structure recently observed statically from spin microstates and from photonic mode ensembles.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Study of entanglement among particle momenta: τ -lepton pairs at Belle II</title>
-      <link>https://doi.org/10.1103/n21r-48pg</link>
-      <guid>d2987245d572fe29</guid>
-      <description>We study the entanglement of the momenta of particle pairs produced at colliders, focusing on τ -lepton pairs at Belle~II. We reduce the momenta to qubits in two ways: by projecting onto hemisphere states, which keep only a part of the produced state, and with pseudo-spin operators, built from the hemisphere projectors and the inversion of the momenta, which keep the whole state.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <title>3+1d SU(3) Yang-Mills with the theta-term using neural-network quantum states</title>
+      <link>http://arxiv.org/abs/2612.29381v1</link>
+      <guid>e072910ab225566d</guid>
+      <description>Understanding the $θ$-dependence of QCD is crucial for QCD axion phenomenology. Including the $θ$-term in conventional Euclidean lattice QCD calculations leads to a sign problem, making calculations at nonzero $θ$ challenging.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Case Report: Vitamin B12 deficiency without anemia associated with recurrent transient loss of consciousness in an adolescent: recurrence after unplanned interruption of treatment</title>
-      <link>https://europepmc.org/article/PMC/PMC13866004</link>
-      <guid>fe41ca1d5f2a00ee</guid>
-      <description>New work indexed under “Case Report: Vitamin B12 deficiency without anemia associated with recurrent transient loss of consciousness in an adolescent: recurrence after unplanned interruption of treatment.” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nondiagonal Lindblad master equations in quantum reservoir engineering</title>
-      <link>https://doi.org/10.1103/xjsd-kkq4</link>
-      <guid>0de13eb87e1a7c74</guid>
-      <description>Reservoir engineering has proven to be a practical approach to control open quantum systems, preserving quantum coherence by appropriately manipulating the reservoir and system-reservoir interactions. In this context, for systems comprised of different parts, it is common to describe the dynamics of a subsystem of interest by performing an adiabatic elimination of the remaining components of the system.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dreams forgotten are dreams nonetheless: A narrative review of dream experiences under anesthesia</title>
-      <link>https://doi.org/10.31234/ushp5</link>
-      <guid>f97ee3f615ee38c3</guid>
-      <description>States of deep sedation and general anesthesia are commonly treated as states of unconsciousness, yet this inference depends largely on patients’ subsequent ability to report their experiences. Sleep research has long shown that experience reports are highly sensitive to memory decay, the timing of awakening, and how questions are asked.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Propofol-Induced Neurotoxicity in Children: A Systematic Review of the Literature</title>
-      <link>https://doi.org/10.3390/children13121755</link>
-      <guid>34ec81bb3e58390e</guid>
-      <description>Introduction: The potential neurotoxicity associated with propofol exposure in pediatric patients has been a topic of debate for years, and its clinical significance remains uncertain. This systematic review evaluated the acute and long-term neurological and neurocognitive effects associated with its administration in children.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Consciousness as Constrained Recursion: An “As If” Heuristic and Feedforward Expansion of Cognitive Horizons</title>
-      <link>https://cosmosandhistory.org/index.php/journal/article/view/1618</link>
-      <guid>238b24e45c836886</guid>
-      <description>Contemporary theories of consciousness remain divided between reductive accounts that identify awareness with neural processes and non-reductive approaches that resist such identification but often lack operational structure. This paper advances a disciplined heuristic framework grounded in Hans Vaihinger’s philosophy of “as if,” not to assert a final ontology, but to expand the conditions under which consciousness can be investigated without premature closure.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Per-event quantum state tomography at particle colliders</title>
-      <link>http://arxiv.org/abs/2612.27204v1</link>
-      <guid>5150f4d27ea570d6</guid>
-      <description>We introduce a new method for inferring the spin-density matrix of a set of decaying particles produced at particle colliders without binning production kinematics. The method allows for a per-event spin-density matrix extraction from data with fiducial cuts and detection inefficiencies.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gutzwiller Projected Fermionic Neural Quantum States for Quantum Spin Liquid candidates</title>
-      <link>http://arxiv.org/abs/2612.26948v1</link>
-      <guid>65a93e04ee0d3082</guid>
-      <description>Quantum spin liquids lack conventional magnetic order, and are instead characterized by long range entanglement, emergent gauge structure and, in gapped phases, topological order. Capturing these non local properties with numerical methods remains difficult, since a low variational energy alone does not guarantee a correct representation.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Improving Shot Efficiency of a Perceptron-inspired Quantum Neural Network</title>
-      <link>http://arxiv.org/abs/2612.26842v1</link>
-      <guid>059c291c1f0fd2d5</guid>
-      <description>The output of a quantum neural network (QNN) is typically an expectation value estimated from a finite number of measurement repetitions, or shots, making the required shot count a central practical cost. How this cost depends on the architecture has received far less attention than expressivity or trainability.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Encoded Parastatistical Time Crystals</title>
-      <link>http://arxiv.org/abs/2612.26142v1</link>
-      <guid>1964ec93f7eb806c</guid>
-      <description>Can exchange statistics control how temporal order is stabilized and revealed? Motivated by paraparticles, whose exchange statistics extend beyond those of bosons and fermions, we construct dissipative Floquet systems in which the dominant particle population cycles through sectors with different encoded exchange rules.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Charge-Conserving Full Eigenstate Thermalization Hypothesis</title>
+      <link>http://arxiv.org/abs/2612.28959v1</link>
+      <guid>f1bd60fa8efddb22</guid>
+      <description>Understanding thermalization in isolated quantum systems is a central problem in modern physics. The eigenstate thermalization hypothesis (ETH) provides a standard prescription by describing the matrix elements of observables in energy eigenstates microscopically.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
