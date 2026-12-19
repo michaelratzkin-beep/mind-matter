@@ -4,7 +4,35 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 17:39:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:55:51 +0000</lastBuildDate>
+    <item>
+      <title>Learning Arbitrary Lindbladians with Quantum Error Correction</title>
+      <link>https://doi.org/10.1103/dns5-cr5z</link>
+      <guid>327a530becdd58d8</guid>
+      <description>We study ansatz-free Lindbladian learning, the problem of reconstructing the generator of an open quantum system without prior knowledge of its Hamiltonian or dissipator structures. This problem exhibits two fundamental precision limits.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Simulating sustained post stimulation effects in disorders of consciousness using personalised whole brain modelling</title>
+      <link>https://doi.org/10.1038/s43856-026-01848-4</link>
+      <guid>6f91d12474d31e5b</guid>
+      <description>Advancements in the treatment of Disorders of Consciousness have seen significant progress with perturbative techniques and pharmacological therapies. Despite their potential, the underlying mechanisms of their variable efficacy remain poorly understood.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Measurement-informed dynamical decoupling for fidelity preservation on large-scale quantum processors</title>
+      <link>https://doi.org/10.1103/jp17-mvpr</link>
+      <guid>ee5734e88afa82c8</guid>
+      <description>Dynamical decoupling (DD) is a key technique for suppressing decoherence and preserving the performance of quantum algorithms. We introduce a measurement-based DD (MDD) protocol that determines control unitary gates from partial measurements of noisy subsystems, with measurement overhead scaling linearly with the number of subsystems.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hierarchical quantum decoders</title>
+      <link>https://doi.org/10.1103/1mjc-sftl</link>
+      <guid>08abc407bd20ddd9</guid>
+      <description>Quantum error correction requires a classical decoder to infer a correction from measured syndromes. We formulate most-likely-error decoding (MLED) as a binary polynomial optimization problem and apply the Lasserre sum-of-squares (SOS) hierarchy to obtain a sequence of semidefinite relaxations.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Quantum computing for transport research: an introduction, systematic review, and perspective</title>
       <link>https://doi.org/10.1016/j.trc.2026.106213</link>
@@ -31,6 +59,20 @@
       <link>https://doi.org/10.1088/1361-6633/aed008</link>
       <guid>1e74cb8fdb9df9e3</guid>
       <description>Recent advances at the intersection of condensed matter physics and artificial intelligence are opening new directions in spintronics. As magnetic devices approach the nanometer scale, continued scaling is increasingly limited by superparamagnetic instability and Joule heating, posing challenges for conventional magnetic memory technologies and motivating the exploration of more complex magnetic phenomena, including topological spin textures and ultrafast antiferromagnetic dynamics.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Simulated Minds, Artificial Consciousness, and the Theory-Relative Simulation Hypothesis</title>
+      <link>https://doi.org/10.1142/s2705078526500086</link>
+      <guid>b4b71dd69d8e6b51</guid>
+      <description>The simulation hypothesis says that our world might be a computer-generated environment populated by simulated minds, raising questions about artificial consciousness and advanced AI systems. Since Bostrom’s [[2003] Are we living in a computer simulation?</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Investigating the Claim of Anomalous Psychophysical Interactions Using a Rigorous Metascientific Framework</title>
+      <link>https://doi.org/10.31275/20264019</link>
+      <guid>eb0dfd831ab37841</guid>
+      <description>This study employed an advanced metascientific methodological framework to investigate the controversial hypothesis of anomalous psychophysical interactions – the speculative capacity of the mind to influence distant physical systems through anomalous (i.e., yet-unidentified) mechanisms. The methodological framework integrated preregistration, the Advanced Meta-Experimental Protocol (AMP) counterfactual experimentation framework, statistical simulations, and self-replication strategies – all designed to minimize…</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -62,6 +104,34 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Released records: nondemolition relative to the accessible future as a criterion for quantum events</title>
+      <link>https://doi.org/10.5281/zenodo.25303737</link>
+      <guid>76dd39368d720c0d</guid>
+      <description>Anchored Causality Theory holds that a quantum system is never a particle: it is one wave, a quantum field with internal structure, from start to finish, and the particle is what happens, the mark a detector makes when the bath around it carries a record off for good. For every main account of quantum mechanics the Schrödinger wave is a probability wave for a particle: it gives the chance of finding the particle here, or there.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Recursive Process Cosmopsychism: A Set-Theoretic Treatise on Self-Referential Awareness, Process Ontology, and Non-Teleological Existence</title>
+      <link>https://doi.org/10.5281/zenodo.25172498</link>
+      <guid>f8681113a3f13651</guid>
+      <description>What This Treatise Is AboutMost philosophical worldviews get stuck between two dead ends: reductive materialism (the ideathat the universe is made of dead, unconscious particles out of which human consciousness magic‐ally emerges) and dualism or idealism (the idea that a detached soul or external creator stands out‐side space and time). Recursive Process Cosmopsychism resolves this divide without appealing to mysticism, supernaturalcreators, or cosmic destiny.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Measurement Problem as One-Sided Booking: The Open Interval, Closure at the Far Share, and the End of the von Neumann Chain in Drift Theory's Two-Way Master Equation</title>
+      <link>https://doi.org/10.5281/zenodo.25193075</link>
+      <guid>4b0c3b43474793b6</guid>
+      <description>Companion Book: For a clear, accessible, full narrative walkthrough of the entire Drift Theory framework from first principles to its full scorecard, see Ronald Fowler, Drift Theory: I Am We (Amazon KDP, Hardcover ISBN 979-8-1538-3154-1). Version 4 (16 December 2026).</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Delayed changes in model-derived corticothalamic parameters after a 10-Hz tACS protocol in disorders of consciousness: an exploratory longitudinal neural field modelling study.</title>
+      <link>https://europepmc.org/article/PPR/PPR1398014</link>
+      <guid>6f1bb2f50d61bebe</guid>
+      <description>New work indexed under “Delayed changes in model-derived corticothalamic parameters after a 10-Hz tACS protocol in disorders of consciousness: an exploratory longitudinal neural field modelling study..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Certified mirror randomized benchmarking without assuming exponential decay</title>
       <link>http://arxiv.org/abs/2612.29350v1</link>
       <guid>75536bddc2d7ae31</guid>
@@ -69,80 +139,10 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Propofol-based Total Intravenous versus Volatile Anesthesia and Mortality after Surgery: A Systematic Review, Meta-analysis, and Trial Sequential Analysis.</title>
-      <link>https://europepmc.org/article/MED/43202705</link>
-      <guid>647562184c2098e1</guid>
-      <description>New work indexed under “Propofol-based Total Intravenous versus Volatile Anesthesia and Mortality after Surgery: A Systematic Review, Meta-analysis, and Trial Sequential Analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Secondary Nasal Surgery Following Closed Nasal Reduction: A Systematic Review and Meta-Analysis.</title>
-      <link>https://europepmc.org/article/MED/43202450</link>
-      <guid>0666935aa8f82903</guid>
-      <description>New work indexed under “Secondary Nasal Surgery Following Closed Nasal Reduction: A Systematic Review and Meta-Analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The perceived role of consciousness in moral status attributions.</title>
-      <link>https://europepmc.org/article/MED/43202211</link>
-      <guid>a9c7509b016b276e</guid>
-      <description>New work indexed under “The perceived role of consciousness in moral status attributions..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Awareness, Attitudes, and Barriers to Long-Acting Injectable HIV Pre-Exposure Prophylaxis Among Adolescent Girls and Young Women in Sub-Saharan Africa: A Systematic Review.</title>
-      <link>https://europepmc.org/article/MED/43201774</link>
-      <guid>b6cfaffcd7f5fe58</guid>
-      <description>New work indexed under “Awareness, Attitudes, and Barriers to Long-Acting Injectable HIV Pre-Exposure Prophylaxis Among Adolescent Girls and Young Women in Sub-Saharan Africa: A Systematic Review..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Research landscape of consciousness scoring systems and computed tomography in traumatic brain injury: a bibliometric analysis.</title>
-      <link>https://europepmc.org/article/MED/43199811</link>
-      <guid>391bec54f08a6057</guid>
-      <description>New work indexed under “Research landscape of consciousness scoring systems and computed tomography in traumatic brain injury: a bibliometric analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Measurement Problem as One-Sided Booking: The Open Interval, Closure at the Far Share, and the End of the von Neumann Chain in Drift Theory's Two-Way Master Equation</title>
-      <link>https://doi.org/10.5281/zenodo.25193075</link>
-      <guid>4b0c3b43474793b6</guid>
-      <description>Version 4 (16 December 2026). New version of 10.5281/zenodo.25259581 (Version 3); all versions 10.5281/zenodo.25193075. Version 4 closes the Hensen 2015 point value: the apparatus factor is the plain product of the three figures Hensen et al.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Causal Presumption: Hard Randomness, Causation as Symmetry, and Where Prediction and Control Give Out</title>
-      <link>https://doi.org/10.67291/hghy1052</link>
-      <guid>7a6b9328aafdc2a4</guid>
-      <description>Why can no one say when a single radioactive atom will split? The Causal Presumption answers from two established results: Gödel showed that mathematics had to give up completeness to keep consistency, and Bell, with the experiments that tested his theorem, showed that physics had to give up a purely causal description to keep laws that hold everywhere, so some events have no cause at all.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Three Hamiltonians are sufficient for unitary k -design in temporal ensemble</title>
-      <link>https://doi.org/10.1103/13pw-j6ns</link>
-      <guid>a4312cec41e42cdd</guid>
-      <description>Unitary k -designs are central to quantum information and quantum many-body physics, as they provide efficient proxies for Haar-random dynamics. We study how chaotic Hamiltonian evolution can generate unitary k -designs using the frame potential (FP).</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Imaging spin-glass formation one flip at a time</title>
-      <link>http://arxiv.org/abs/2612.29433v1</link>
-      <guid>97a8fc013cc6b0ef</guid>
-      <description>Glasses, including those occurring in frustrated magnets, are many-body systems whose dynamics freeze in a rugged energy landscape. Mean-field theory predicts that, in equilibrium, the configurations of a spin glass organize into a tree-like ultrametric hierarchy, a structure recently observed statically from spin microstates and from photonic mode ensembles.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>3+1d SU(3) Yang-Mills with the theta-term using neural-network quantum states</title>
-      <link>http://arxiv.org/abs/2612.29381v1</link>
-      <guid>e072910ab225566d</guid>
-      <description>Understanding the $θ$-dependence of QCD is crucial for QCD axion phenomenology. Including the $θ$-term in conventional Euclidean lattice QCD calculations leads to a sign problem, making calculations at nonzero $θ$ challenging.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Charge-Conserving Full Eigenstate Thermalization Hypothesis</title>
-      <link>http://arxiv.org/abs/2612.28959v1</link>
-      <guid>f1bd60fa8efddb22</guid>
-      <description>Understanding thermalization in isolated quantum systems is a central problem in modern physics. The eigenstate thermalization hypothesis (ETH) provides a standard prescription by describing the matrix elements of observables in energy eigenstates microscopically.</description>
+      <title>Seroprevalence and Risk Factors of Human Fascioliasis in Iran: A Systematic Review and Meta-Analysis.</title>
+      <link>https://europepmc.org/article/MED/43208575</link>
+      <guid>6d1ac4a9e5089213</guid>
+      <description>New work indexed under “Seroprevalence and Risk Factors of Human Fascioliasis in Iran: A Systematic Review and Meta-Analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

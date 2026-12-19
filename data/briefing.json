@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "title": "The latest signal",
   "overview": "Today’s index contains 240 recent records. The strongest signals span Quantum physics, Consciousness / philosophy, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
     {
       "domain": "quantum",
       "domain_label": "Quantum physics",
-      "title": "Quantum computing for transport research: an introduction, systematic review, and perspective",
-      "why_it_matters": "Transport research has significant potential to benefit from quantum computing. The rise of intelligent transport systems, autonomous vehicles, and the Internet of Things has created an unprecedented demand for efficient information processing and computational optimisation.",
-      "url": "https://doi.org/10.1016/j.trc.2026.106213",
-      "signal_score": 61,
-      "evidence_label": "Review"
+      "title": "Learning Arbitrary Lindbladians with Quantum Error Correction",
+      "why_it_matters": "We study ansatz-free Lindbladian learning, the problem of reconstructing the generator of an open quantum system without prior knowledge of its Hamiltonian or dissipator structures. This problem exhibits two fundamental precision limits.",
+      "url": "https://doi.org/10.1103/dns5-cr5z",
+      "signal_score": 66,
+      "evidence_label": "Journal article"
     },
     {
       "domain": "consciousness",
       "domain_label": "Consciousness / philosophy",
-      "title": "A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.",
-      "why_it_matters": "This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology , a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium , minimal to no awareness, experiential detachment , enhanced physicality, altered identity , imaginary/ fantasy /visionary, and unity /mystical.",
-      "url": "https://doi.org/10.1037/cns0000431",
-      "signal_score": 61,
+      "title": "Simulating sustained post stimulation effects in disorders of consciousness using personalised whole brain modelling",
+      "why_it_matters": "Advancements in the treatment of Disorders of Consciousness have seen significant progress with perturbative techniques and pharmacological therapies. Despite their potential, the underlying mechanisms of their variable efficacy remain poorly understood.",
+      "url": "https://doi.org/10.1038/s43856-026-01848-4",
+      "signal_score": 66,
       "evidence_label": "Journal article"
     },
     {
       "domain": "neuroscience",
       "domain_label": "Neuroscience",
-      "title": "Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems",
-      "why_it_matters": "Recent advances at the intersection of condensed matter physics and artificial intelligence are opening new directions in spintronics. As magnetic devices approach the nanometer scale, continued scaling is increasingly limited by superparamagnetic instability and Joule heating, posing challenges for conventional magnetic memory technologies and motivating the exploration of more complex magnetic phenomena, including topological spin textures and ultrafast antiferromagnetic dynamics.",
-      "url": "https://doi.org/10.1088/1361-6633/aed008",
+      "title": "A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.",
+      "why_it_matters": "This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology , a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium , minimal to no awareness, experiential detachment , enhanced physicality, altered identity , imaginary/ fantasy /visionary, and unity /mystical.",
+      "url": "https://doi.org/10.1037/cns0000431",
       "signal_score": 60,
       "evidence_label": "Journal article"
     }
