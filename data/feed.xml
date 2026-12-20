@@ -4,7 +4,7 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 16:55:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:12:37 +0000</lastBuildDate>
     <item>
       <title>Learning Arbitrary Lindbladians with Quantum Error Correction</title>
       <link>https://doi.org/10.1103/dns5-cr5z</link>
@@ -69,6 +69,13 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Middle meningeal artery embolization for chronic subdural hematoma using Nester pushable coils versus Onyx: a multicenter propensity score-matched analysis.</title>
+      <link>https://europepmc.org/article/MED/41617492</link>
+      <guid>13e4bd7962f55550</guid>
+      <description>New work indexed under “Middle meningeal artery embolization for chronic subdural hematoma using Nester pushable coils versus Onyx: a multicenter propensity score-matched analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Investigating the Claim of Anomalous Psychophysical Interactions Using a Rigorous Metascientific Framework</title>
       <link>https://doi.org/10.31275/20264019</link>
       <guid>eb0dfd831ab37841</guid>
@@ -111,6 +118,13 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Study of entanglement among particle momenta: τ -lepton pairs at Belle II</title>
+      <link>https://doi.org/10.1103/n21r-48pg</link>
+      <guid>d2987245d572fe29</guid>
+      <description>We study the entanglement of the momenta of particle pairs produced at colliders, focusing on τ -lepton pairs at Belle~II. We reduce the momenta to qubits in two ways: by projecting onto hemisphere states, which keep only a part of the produced state, and with pseudo-spin operators, built from the hemisphere projectors and the inversion of the momenta, which keep the whole state.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Recursive Process Cosmopsychism: A Set-Theoretic Treatise on Self-Referential Awareness, Process Ontology, and Non-Teleological Existence</title>
       <link>https://doi.org/10.5281/zenodo.25172498</link>
       <guid>f8681113a3f13651</guid>
@@ -125,25 +139,11 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Delayed changes in model-derived corticothalamic parameters after a 10-Hz tACS protocol in disorders of consciousness: an exploratory longitudinal neural field modelling study.</title>
-      <link>https://europepmc.org/article/PPR/PPR1398014</link>
-      <guid>6f1bb2f50d61bebe</guid>
-      <description>New work indexed under “Delayed changes in model-derived corticothalamic parameters after a 10-Hz tACS protocol in disorders of consciousness: an exploratory longitudinal neural field modelling study..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <title>2026-12-10 Quantumness, Smoothness, and the Cosmic Framework: An Origin in Consciousness and Logic</title>
+      <link>https://doi.org/10.5281/zenodo.25374791</link>
+      <guid>55b9f68e5781a540</guid>
+      <description>The opposition between the discrete and the continuous runs through the foundations of mathematics and physics. Here we propose the Consciousness-Logic Origin (CLO) hypothesis: quantumness (granularity, number, information) and smoothness (distinction-free continuity) are not pre-given ontological substances but are generated within consciousness through the primitive operation of logic.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Certified mirror randomized benchmarking without assuming exponential decay</title>
-      <link>http://arxiv.org/abs/2612.29350v1</link>
-      <guid>75536bddc2d7ae31</guid>
-      <description>Mirror randomized benchmarking (MRB) underlies several error metrics hardware developers report, such as layer error rates, layer fidelities, and errors per layered gate. Computing their uncertainty requires assuming the process polarization decays exponentially with the circuit depth.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Seroprevalence and Risk Factors of Human Fascioliasis in Iran: A Systematic Review and Meta-Analysis.</title>
-      <link>https://europepmc.org/article/MED/43208575</link>
-      <guid>6d1ac4a9e5089213</guid>
-      <description>New work indexed under “Seroprevalence and Risk Factors of Human Fascioliasis in Iran: A Systematic Review and Meta-Analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
