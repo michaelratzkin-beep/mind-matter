@@ -4,7 +4,7 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 17:12:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:00:16 +0000</lastBuildDate>
     <item>
       <title>Learning Arbitrary Lindbladians with Quantum Error Correction</title>
       <link>https://doi.org/10.1103/dns5-cr5z</link>
@@ -18,6 +18,13 @@
       <guid>6f91d12474d31e5b</guid>
       <description>Advancements in the treatment of Disorders of Consciousness have seen significant progress with perturbative techniques and pharmacological therapies. Despite their potential, the underlying mechanisms of their variable efficacy remain poorly understood.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>All Is One, and Is Not One, and Is in All: From the Original Bracket to the Geometry of Being — An Operational Ontology with Complete Proofs, Read with Ten Contemplative Traditions, and What It Means for Science and Law</title>
+      <link>https://doi.org/10.5281/zenodo.25427448</link>
+      <guid>0f76885fe5bfcf61</guid>
+      <description>What is new in this version (20 December 2026). A shared introduction, "The theory in order: from two people in a room to universes within universes", has been added to all six articles of the collection (Sections 0.1–0.20, about 10,800 words).</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Measurement-informed dynamical decoupling for fidelity preservation on large-scale quantum processors</title>
@@ -69,11 +76,11 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Middle meningeal artery embolization for chronic subdural hematoma using Nester pushable coils versus Onyx: a multicenter propensity score-matched analysis.</title>
-      <link>https://europepmc.org/article/MED/41617492</link>
-      <guid>13e4bd7962f55550</guid>
-      <description>New work indexed under “Middle meningeal artery embolization for chronic subdural hematoma using Nester pushable coils versus Onyx: a multicenter propensity score-matched analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Discussion: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Comparing WALANT to Traditional Anesthesia in Hand Surgery.</title>
+      <link>https://europepmc.org/article/MED/43211121</link>
+      <guid>aa595777fb630093</guid>
+      <description>New work indexed under “Discussion: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Comparing WALANT to Traditional Anesthesia in Hand Surgery..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Investigating the Claim of Anomalous Psychophysical Interactions Using a Rigorous Metascientific Framework</title>
@@ -84,8 +91,8 @@
     </item>
     <item>
       <title>Generative Artificial Intelligence</title>
-      <link>http://arxiv.org/abs/2612.26960v1</link>
-      <guid>b3671592e33f1a4a</guid>
+      <link>http://arxiv.org/abs/2612.26960v2</link>
+      <guid>47f0c74a3efb8826</guid>
       <description>This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs.</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -97,6 +104,13 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Global Awareness and knowledge of sickle cell disease among adolescents: A systematic review.</title>
+      <link>https://europepmc.org/article/MED/43210788</link>
+      <guid>dca9bf617a3dd909</guid>
+      <description>New work indexed under “Global Awareness and knowledge of sickle cell disease among adolescents: A systematic review..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Positing and Breaking A Natural Philosophy of Ideas, Matter and Aseity</title>
       <link>https://doi.org/10.5281/zenodo.25175898</link>
       <guid>9311da683abd1765</guid>
@@ -104,45 +118,31 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Is Quantum Computing Overhyped? The State of Four Major Quantum Computing Platforms and Their Readiness for Large-Scale Deployment</title>
-      <link>https://doi.org/10.1051/e3sconf/202676700022</link>
-      <guid>4b59cf99af0369a2</guid>
-      <description>Quantum computing (QC) or quantum information processing is an unconventional paradigm for executing numerical algorithms. It has progressed from theoretical principles to experimentally validated platforms (architectures or systems), particularly: (1) superconducting circuits, (2) trapped ions, (3) photonic systems, and (4) neutral atom arrays.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <title>It from I: A Compendium</title>
+      <link>https://doi.org/10.5281/zenodo.25431204</link>
+      <guid>84aefcc3b8f1ebf3</guid>
+      <description>It from I: A Compendium (Papers I–X) collects the ten foundational manuscripts of the It from I research program into a single, cross-referenced monograph. Rather than treating physical law from an external, observer-independent vantage point, the program is organized around two core principles introduced in the Preface: first, the explicit partitioning of the total algebraic system into a finite, memory-bearing observer and its complementary world, Atotal = (M ⊗ B) ⊗ W; and second, the emergence—across that…</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Released records: nondemolition relative to the accessible future as a criterion for quantum events</title>
-      <link>https://doi.org/10.5281/zenodo.25303737</link>
-      <guid>76dd39368d720c0d</guid>
-      <description>Anchored Causality Theory holds that a quantum system is never a particle: it is one wave, a quantum field with internal structure, from start to finish, and the particle is what happens, the mark a detector makes when the bath around it carries a record off for good. For every main account of quantum mechanics the Schrödinger wave is a probability wave for a particle: it gives the chance of finding the particle here, or there.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Recursive Process Cosmopsychism (RPC): Machine-Verified Non-Dual String Theory and Neural Parity in Lean 4</title>
+      <link>https://doi.org/10.5281/zenodo.25426231</link>
+      <guid>0aa430cf4eec450a</guid>
+      <description>Recursive Process Cosmopsychism (RPC) is a multi-volume, machine-verified formalization in Lean 4 and Mathlib unifying theoretical physics, contemplative non-dual phenomenology, and computational systems theory. Built directly upon the zero-dependency VAJRA.ai (ouroboros-kernel) foundational seed, this repository demonstrates how physical, cognitive, and technological dualities unfold from a single self-referential invariant.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Study of entanglement among particle momenta: τ -lepton pairs at Belle II</title>
-      <link>https://doi.org/10.1103/n21r-48pg</link>
-      <guid>d2987245d572fe29</guid>
-      <description>We study the entanglement of the momenta of particle pairs produced at colliders, focusing on τ -lepton pairs at Belle~II. We reduce the momenta to qubits in two ways: by projecting onto hemisphere states, which keep only a part of the produced state, and with pseudo-spin operators, built from the hemisphere projectors and the inversion of the momenta, which keep the whole state.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <title>The Tale of the Rule: The Untold Biography of Conscious Existence (B + F = Nf)</title>
+      <link>https://doi.org/10.5281/zenodo.25409555</link>
+      <guid>dcc5a6fc69e051c9</guid>
+      <description>Book Description What happens when a philosophical equation is not born in an ivory tower, but carved from the flesh and blood of survival, grief, memory, and relentless questioning? In an era increasingly shaped by reductionist interpretations of neuroscience and the rapid rise of Artificial Intelligence, humanity faces a profound existential question: If the brain processes signals automatically, and algorithms can simulate increasingly complex forms of human thought, where does the inner witness reside the one…</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Recursive Process Cosmopsychism: A Set-Theoretic Treatise on Self-Referential Awareness, Process Ontology, and Non-Teleological Existence</title>
-      <link>https://doi.org/10.5281/zenodo.25172498</link>
-      <guid>f8681113a3f13651</guid>
-      <description>What This Treatise Is AboutMost philosophical worldviews get stuck between two dead ends: reductive materialism (the ideathat the universe is made of dead, unconscious particles out of which human consciousness magic‐ally emerges) and dualism or idealism (the idea that a detached soul or external creator stands out‐side space and time). Recursive Process Cosmopsychism resolves this divide without appealing to mysticism, supernaturalcreators, or cosmic destiny.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Measurement Problem as One-Sided Booking: The Open Interval, Closure at the Far Share, and the End of the von Neumann Chain in Drift Theory's Two-Way Master Equation</title>
-      <link>https://doi.org/10.5281/zenodo.25193075</link>
-      <guid>4b0c3b43474793b6</guid>
-      <description>Companion Book: For a clear, accessible, full narrative walkthrough of the entire Drift Theory framework from first principles to its full scorecard, see Ronald Fowler, Drift Theory: I Am We (Amazon KDP, Hardcover ISBN 979-8-1538-3154-1). Version 4 (16 December 2026).</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026-12-10 Quantumness, Smoothness, and the Cosmic Framework: An Origin in Consciousness and Logic</title>
-      <link>https://doi.org/10.5281/zenodo.25374791</link>
-      <guid>55b9f68e5781a540</guid>
-      <description>The opposition between the discrete and the continuous runs through the foundations of mathematics and physics. Here we propose the Consciousness-Logic Origin (CLO) hypothesis: quantumness (granularity, number, information) and smoothness (distinction-free continuity) are not pre-given ontological substances but are generated within consciousness through the primitive operation of logic.</description>
+      <title>Randomized Benchmarking as Environmental Memory Spectroscopy</title>
+      <link>http://arxiv.org/abs/2612.30554v1</link>
+      <guid>d9a8c66d37db52b7</guid>
+      <description>By looking beyond oscillations in randomized benchmarking decays, we reveal an unbounded separation between classical and quantum memory resources. Although we prove that Clifford averaging classicalizes any gate-independent noise process (establishing a no-go for unconditionally certifying quantum memory), reproducing the decays generated by a single environmental qubit with a time-independent classical model can require arbitrarily many states.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
