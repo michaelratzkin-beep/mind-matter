@@ -4,7 +4,7 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 21:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:11:52 +0000</lastBuildDate>
     <item>
       <title>Learning Arbitrary Lindbladians with Quantum Error Correction</title>
       <link>https://doi.org/10.1103/dns5-cr5z</link>
@@ -25,6 +25,41 @@
       <guid>0f76885fe5bfcf61</guid>
       <description>What is new in this version (20 December 2026). A shared introduction, "The theory in order: from two people in a room to universes within universes", has been added to all six articles of the collection (Sections 0.1–0.20, about 10,800 words).</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Sustained Causal Chain Continuity Hypothesis of Consciousness: Distributed Subjectivity, Signal Feedback, and Gradual Neural Substrate Replacement</title>
+      <link>https://doi.org/10.5281/zenodo.25463107</link>
+      <guid>f786508f52c040fc</guid>
+      <description>Consciousness and the persistence of an existing subject are distinct research problems. This article proposes that subjectivity may be sustained through an actual, historically inherited causal process rather than fixed to its initial material substrate or represented exhaustively by a static state.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A neuromorphic attrition model incorporating nonvolatile memory and quantum effects for autonomous-adaptive forecasting in large-scale networked environments</title>
+      <link>http://arxiv.org/abs/2612.35083v1</link>
+      <guid>88da44aea6caa9f0</guid>
+      <description>We design and derive a neuromorphic attrition model that incorporates a non-volatile and synaptic memory to the coupled set of differential equations that tracks the time evolution of the blue and red team strengths using Lanchester equations as a starting point for the design. The effectiveness of this approach is visible from its adaptivity and memory hysteresis.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Coherent control of unknown unitary operations: phase conventions and indefinite causal order</title>
+      <link>http://arxiv.org/abs/2612.34978v1</link>
+      <guid>4cb26720ca1d5769</guid>
+      <description>A controlled version of an unknown unitary channel is defined only after a matrix representative has been chosen, because the global phase of the oracle becomes a relative phase between the control branches. We distinguish a matrix-attached target, defined by the oracle matrix itself, from section-defined targets, in which a fixed phase convention assigns a representative to each channel, and we ask how well each can be implemented on average with $n$ queries by deterministic higher-order strategies, including…</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Consciousness and Criminology: A Cultural Contribution from Hypnosis</title>
+      <link>https://doi.org/10.14738/assrj.1312.12967</link>
+      <guid>ad11461b500d4699</guid>
+      <description>This paper explores the intricate evolutionary, historical, and physiological relationship between subjective consciousness and hypnosis. Drawing upon evolutionary theory and ancient mythology, the analysis traces the phylogenetic emergence of egoic consciousness in Homo sapiens, distinguishing it fundamentally from both moral conscience and the basic animal sensorium.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Consciousness Selection Theory: The Selection of Histories and the Selection of Lives — A Unified Mathematical, Physical, and Philosophical Framework for Consciousness Outside Time, Free Will, Reincarnation, and the Decision to Enter and Leave the World, with Three Pre-Registered Empirical Programs + Supplement Maximum</title>
+      <link>https://doi.org/10.5281/zenodo.25464448</link>
+      <guid>0a3c14b7ec892d1d</guid>
+      <description>Consciousness Selection Theory (CST) is a unified, testable framework integrating philosophy, mathematics, physics, and empirical programs. CST claims:(1) Consciousness is fundamental, brain is filter;(2) Consciousness exists outside spacetime (C_out);(3) Consciousness selects histories via agent-causal operator S-hat;(4) Individual consciousnesses are filtered instances of one Great Consciousness (C_Great);(5) Consciousness selects lives, not only histories, via decision function V(L) = w1*A + w2*U + w3*G - w4*S…</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Measurement-informed dynamical decoupling for fidelity preservation on large-scale quantum processors</title>
@@ -76,11 +111,25 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Global estimates of human papillomavirus vaccination uptake and its determinants among females and males: an umbrella review of systematic reviews and meta-analysis.</title>
+      <link>https://europepmc.org/article/MED/43222395</link>
+      <guid>4bb1ef8651c160d9</guid>
+      <description>New work indexed under “Global estimates of human papillomavirus vaccination uptake and its determinants among females and males: an umbrella review of systematic reviews and meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Discussion: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Comparing WALANT to Traditional Anesthesia in Hand Surgery.</title>
       <link>https://europepmc.org/article/MED/43211121</link>
       <guid>aa595777fb630093</guid>
       <description>New work indexed under “Discussion: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Comparing WALANT to Traditional Anesthesia in Hand Surgery..” The source did not provide an abstract; read the original before evaluating its claims.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Indefinite Causal Order with Definite Bohmian Trajectories for the Quantum Switch</title>
+      <link>https://doi.org/10.3390/sym18122151</link>
+      <guid>a0c02b1731592a35</guid>
+      <description>We analyze the notion of indefinite causal order (ICO) from the standpoint of the deterministic de Broglie–Bohm theory, based on the notion of trajectories in configuration space. More precisely, we study the physics of the quantum switch (QS) interferometer within a Bohmian framework and show how the notion of causality is preserved in this approach.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Investigating the Claim of Anomalous Psychophysical Interactions Using a Rigorous Metascientific Framework</title>
@@ -95,55 +144,6 @@
       <guid>47f0c74a3efb8826</guid>
       <description>This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs.</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Consciousness Has No Locus: Perception, Mind, and the Limits of Physical Theory</title>
-      <link>https://doi.org/10.67291/ican3524</link>
-      <guid>a9e1445c8cb8c604</guid>
-      <description>Where is consciousness? Nowhere, this book answers: it is the whole of a being's interaction, and so it has no position in any domain at all. Draw how much a being perceives on each of its channels, and perception is the height of the curve at one point, awareness its shape, and consciousness the area under it; an area has no place.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Global Awareness and knowledge of sickle cell disease among adolescents: A systematic review.</title>
-      <link>https://europepmc.org/article/MED/43210788</link>
-      <guid>dca9bf617a3dd909</guid>
-      <description>New work indexed under “Global Awareness and knowledge of sickle cell disease among adolescents: A systematic review..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Positing and Breaking A Natural Philosophy of Ideas, Matter and Aseity</title>
-      <link>https://doi.org/10.5281/zenodo.25175898</link>
-      <guid>9311da683abd1765</guid>
-      <description>Matter and consciousness are not independent substances, but two complementary manifestations of Aseity, the self-grounding condition that makes their differentiation possible. Aseity is not an ordinary cause or an ultimate external origin; rather, it provides the ontological condition under which causal relations emerge as a form of empty causality—a relational order that does not directly produce particular events but establishes the structures and constraints through which they become possible.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>It from I: A Compendium</title>
-      <link>https://doi.org/10.5281/zenodo.25431204</link>
-      <guid>84aefcc3b8f1ebf3</guid>
-      <description>It from I: A Compendium (Papers I–X) collects the ten foundational manuscripts of the It from I research program into a single, cross-referenced monograph. Rather than treating physical law from an external, observer-independent vantage point, the program is organized around two core principles introduced in the Preface: first, the explicit partitioning of the total algebraic system into a finite, memory-bearing observer and its complementary world, Atotal = (M ⊗ B) ⊗ W; and second, the emergence—across that…</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Recursive Process Cosmopsychism (RPC): Machine-Verified Non-Dual String Theory and Neural Parity in Lean 4</title>
-      <link>https://doi.org/10.5281/zenodo.25426231</link>
-      <guid>0aa430cf4eec450a</guid>
-      <description>Recursive Process Cosmopsychism (RPC) is a multi-volume, machine-verified formalization in Lean 4 and Mathlib unifying theoretical physics, contemplative non-dual phenomenology, and computational systems theory. Built directly upon the zero-dependency VAJRA.ai (ouroboros-kernel) foundational seed, this repository demonstrates how physical, cognitive, and technological dualities unfold from a single self-referential invariant.</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Tale of the Rule: The Untold Biography of Conscious Existence (B + F = Nf)</title>
-      <link>https://doi.org/10.5281/zenodo.25409555</link>
-      <guid>dcc5a6fc69e051c9</guid>
-      <description>Book Description What happens when a philosophical equation is not born in an ivory tower, but carved from the flesh and blood of survival, grief, memory, and relentless questioning? In an era increasingly shaped by reductionist interpretations of neuroscience and the rapid rise of Artificial Intelligence, humanity faces a profound existential question: If the brain processes signals automatically, and algorithms can simulate increasingly complex forms of human thought, where does the inner witness reside the one…</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Randomized Benchmarking as Environmental Memory Spectroscopy</title>
-      <link>http://arxiv.org/abs/2612.30554v1</link>
-      <guid>d9a8c66d37db52b7</guid>
-      <description>By looking beyond oscillations in randomized benchmarking decays, we reveal an unbounded separation between classical and quantum memory resources. Although we prove that Clifford averaging classicalizes any gate-independent noise process (establishing a no-go for unconditionally certifying quantum memory), reproducing the decays generated by a single environmental qubit with a time-independent classical model can require arbitrarily many states.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

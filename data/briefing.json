@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": "The latest signal",
   "overview": "Today’s index contains 240 recent records. The strongest signals span Quantum physics, Consciousness / philosophy, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
@@ -9,7 +9,7 @@
       "title": "Learning Arbitrary Lindbladians with Quantum Error Correction",
       "why_it_matters": "We study ansatz-free Lindbladian learning, the problem of reconstructing the generator of an open quantum system without prior knowledge of its Hamiltonian or dissipator structures. This problem exhibits two fundamental precision limits.",
       "url": "https://doi.org/10.1103/dns5-cr5z",
-      "signal_score": 64,
+      "signal_score": 63,
       "evidence_label": "Journal article"
     },
     {
@@ -18,7 +18,7 @@
       "title": "Simulating sustained post stimulation effects in disorders of consciousness using personalised whole brain modelling",
       "why_it_matters": "Advancements in the treatment of Disorders of Consciousness have seen significant progress with perturbative techniques and pharmacological therapies. Despite their potential, the underlying mechanisms of their variable efficacy remain poorly understood.",
       "url": "https://doi.org/10.1038/s43856-026-01848-4",
-      "signal_score": 64,
+      "signal_score": 63,
       "evidence_label": "Journal article"
     },
     {
@@ -27,7 +27,7 @@
       "title": "All Is One, and Is Not One, and Is in All: From the Original Bracket to the Geometry of Being — An Operational Ontology with Complete Proofs, Read with Ten Contemplative Traditions, and What It Means for Science and Law",
       "why_it_matters": "What is new in this version (20 December 2026). A shared introduction, \"The theory in order: from two people in a room to universes within universes\", has been added to all six articles of the collection (Sections 0.1–0.20, about 10,800 words).",
       "url": "https://doi.org/10.5281/zenodo.25427448",
-      "signal_score": 60,
+      "signal_score": 61,
       "evidence_label": "Preprint"
     }
   ]
