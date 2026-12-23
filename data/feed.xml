@@ -4,7 +4,21 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 19:11:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:32 +0000</lastBuildDate>
+    <item>
+      <title>The role of functional magnetic resonance imaging and electroencephalography in the prognostication of disorders of consciousness: a systematic review</title>
+      <link>https://doi.org/10.18700/jnc.260033</link>
+      <guid>2e2e6aad896ccca0</guid>
+      <description>Background Prognostication of patients with disorders of consciousness (DoC) following severe brain injury remains a major challenge in neurocritical care. Behavioral and structural imaging assessments often fail to identify covert brain activity.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Locality, Coherent Alternatives, and Physical Records: An Interpretive Account of Quantum Experiments in Modal Triplet Theory</title>
+      <link>https://doi.org/10.5281/zenodo.25507407</link>
+      <guid>34398babdde9d3b7</guid>
+      <description>Quantum experiments are often explained with words that change meaning during the explanation: locality becomes Bell factorization, a coherent alternative becomes another actual object, and a state update becomes a physical influence. This paper develops a qualified vocabulary and an interpretation-first account of the relevant experiments within Modal Triplet Theory.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Learning Arbitrary Lindbladians with Quantum Error Correction</title>
       <link>https://doi.org/10.1103/dns5-cr5z</link>
@@ -27,6 +41,13 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Uma breve introdução à filosofia da consciência animal</title>
+      <link>https://doi.org/10.51359/2357-9986.2026.266610</link>
+      <guid>84613cde8b9bb406</guid>
+      <description>Neste artigo, forneceremos uma introdução atualizada à filosofia contemporânea da consciência animal. O texto está estruturado da seguinte forma: inicialmente, situamos a área no contexto mais amplo das investigações sobre consciência em animais.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>The Sustained Causal Chain Continuity Hypothesis of Consciousness: Distributed Subjectivity, Signal Feedback, and Gradual Neural Substrate Replacement</title>
       <link>https://doi.org/10.5281/zenodo.25463107</link>
       <guid>f786508f52c040fc</guid>
@@ -34,17 +55,10 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>A neuromorphic attrition model incorporating nonvolatile memory and quantum effects for autonomous-adaptive forecasting in large-scale networked environments</title>
-      <link>http://arxiv.org/abs/2612.35083v1</link>
-      <guid>88da44aea6caa9f0</guid>
-      <description>We design and derive a neuromorphic attrition model that incorporates a non-volatile and synaptic memory to the coupled set of differential equations that tracks the time evolution of the blue and red team strengths using Lanchester equations as a starting point for the design. The effectiveness of this approach is visible from its adaptivity and memory hysteresis.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Coherent control of unknown unitary operations: phase conventions and indefinite causal order</title>
-      <link>http://arxiv.org/abs/2612.34978v1</link>
-      <guid>4cb26720ca1d5769</guid>
-      <description>A controlled version of an unknown unitary channel is defined only after a matrix representative has been chosen, because the global phase of the oracle becomes a relative phase between the control branches. We distinguish a matrix-attached target, defined by the oracle matrix itself, from section-defined targets, in which a fixed phase convention assigns a representative to each channel, and we ask how well each can be implemented on average with $n$ queries by deterministic higher-order strategies, including…</description>
+      <title>The function of consciousness and evolutionary models</title>
+      <link>https://doi.org/10.51359/2357-9986.2026.266600</link>
+      <guid>6de903fbeb57b626</guid>
+      <description>The Functional Problem of Consciousness refers to the role of the mechanism of consciousness and whether it makes a difference to the organism that possesses it. Evolutionary models of consciousness seek to understand the distribution of consciousness among species, classes, and phyla by comparing the evolution of nervous systems in invertebrates and vertebrates, and how consciousness interacts with other functions to regulate their behavioral responses for adaptive purposes.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -62,11 +76,39 @@
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Global estimates of human papillomavirus vaccination uptake and its determinants among females and males: an umbrella review of systematic reviews and meta-analysis.</title>
+      <link>https://europepmc.org/article/MED/43222395</link>
+      <guid>4bb1ef8651c160d9</guid>
+      <description>New work indexed under “Global estimates of human papillomavirus vaccination uptake and its determinants among females and males: an umbrella review of systematic reviews and meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Measurement-informed dynamical decoupling for fidelity preservation on large-scale quantum processors</title>
       <link>https://doi.org/10.1103/jp17-mvpr</link>
       <guid>ee5734e88afa82c8</guid>
       <description>Dynamical decoupling (DD) is a key technique for suppressing decoherence and preserving the performance of quantum algorithms. We introduce a measurement-based DD (MDD) protocol that determines control unitary gates from partial measurements of noisy subsystems, with measurement overhead scaling linearly with the number of subsystems.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quantum Search without Global Diffusion</title>
+      <link>https://doi.org/10.22331/q-2026-12-22-2314</link>
+      <guid>892c5ec674f91e5b</guid>
+      <description>Quantum search is among the most important techniques in quantum computing, offering fundamentally new approaches to optimisation and information processing. At its core is quantum amplitude amplification, which achieves a quadratic speedup over classical search approaches.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Effect of a Combined Cognitive Training Program on Cognitive Abilities in Persons With Schizophrenia: Pilot Mixed Methods Randomized Controlled Trial.</title>
+      <link>https://europepmc.org/article/MED/43222556</link>
+      <guid>ac5f3a12527f37e0</guid>
+      <description>New work indexed under “The Effect of a Combined Cognitive Training Program on Cognitive Abilities in Persons With Schizophrenia: Pilot Mixed Methods Randomized Controlled Trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reducing screen time in 3- to 4-year-old children through pediatric primary care: Protocol for a cluster-randomized controlled trial.</title>
+      <link>https://europepmc.org/article/MED/43222366</link>
+      <guid>93856ed532beff68</guid>
+      <description>New work indexed under “Reducing screen time in 3- to 4-year-old children through pediatric primary care: Protocol for a cluster-randomized controlled trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Hierarchical quantum decoders</title>
@@ -90,60 +132,18 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Neuroprotective management in children with acute non‑traumatic brain injury: a systematic review of clinical practice guidelines.</title>
+      <link>https://europepmc.org/article/MED/43224569</link>
+      <guid>24535205bdc1fd09</guid>
+      <description>New work indexed under “Neuroprotective management in children with acute non‑traumatic brain injury: a systematic review of clinical practice guidelines..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Channel-constrained Markovian quantum diffusion model from an open system perspective</title>
       <link>https://doi.org/10.1103/2zd6-6bh8</link>
       <guid>9ebadcc42572dd7d</guid>
       <description>We present a channel-constrained Markovian quantum diffusion (CCMQD) model for target-conditioned state preparation in open quantum systems. Each known target density matrix defines an independently trained preparation task.</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems</title>
-      <link>https://doi.org/10.1088/1361-6633/aed008</link>
-      <guid>1e74cb8fdb9df9e3</guid>
-      <description>Recent advances at the intersection of condensed matter physics and artificial intelligence are opening new directions in spintronics. As magnetic devices approach the nanometer scale, continued scaling is increasingly limited by superparamagnetic instability and Joule heating, posing challenges for conventional magnetic memory technologies and motivating the exploration of more complex magnetic phenomena, including topological spin textures and ultrafast antiferromagnetic dynamics.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Simulated Minds, Artificial Consciousness, and the Theory-Relative Simulation Hypothesis</title>
-      <link>https://doi.org/10.1142/s2705078526500086</link>
-      <guid>b4b71dd69d8e6b51</guid>
-      <description>The simulation hypothesis says that our world might be a computer-generated environment populated by simulated minds, raising questions about artificial consciousness and advanced AI systems. Since Bostrom’s [[2003] Are we living in a computer simulation?</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Global estimates of human papillomavirus vaccination uptake and its determinants among females and males: an umbrella review of systematic reviews and meta-analysis.</title>
-      <link>https://europepmc.org/article/MED/43222395</link>
-      <guid>4bb1ef8651c160d9</guid>
-      <description>New work indexed under “Global estimates of human papillomavirus vaccination uptake and its determinants among females and males: an umbrella review of systematic reviews and meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Discussion: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Comparing WALANT to Traditional Anesthesia in Hand Surgery.</title>
-      <link>https://europepmc.org/article/MED/43211121</link>
-      <guid>aa595777fb630093</guid>
-      <description>New work indexed under “Discussion: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Comparing WALANT to Traditional Anesthesia in Hand Surgery..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Indefinite Causal Order with Definite Bohmian Trajectories for the Quantum Switch</title>
-      <link>https://doi.org/10.3390/sym18122151</link>
-      <guid>a0c02b1731592a35</guid>
-      <description>We analyze the notion of indefinite causal order (ICO) from the standpoint of the deterministic de Broglie–Bohm theory, based on the notion of trajectories in configuration space. More precisely, we study the physics of the quantum switch (QS) interferometer within a Bohmian framework and show how the notion of causality is preserved in this approach.</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Investigating the Claim of Anomalous Psychophysical Interactions Using a Rigorous Metascientific Framework</title>
-      <link>https://doi.org/10.31275/20264019</link>
-      <guid>eb0dfd831ab37841</guid>
-      <description>This study employed an advanced metascientific methodological framework to investigate the controversial hypothesis of anomalous psychophysical interactions – the speculative capacity of the mind to influence distant physical systems through anomalous (i.e., yet-unidentified) mechanisms. The methodological framework integrated preregistration, the Advanced Meta-Experimental Protocol (AMP) counterfactual experimentation framework, statistical simulations, and self-replication strategies – all designed to minimize…</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Generative Artificial Intelligence</title>
-      <link>http://arxiv.org/abs/2612.26960v2</link>
-      <guid>47f0c74a3efb8826</guid>
-      <description>This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
