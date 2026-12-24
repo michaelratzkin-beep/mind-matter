@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "title": "The latest signal",
   "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Quantum physics, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
@@ -9,7 +9,7 @@
       "title": "The role of functional magnetic resonance imaging and electroencephalography in the prognostication of disorders of consciousness: a systematic review",
       "why_it_matters": "Background Prognostication of patients with disorders of consciousness (DoC) following severe brain injury remains a major challenge in neurocritical care. Behavioral and structural imaging assessments often fail to identify covert brain activity.",
       "url": "https://doi.org/10.18700/jnc.260033",
-      "signal_score": 69,
+      "signal_score": 68,
       "evidence_label": "Review"
     },
     {
@@ -18,16 +18,16 @@
       "title": "Locality, Coherent Alternatives, and Physical Records: An Interpretive Account of Quantum Experiments in Modal Triplet Theory",
       "why_it_matters": "Quantum experiments are often explained with words that change meaning during the explanation: locality becomes Bell factorization, a coherent alternative becomes another actual object, and a state update becomes a physical influence. This paper develops a qualified vocabulary and an interpretation-first account of the relevant experiments within Modal Triplet Theory.",
       "url": "https://doi.org/10.5281/zenodo.25507407",
-      "signal_score": 64,
+      "signal_score": 63,
       "evidence_label": "Preprint"
     },
     {
       "domain": "neuroscience",
       "domain_label": "Neuroscience",
-      "title": "Simulating sustained post stimulation effects in disorders of consciousness using personalised whole brain modelling",
-      "why_it_matters": "Advancements in the treatment of Disorders of Consciousness have seen significant progress with perturbative techniques and pharmacological therapies. Despite their potential, the underlying mechanisms of their variable efficacy remain poorly understood.",
-      "url": "https://doi.org/10.1038/s43856-026-01848-4",
-      "signal_score": 61,
+      "title": "Patient-specific predictive computational modeling of consciousness states in anesthesia and coma",
+      "why_it_matters": "Introduction Outcomes that reflect impaired consciousness are hard to predict, and their causes differ from patient to patient. In anesthesia these include intraoperative awareness and delayed emergence; in the intensive care unit (ICU), poor recovery of consciousness.",
+      "url": "https://doi.org/10.3389/fncom.2026.1996997",
+      "signal_score": 60,
       "evidence_label": "Journal article"
     }
   ]

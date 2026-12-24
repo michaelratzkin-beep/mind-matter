@@ -4,7 +4,7 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:39:37 +0000</lastBuildDate>
     <item>
       <title>The role of functional magnetic resonance imaging and electroencephalography in the prognostication of disorders of consciousness: a systematic review</title>
       <link>https://doi.org/10.18700/jnc.260033</link>
@@ -27,6 +27,27 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>High-fidelity CNOT gates in photonic integrated circuits using composite segmented directional couplers</title>
+      <link>https://doi.org/10.1364/opticaq.615373</link>
+      <guid>a7d13db35fb78439</guid>
+      <description>Integrated photonic circuits are a promising platform for scalable quantum information processing, but their performance is often constrained by component sensitivity to fabrication imperfections. Directional couplers are fundamental building blocks for integrated quantum photonic circuits, but are particularly prone to such limitations, with strong dependence on geometric parameters that reduce gate fidelity.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Patient-specific predictive computational modeling of consciousness states in anesthesia and coma</title>
+      <link>https://doi.org/10.3389/fncom.2026.1996997</link>
+      <guid>c0a51843ccbbfaf3</guid>
+      <description>Introduction Outcomes that reflect impaired consciousness are hard to predict, and their causes differ from patient to patient. In anesthesia these include intraoperative awareness and delayed emergence; in the intensive care unit (ICU), poor recovery of consciousness.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Subregional thalamic alterations in dementia with Lewy bodies encompass both sensory relay and associative nuclei</title>
+      <link>https://doi.org/10.3389/fneur.2026.2035944</link>
+      <guid>00b01f4dd2349220</guid>
+      <description>Objective Several studies have suggested thalamic involvement in dementia with Lewy bodies (DLB). We aimed to chart a more granular understanding of the contributions of individual thalamic subfields and to examine whether machine learning algorithms could accurately discriminate patients from controls based on volumes of multiple thalamic nuclei.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Simulating sustained post stimulation effects in disorders of consciousness using personalised whole brain modelling</title>
       <link>https://doi.org/10.1038/s43856-026-01848-4</link>
       <guid>6f91d12474d31e5b</guid>
@@ -39,6 +60,13 @@
       <guid>0f76885fe5bfcf61</guid>
       <description>What is new in this version (20 December 2026). A shared introduction, "The theory in order: from two people in a room to universes within universes", has been added to all six articles of the collection (Sections 0.1–0.20, about 10,800 words).</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Effect of Nadanusandana Versus Normal Breath Awareness on Stress and Cognitive Function in Students: A Randomized Comparative Study</title>
+      <link>https://europepmc.org/article/PMC/PMC13898959</link>
+      <guid>e663b4471b0d0f27</guid>
+      <description>New work indexed under “Effect of Nadanusandana Versus Normal Breath Awareness on Stress and Cognitive Function in Students: A Randomized Comparative Study.” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Uma breve introdução à filosofia da consciência animal</title>
@@ -62,6 +90,13 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Entanglement detection with rotationally covariant measurements – from Compton scattering to lemonade</title>
+      <link>https://doi.org/10.1088/1367-2630/aed2d4</link>
+      <guid>aa1098c5642be236</guid>
+      <description>The accurate and efficient detection of quantum entanglement remains a central challenge in quantum information science. In this work, we study the detection of entanglement of polarized photons for measurement devices that are solely specified by rotational symmetry.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Consciousness and Criminology: A Cultural Contribution from Hypnosis</title>
       <link>https://doi.org/10.14738/assrj.1312.12967</link>
       <guid>ad11461b500d4699</guid>
@@ -76,13 +111,6 @@
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Global estimates of human papillomavirus vaccination uptake and its determinants among females and males: an umbrella review of systematic reviews and meta-analysis.</title>
-      <link>https://europepmc.org/article/MED/43222395</link>
-      <guid>4bb1ef8651c160d9</guid>
-      <description>New work indexed under “Global estimates of human papillomavirus vaccination uptake and its determinants among females and males: an umbrella review of systematic reviews and meta-analysis..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Measurement-informed dynamical decoupling for fidelity preservation on large-scale quantum processors</title>
       <link>https://doi.org/10.1103/jp17-mvpr</link>
       <guid>ee5734e88afa82c8</guid>
@@ -90,25 +118,18 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Quantum Search without Global Diffusion</title>
-      <link>https://doi.org/10.22331/q-2026-12-22-2314</link>
-      <guid>892c5ec674f91e5b</guid>
-      <description>Quantum search is among the most important techniques in quantum computing, offering fundamentally new approaches to optimisation and information processing. At its core is quantum amplitude amplification, which achieves a quadratic speedup over classical search approaches.</description>
+      <title>Effect of remifentanil on propofol requirements for i-gel insertion in older adults: a randomized controlled trial.</title>
+      <link>https://europepmc.org/article/MED/43234363</link>
+      <guid>81b46e049697b846</guid>
+      <description>New work indexed under “Effect of remifentanil on propofol requirements for i-gel insertion in older adults: a randomized controlled trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unitarity with respect to the clock of a dynamical local observer and the Einstein equivalence principle</title>
+      <link>https://doi.org/10.1103/163c-qrv9</link>
+      <guid>9709061e4e833803</guid>
+      <description>We investigate the unitarity of quantum evolution with respect to an internal time defined by a local observer’s clock. The observer is modeled as a relativistic particle carrying both a clock and a matter-field detector, analyzed first on a fixed curved background and subsequently within a fully diffeomorphism-invariant theory of dynamical gravity.</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Effect of a Combined Cognitive Training Program on Cognitive Abilities in Persons With Schizophrenia: Pilot Mixed Methods Randomized Controlled Trial.</title>
-      <link>https://europepmc.org/article/MED/43222556</link>
-      <guid>ac5f3a12527f37e0</guid>
-      <description>New work indexed under “The Effect of a Combined Cognitive Training Program on Cognitive Abilities in Persons With Schizophrenia: Pilot Mixed Methods Randomized Controlled Trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reducing screen time in 3- to 4-year-old children through pediatric primary care: Protocol for a cluster-randomized controlled trial.</title>
-      <link>https://europepmc.org/article/MED/43222366</link>
-      <guid>93856ed532beff68</guid>
-      <description>New work indexed under “Reducing screen time in 3- to 4-year-old children through pediatric primary care: Protocol for a cluster-randomized controlled trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Hierarchical quantum decoders</title>
@@ -123,27 +144,6 @@
       <guid>57fb095cb3891dc4</guid>
       <description>Transport research has significant potential to benefit from quantum computing. The rise of intelligent transport systems, autonomous vehicles, and the Internet of Things has created an unprecedented demand for efficient information processing and computational optimisation.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.</title>
-      <link>https://doi.org/10.1037/cns0000431</link>
-      <guid>fc89d76a55d3c3f5</guid>
-      <description>This article presents a taxonomy of altered states of consciousness, primarily based on their central phenomenological features. Following taxonomic principles and a modified Delphi methodology , a multidisciplinary, international group identified eight distinct phenomenological/behavioral states (some with subcategories): proto and transitional, delirium , minimal to no awareness, experiential detachment , enhanced physicality, altered identity , imaginary/ fantasy /visionary, and unity /mystical.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Neuroprotective management in children with acute non‑traumatic brain injury: a systematic review of clinical practice guidelines.</title>
-      <link>https://europepmc.org/article/MED/43224569</link>
-      <guid>24535205bdc1fd09</guid>
-      <description>New work indexed under “Neuroprotective management in children with acute non‑traumatic brain injury: a systematic review of clinical practice guidelines..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Channel-constrained Markovian quantum diffusion model from an open system perspective</title>
-      <link>https://doi.org/10.1103/2zd6-6bh8</link>
-      <guid>9ebadcc42572dd7d</guid>
-      <description>We present a channel-constrained Markovian quantum diffusion (CCMQD) model for target-conditioned state preparation in open quantum systems. Each known target density matrix defines an independently trained preparation task.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
