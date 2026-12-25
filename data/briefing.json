@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "title": "The latest signal",
   "overview": "Today’s index contains 240 recent records. The strongest signals span Consciousness / philosophy, Quantum physics, Neuroscience. Treat the ranking as a reading priority, not a verdict: preprints and ambitious theoretical claims still require independent scrutiny.",
   "items": [
@@ -9,26 +9,26 @@
       "title": "The role of functional magnetic resonance imaging and electroencephalography in the prognostication of disorders of consciousness: a systematic review",
       "why_it_matters": "Background Prognostication of patients with disorders of consciousness (DoC) following severe brain injury remains a major challenge in neurocritical care. Behavioral and structural imaging assessments often fail to identify covert brain activity.",
       "url": "https://doi.org/10.18700/jnc.260033",
-      "signal_score": 68,
+      "signal_score": 67,
       "evidence_label": "Review"
     },
     {
       "domain": "quantum",
       "domain_label": "Quantum physics",
-      "title": "Locality, Coherent Alternatives, and Physical Records: An Interpretive Account of Quantum Experiments in Modal Triplet Theory",
-      "why_it_matters": "Quantum experiments are often explained with words that change meaning during the explanation: locality becomes Bell factorization, a coherent alternative becomes another actual object, and a state update becomes a physical influence. This paper develops a qualified vocabulary and an interpretation-first account of the relevant experiments within Modal Triplet Theory.",
-      "url": "https://doi.org/10.5281/zenodo.25507407",
-      "signal_score": 63,
+      "title": "Neural Network Prediction of Quantum Entanglement from Randomized Measurement Statistics",
+      "why_it_matters": "Entanglement sits at the heart of quantum information science, unlocking applications across modern physics. However, robust methods for its detection and quantification remain elusive.",
+      "url": "http://arxiv.org/abs/2612.40655v1",
+      "signal_score": 65,
       "evidence_label": "Preprint"
     },
     {
       "domain": "neuroscience",
       "domain_label": "Neuroscience",
-      "title": "Patient-specific predictive computational modeling of consciousness states in anesthesia and coma",
-      "why_it_matters": "Introduction Outcomes that reflect impaired consciousness are hard to predict, and their causes differ from patient to patient. In anesthesia these include intraoperative awareness and delayed emergence; in the intensive care unit (ICU), poor recovery of consciousness.",
-      "url": "https://doi.org/10.3389/fncom.2026.1996997",
+      "title": "Real-Time Dynamic Decoding for Fast Transversal Architectures",
+      "why_it_matters": "Large-scale fault-tolerant quantum computing relies on quantum error correction, which requires fast and accurate decoders to infer errors from syndrome measurements. Universal quantum circuits impose an additional requirement: decoded mid-circuit measurement outcomes determine subsequent logical operations, so the decoding problem itself must adapt in real time as the circuit executes.",
+      "url": "http://arxiv.org/abs/2612.40740v1",
       "signal_score": 60,
-      "evidence_label": "Journal article"
+      "evidence_label": "Preprint"
     }
   ]
 }

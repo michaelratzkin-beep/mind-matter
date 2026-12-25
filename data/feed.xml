@@ -4,7 +4,7 @@
     <title>MIND / MATTER Daily Briefing</title>
     <link>https://michaelratzkin-beep.github.io/mind-matter/</link>
     <description>New research across consciousness, quantum foundations, and neuroscience.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 18:39:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:39:35 +0000</lastBuildDate>
     <item>
       <title>The role of functional magnetic resonance imaging and electroencephalography in the prognostication of disorders of consciousness: a systematic review</title>
       <link>https://doi.org/10.18700/jnc.260033</link>
@@ -13,11 +13,25 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Neural Network Prediction of Quantum Entanglement from Randomized Measurement Statistics</title>
+      <link>http://arxiv.org/abs/2612.40655v1</link>
+      <guid>c66dc266b874aff6</guid>
+      <description>Entanglement sits at the heart of quantum information science, unlocking applications across modern physics. However, robust methods for its detection and quantification remain elusive.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Locality, Coherent Alternatives, and Physical Records: An Interpretive Account of Quantum Experiments in Modal Triplet Theory</title>
       <link>https://doi.org/10.5281/zenodo.25507407</link>
       <guid>34398babdde9d3b7</guid>
       <description>Quantum experiments are often explained with words that change meaning during the explanation: locality becomes Bell factorization, a coherent alternative becomes another actual object, and a state update becomes a physical influence. This paper develops a qualified vocabulary and an interpretation-first account of the relevant experiments within Modal Triplet Theory.</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Real-Time Dynamic Decoding for Fast Transversal Architectures</title>
+      <link>http://arxiv.org/abs/2612.40740v1</link>
+      <guid>b129b00d1d6abfe8</guid>
+      <description>Large-scale fault-tolerant quantum computing relies on quantum error correction, which requires fast and accurate decoders to infer errors from syndrome measurements. Universal quantum circuits impose an additional requirement: decoded mid-circuit measurement outcomes determine subsequent logical operations, so the decoding problem itself must adapt in real time as the circuit executes.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Learning Arbitrary Lindbladians with Quantum Error Correction</title>
@@ -53,6 +67,13 @@
       <guid>6f91d12474d31e5b</guid>
       <description>Advancements in the treatment of Disorders of Consciousness have seen significant progress with perturbative techniques and pharmacological therapies. Despite their potential, the underlying mechanisms of their variable efficacy remain poorly understood.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Spatial Locality and Observable-Dependent Error Cancellation in Zero-Noise Extrapolation</title>
+      <link>http://arxiv.org/abs/2612.41114v1</link>
+      <guid>1573d6356ef92d70</guid>
+      <description>Total energy is widely used to benchmark error mitigation in digital quantum simulations, yet lower energy bias does not ensure improved accuracy for other observables on the same compiled circuit. In twelve-qubit kicked Ising and spinless $t$--$V$ circuits under post-gate biased Pauli noise at fault probability $p=10^{-3}$, global folding reduces the absolute energy bias nearly tenfold and twofold relative to local folding while degrading staggered order parameters over twentyfold, even though both Ising energy…</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>All Is One, and Is Not One, and Is in All: From the Original Bracket to the Geometry of Being — An Operational Ontology with Complete Proofs, Read with Ten Contemplative Traditions, and What It Means for Science and Law</title>
@@ -111,38 +132,17 @@
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Resource-Efficient Quantum Reinforcement Learning on NISQ Devices with Dynamic-Circuit Qubit Reuse and Grover-Based Trajectory Search</title>
+      <link>https://doi.org/10.3390/quantum0004734314</link>
+      <guid>40819c73d5ba4623</guid>
+      <description>A resource-efficient quantum reinforcement learning framework for finite-horizon quantum Markov decision processes is presented, employing dynamic-circuit qubit reuse to reduce the interaction-workspace requirements of multi-step execution. The framework integrates quantum state-transition and reward encoding, dynamic-circuit execution, quantum return evaluation, and Grover-based trajectory search.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Measurement-informed dynamical decoupling for fidelity preservation on large-scale quantum processors</title>
       <link>https://doi.org/10.1103/jp17-mvpr</link>
       <guid>ee5734e88afa82c8</guid>
       <description>Dynamical decoupling (DD) is a key technique for suppressing decoherence and preserving the performance of quantum algorithms. We introduce a measurement-based DD (MDD) protocol that determines control unitary gates from partial measurements of noisy subsystems, with measurement overhead scaling linearly with the number of subsystems.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Effect of remifentanil on propofol requirements for i-gel insertion in older adults: a randomized controlled trial.</title>
-      <link>https://europepmc.org/article/MED/43234363</link>
-      <guid>81b46e049697b846</guid>
-      <description>New work indexed under “Effect of remifentanil on propofol requirements for i-gel insertion in older adults: a randomized controlled trial..” The source did not provide an abstract; read the original before evaluating its claims.</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Unitarity with respect to the clock of a dynamical local observer and the Einstein equivalence principle</title>
-      <link>https://doi.org/10.1103/163c-qrv9</link>
-      <guid>9709061e4e833803</guid>
-      <description>We investigate the unitarity of quantum evolution with respect to an internal time defined by a local observer’s clock. The observer is modeled as a relativistic particle carrying both a clock and a matter-field detector, analyzed first on a fixed curved background and subsequently within a fully diffeomorphism-invariant theory of dynamical gravity.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hierarchical quantum decoders</title>
-      <link>https://doi.org/10.1103/1mjc-sftl</link>
-      <guid>08abc407bd20ddd9</guid>
-      <description>Quantum error correction requires a classical decoder to infer a correction from measured syndromes. We formulate most-likely-error decoding (MLED) as a binary polynomial optimization problem and apply the Lasserre sum-of-squares (SOS) hierarchy to obtain a sequence of semidefinite relaxations.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quantum computing for transport research: an introduction, systematic review, and perspective</title>
-      <link>https://doi.org/10.1016/j.trc.2026.106213</link>
-      <guid>57fb095cb3891dc4</guid>
-      <description>Transport research has significant potential to benefit from quantum computing. The rise of intelligent transport systems, autonomous vehicles, and the Internet of Things has created an unprecedented demand for efficient information processing and computational optimisation.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
